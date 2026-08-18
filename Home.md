@@ -1,0 +1,25 @@
+Biblio
+Biblio is a Minecraft Java Edition mod that turns public-domain literature into collectible written books and scatters them through structure loot.
+The current catalog contains 647 works represented by 3,089 physical in-game books. Short works fit in one book. Longer works follow their natural chapters, acts, cantos, letters, stories, essays, or other divisions and continue across multiple volumes when necessary.
+What Biblio adds
+Complete public-domain prose from cited editions rather than generated summaries
+Five physical qualities: First Edition, Fine, Common/Library Edition, Worn, and Damaged
+Rare signed copies with signature metadata, a glint, and special rarity
+Biome-aware books in vanilla structure chests
+An operator menu for enabling or disabling collections, works, divisions, or individual volumes in chest loot
+Commands for samples, selected books, diagnostics, and an organized complete collection
+Optional Scholar presentation enhancements
+A data-driven compatibility API for adding thematically matched Biblio books to another mod's loot tables
+Start here
+Read Installation and Requirements.
+Follow Getting Started.
+Learn about Books, Qualities, and Serialized Works.
+Adjust Chest Loot and Configuration if you run a server or modpack.
+For integrations, see the Modpack Author Guide, Structure-Mod Author Guide, and complete Data-Driven Loot Integration API.
+Platform snapshot
+The source reviewed for this wiki targets Minecraft 1.21.1 on NeoForge. It is not a Fabric or classic Forge build. See Installation and Requirements for exact compatibility information.
+Catalog and source
+Biblio repository
+Generated catalog
+Issue tracker
+Credits are preserved as specifically as each source edition allows. Known authors remain authors; translators, collectors, retellers, source collections, and named source speakers are retained in book metadata and catalog information where available.
