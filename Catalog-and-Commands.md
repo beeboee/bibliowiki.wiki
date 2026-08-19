@@ -56,15 +56,14 @@ Request another unsigned quality with:
 /biblio collection quality=damaged
 ```
 
-Collections are always unsigned. The current collection uses 129 color-coded shulker boxes arranged across 9 barrels and 6 top-level catalog categories.
+Collections are always unsigned. In Biblio 1.0.3, each collection contains 7,247 books in 296 color-coded shulker boxes, organized into 8 top-level catalog categories across 15 barrels.
 
 **Placement warning:** the command places a labeled barrel wall two blocks south of the player and replaces blocks in those positions. Stand in a prepared area with sufficient room before running it.
 
 ## Browsing the catalog
 
-The repository's generated [`CATALOG.md`](https://github.com/beeboee/biblio/blob/main/CATALOG.md) lists every work and physical volume. It includes available author, translator or reteller, source collection, Project Gutenberg edition, and links to generated pristine loot-table data.
+The [Full Biblio Catalog](Full-Catalog) is copied from Biblio's generated catalog and lists every work and physical volume. It includes available author, translator or reteller, source collection, and Project Gutenberg edition. Links into the private source repository's generated loot-table files have been removed from the public copy.
 
 The in-game chest settings screen uses the same broad hierarchy to let operators enable or disable groups and individual physical volumes.
 
 For work IDs and semantic selectors used by integrations, see [Work-Level Tags](Work-Level-Tags).
-

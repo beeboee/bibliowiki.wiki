@@ -6,6 +6,8 @@
 - [Books, Qualities, and Serialized Works](Books-Qualities-and-Serialized-Works)
 - [Chest Loot and Configuration](Chest-Loot-and-Configuration)
 - [Catalog and Commands](Catalog-and-Commands)
+- [Full Biblio Catalog](Full-Catalog)
+- [Scholar Compatibility](Scholar-Compatibility)
 
 ### Integrations
 
@@ -18,5 +20,6 @@
 
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+- [Support and Bug Reports](Support)
+- [License](License)
 - [Developer, Build, and Release Notes](Developer-Build-and-Release)
-

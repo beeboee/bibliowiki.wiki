@@ -2,7 +2,7 @@
 
 Biblio is a Minecraft Java Edition mod that turns public-domain literature into collectible written books and scatters them through structure loot.
 
-The current catalog contains **647 works** represented by **3,089 physical in-game books**. Short works fit in one book. Longer works follow their natural chapters, acts, cantos, letters, stories, essays, or other divisions and continue across multiple volumes when necessary.
+The catalog embedded in Biblio 1.0.3 contains **763 works** represented by **7,247 physical in-game books**. Short works fit in one book. Longer works follow their natural chapters, acts, cantos, letters, stories, essays, or other divisions and continue across multiple volumes when necessary.
 
 ## What Biblio adds
 
@@ -28,11 +28,11 @@ For integrations, see the [Modpack Author Guide](Modpack-Author-Guide), [Structu
 
 The source reviewed for this wiki targets **Minecraft 1.21.1 on NeoForge**. It is not a Fabric or classic Forge build. See [Installation and Requirements](Installation-and-Requirements) for exact compatibility information.
 
-## Catalog and source
+## Explore this wiki
 
-- [Biblio repository](https://github.com/beeboee/biblio)
-- [Generated catalog](https://github.com/beeboee/biblio/blob/main/CATALOG.md)
-- [Issue tracker](https://github.com/beeboee/biblio/issues)
+- [Browse the full catalog](Full-Catalog)
+- [Learn about Scholar compatibility](Scholar-Compatibility)
+- [Get help or report a problem](Support)
+- [Read the project license](License)
 
 Credits are preserved as specifically as each source edition allows. Known authors remain authors; translators, collectors, retellers, source collections, and named source speakers are retained in book metadata and catalog information where available.
-

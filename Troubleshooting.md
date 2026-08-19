@@ -65,5 +65,4 @@ Biblio logs a warning when a valid integration currently matches no works and an
 
 Scholar is optional. Confirm version 1.2.4 or newer is installed on the relevant client and server. Biblio books remain readable without it.
 
-Still stuck? Open a report on the [Biblio issue tracker](https://github.com/beeboee/biblio/issues) and include the Biblio version, Minecraft/NeoForge versions, relevant logs, reproduction steps, and the integration JSON if applicable.
-
+Still stuck? Follow [Support and Bug Reports](Support) and include the Biblio version, Minecraft/NeoForge versions, relevant logs, reproduction steps, and the integration JSON if applicable.

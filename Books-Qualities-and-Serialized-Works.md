@@ -51,5 +51,4 @@ With Scholar installed, signature ink is varied and additional visual presentati
 
 A serialized work's command and loot-table entry points to the work as a whole. Selection then chooses one physical volume from that work. Volume metadata identifies the work, division, part, and place in the full series.
 
-Use the generated [catalog](https://github.com/beeboee/biblio/blob/main/CATALOG.md) to see every physical volume. Operators can also create an organized complete collection; see [Catalog and Commands](Catalog-and-Commands).
-
+Use the [Full Biblio Catalog](Full-Catalog) to see every physical volume. Operators can also create an organized complete collection; see [Catalog and Commands](Catalog-and-Commands).

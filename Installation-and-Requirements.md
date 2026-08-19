@@ -33,7 +33,7 @@ For multiplayer, install the same Biblio JAR on the server and on connecting cli
 
 ## Optional Scholar integration
 
-[Scholar](https://www.curseforge.com/minecraft/mc-mods/scholar) 1.2.4 or newer adds story-themed covers, enhanced title-page presentation, varied signature ink, and animated effects for the lowest-condition copies. Biblio remains readable without Scholar.
+Scholar 1.2.4 or newer adds story-themed covers, enhanced title-page presentation, varied signature ink, and animated effects for the lowest-condition copies. Biblio remains readable without Scholar. See [Scholar Compatibility](Scholar-Compatibility) for details.
 
 Install Scholar on both sides when using it on a multiplayer server.
 
@@ -50,4 +50,3 @@ Biblio can be added to an existing world, but loot that has already been generat
 Back up the world first. Removing the mod removes Biblio's loot injection and command interface; existing written-book items may remain in inventories or containers, but optional presentation supplied by other mods may no longer appear as before.
 
 Next: [Getting Started](Getting-Started)
-
