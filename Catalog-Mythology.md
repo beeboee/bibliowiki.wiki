@@ -1,30 +1,31 @@
 # Catalog: Mythology
 
-Mythology — 117 works · 378 physical books
+Mythology — 117 works · 427 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>Mythology</strong> — 117 works · 378 physical books</summary>
+<summary><strong>Mythology</strong> — 117 works · 427 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Egyptian</strong> — 9 works · 23 physical books</summary>
+<summary><strong>Egyptian</strong> — 9 works · 30 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Isis and Osiris According to Classical Writers</strong> — 3 physical books</summary>
+<summary><strong>Isis and Osiris According to Classical Writers</strong> — 4 physical books</summary>
 <p>Ancient Egyptian literary tradition; Translated and edited by E. Wallis Budge; from <em>Legends of the Gods</em>; Project Gutenberg #9411</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 3</li>
-<li><strong>Part II</strong> — Volume 2 of 3</li>
-<li><strong>Part III</strong> — Volume 3 of 3</li>
+<li><strong>Part I</strong> — Volume 1 of 4</li>
+<li><strong>Part II</strong> — Volume 2 of 4</li>
+<li><strong>Part III</strong> — Volume 3 of 4</li>
+<li><strong>Part IV</strong> — Volume 4 of 4</li>
 </ul>
 </details>
 </li>
@@ -61,20 +62,23 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Legend of Ra and the Snake-Bite</strong> — 7 physical books</summary>
+<summary><strong>The Legend of Ra and the Snake-Bite</strong> — 10 physical books</summary>
 <p>Ancient Egyptian literary tradition; Translated and edited by E. Wallis Budge; from <em>Legends of the Gods</em>; Project Gutenberg #9411</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 7</li>
-<li><strong>Part II</strong> — Volume 2 of 7</li>
-<li><strong>Part III</strong> — Volume 3 of 7</li>
-<li><strong>Part IV</strong> — Volume 4 of 7</li>
-<li><strong>Part V</strong> — Volume 5 of 7</li>
-<li><strong>Part VI</strong> — Volume 6 of 7</li>
-<li><strong>Part VII</strong> — Volume 7 of 7</li>
+<li><strong>Part I</strong> — Volume 1 of 10</li>
+<li><strong>Part II</strong> — Volume 2 of 10</li>
+<li><strong>Part III</strong> — Volume 3 of 10</li>
+<li><strong>Part IV</strong> — Volume 4 of 10</li>
+<li><strong>Part V</strong> — Volume 5 of 10</li>
+<li><strong>Part VI</strong> — Volume 6 of 10</li>
+<li><strong>Part VII</strong> — Volume 7 of 10</li>
+<li><strong>Part VIII</strong> — Volume 8 of 10</li>
+<li><strong>Part IX</strong> — Volume 9 of 10</li>
+<li><strong>Part X</strong> — Volume 10 of 10</li>
 </ul>
 </details>
 </li>
@@ -90,20 +94,23 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Legend of the Destruction of Mankind</strong> — 7 physical books</summary>
+<summary><strong>The Legend of the Destruction of Mankind</strong> — 10 physical books</summary>
 <p>Ancient Egyptian literary tradition; Translated and edited by E. Wallis Budge; from <em>Legends of the Gods</em>; Project Gutenberg #9411</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 7</li>
-<li><strong>Part II</strong> — Volume 2 of 7</li>
-<li><strong>Part III</strong> — Volume 3 of 7</li>
-<li><strong>Part IV</strong> — Volume 4 of 7</li>
-<li><strong>Part V</strong> — Volume 5 of 7</li>
-<li><strong>Part VI</strong> — Volume 6 of 7</li>
-<li><strong>Part VII</strong> — Volume 7 of 7</li>
+<li><strong>Part I</strong> — Volume 1 of 10</li>
+<li><strong>Part II</strong> — Volume 2 of 10</li>
+<li><strong>Part III</strong> — Volume 3 of 10</li>
+<li><strong>Part IV</strong> — Volume 4 of 10</li>
+<li><strong>Part V</strong> — Volume 5 of 10</li>
+<li><strong>Part VI</strong> — Volume 6 of 10</li>
+<li><strong>Part VII</strong> — Volume 7 of 10</li>
+<li><strong>Part VIII</strong> — Volume 8 of 10</li>
+<li><strong>Part IX</strong> — Volume 9 of 10</li>
+<li><strong>Part X</strong> — Volume 10 of 10</li>
 </ul>
 </details>
 </li>
@@ -122,19 +129,20 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Greek</strong> — 39 works · 144 physical books</summary>
+<summary><strong>Greek</strong> — 39 works · 172 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Hesiod’s Works and Days</strong> — 2 physical books</summary>
+<summary><strong>Hesiod’s Works and Days</strong> — 3 physical books</summary>
 <p>Hesiod; Translated by Hugh G. Evelyn-White; from <em>Hesiod, The Homeric Hymns, and Homerica</em>; Project Gutenberg #348</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 2</li>
-<li><strong>Part II</strong> — Volume 2 of 2</li>
+<li><strong>Part I</strong> — Volume 1 of 3</li>
+<li><strong>Part II</strong> — Volume 2 of 3</li>
+<li><strong>Part III</strong> — Volume 3 of 3</li>
 </ul>
 </details>
 </li>
@@ -394,14 +402,14 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Argonautica</strong> — 14 physical books</summary>
+<summary><strong>The Argonautica</strong> — 20 physical books</summary>
 <p>Apollonius Rhodius; Translated by R. C. Seaton; from <em>The Argonautica</em>; Project Gutenberg #830</p>
 <ul>
 <li>
 <details>
 <summary><strong>BOOK I</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 14</li>
+<li><strong>Part I</strong> — Volume 1 of 20</li>
 </ul>
 </details>
 </li>
@@ -409,8 +417,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book I</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 2 of 14</li>
-<li><strong>Part III</strong> — Volume 3 of 14</li>
+<li><strong>Part II</strong> — Volume 2 of 20</li>
+<li><strong>Part III</strong> — Volume 3 of 20</li>
+<li><strong>Part IV</strong> — Volume 4 of 20</li>
+<li><strong>Part V</strong> — Volume 5 of 20</li>
 </ul>
 </details>
 </li>
@@ -418,7 +428,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK II</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 4 of 14</li>
+<li><strong>Part I</strong> — Volume 6 of 20</li>
 </ul>
 </details>
 </li>
@@ -426,8 +436,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book II</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 5 of 14</li>
-<li><strong>Part III</strong> — Volume 6 of 14</li>
+<li><strong>Part II</strong> — Volume 7 of 20</li>
+<li><strong>Part III</strong> — Volume 8 of 20</li>
+<li><strong>Part IV</strong> — Volume 9 of 20</li>
 </ul>
 </details>
 </li>
@@ -435,7 +446,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK III</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 7 of 14</li>
+<li><strong>Part I</strong> — Volume 10 of 20</li>
 </ul>
 </details>
 </li>
@@ -443,9 +454,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book III</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 8 of 14</li>
-<li><strong>Part III</strong> — Volume 9 of 14</li>
-<li><strong>Part IV</strong> — Volume 10 of 14</li>
+<li><strong>Part II</strong> — Volume 11 of 20</li>
+<li><strong>Part III</strong> — Volume 12 of 20</li>
+<li><strong>Part IV</strong> — Volume 13 of 20</li>
+<li><strong>Part V</strong> — Volume 14 of 20</li>
 </ul>
 </details>
 </li>
@@ -453,7 +465,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 11 of 14</li>
+<li><strong>Part I</strong> — Volume 15 of 20</li>
 </ul>
 </details>
 </li>
@@ -461,9 +473,11 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 12 of 14</li>
-<li><strong>Part III</strong> — Volume 13 of 14</li>
-<li><strong>Part IV</strong> — Volume 14 of 14</li>
+<li><strong>Part II</strong> — Volume 16 of 20</li>
+<li><strong>Part III</strong> — Volume 17 of 20</li>
+<li><strong>Part IV</strong> — Volume 18 of 20</li>
+<li><strong>Part V</strong> — Volume 19 of 20</li>
+<li><strong>Part VI</strong> — Volume 20 of 20</li>
 </ul>
 </details>
 </li>
@@ -472,14 +486,14 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Iliad</strong> — 53 physical books</summary>
+<summary><strong>The Iliad</strong> — 59 physical books</summary>
 <p>Homer; Translated by Edward, Earl of Derby; from <em>The Iliad of Homer</em>; Project Gutenberg #6150</p>
 <ul>
 <li>
 <details>
 <summary><strong>Front Matter</strong></summary>
 <ul>
-<li><strong>Volume 1 of 53</strong> — Volume 1 of 53</li>
+<li><strong>Volume 1 of 59</strong> — Volume 1 of 59</li>
 </ul>
 </details>
 </li>
@@ -487,8 +501,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK I.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 2 of 53</li>
-<li><strong>Part II</strong> — Volume 3 of 53</li>
+<li><strong>Part I</strong> — Volume 2 of 59</li>
+<li><strong>Part II</strong> — Volume 3 of 59</li>
 </ul>
 </details>
 </li>
@@ -496,9 +510,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK II.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 4 of 53</li>
-<li><strong>Part II</strong> — Volume 5 of 53</li>
-<li><strong>Part III</strong> — Volume 6 of 53</li>
+<li><strong>Part I</strong> — Volume 4 of 59</li>
+<li><strong>Part II</strong> — Volume 5 of 59</li>
+<li><strong>Part III</strong> — Volume 6 of 59</li>
 </ul>
 </details>
 </li>
@@ -506,8 +520,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK III.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 7 of 53</li>
-<li><strong>Part II</strong> — Volume 8 of 53</li>
+<li><strong>Part I</strong> — Volume 7 of 59</li>
+<li><strong>Part II</strong> — Volume 8 of 59</li>
 </ul>
 </details>
 </li>
@@ -515,8 +529,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IV.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 9 of 53</li>
-<li><strong>Part II</strong> — Volume 10 of 53</li>
+<li><strong>Part I</strong> — Volume 9 of 59</li>
+<li><strong>Part II</strong> — Volume 10 of 59</li>
 </ul>
 </details>
 </li>
@@ -524,9 +538,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK V.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 11 of 53</li>
-<li><strong>Part II</strong> — Volume 12 of 53</li>
-<li><strong>Part III</strong> — Volume 13 of 53</li>
+<li><strong>Part I</strong> — Volume 11 of 59</li>
+<li><strong>Part II</strong> — Volume 12 of 59</li>
+<li><strong>Part III</strong> — Volume 13 of 59</li>
 </ul>
 </details>
 </li>
@@ -534,8 +548,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VI.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 14 of 53</li>
-<li><strong>Part II</strong> — Volume 15 of 53</li>
+<li><strong>Part I</strong> — Volume 14 of 59</li>
+<li><strong>Part II</strong> — Volume 15 of 59</li>
 </ul>
 </details>
 </li>
@@ -543,8 +557,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 16 of 53</li>
-<li><strong>Part II</strong> — Volume 17 of 53</li>
+<li><strong>Part I</strong> — Volume 16 of 59</li>
+<li><strong>Part II</strong> — Volume 17 of 59</li>
 </ul>
 </details>
 </li>
@@ -552,8 +566,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VIII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 18 of 53</li>
-<li><strong>Part II</strong> — Volume 19 of 53</li>
+<li><strong>Part I</strong> — Volume 18 of 59</li>
+<li><strong>Part II</strong> — Volume 19 of 59</li>
 </ul>
 </details>
 </li>
@@ -561,8 +575,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IX.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 20 of 53</li>
-<li><strong>Part II</strong> — Volume 21 of 53</li>
+<li><strong>Part I</strong> — Volume 20 of 59</li>
+<li><strong>Part II</strong> — Volume 21 of 59</li>
+<li><strong>Part III</strong> — Volume 22 of 59</li>
 </ul>
 </details>
 </li>
@@ -570,8 +585,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK X.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 22 of 53</li>
-<li><strong>Part II</strong> — Volume 23 of 53</li>
+<li><strong>Part I</strong> — Volume 23 of 59</li>
+<li><strong>Part II</strong> — Volume 24 of 59</li>
 </ul>
 </details>
 </li>
@@ -579,8 +594,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XI.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 24 of 53</li>
-<li><strong>Part II</strong> — Volume 25 of 53</li>
+<li><strong>Part I</strong> — Volume 25 of 59</li>
+<li><strong>Part II</strong> — Volume 26 of 59</li>
+<li><strong>Part III</strong> — Volume 27 of 59</li>
 </ul>
 </details>
 </li>
@@ -588,8 +604,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 26 of 53</li>
-<li><strong>Part II</strong> — Volume 27 of 53</li>
+<li><strong>Part I</strong> — Volume 28 of 59</li>
+<li><strong>Part II</strong> — Volume 29 of 59</li>
 </ul>
 </details>
 </li>
@@ -597,8 +613,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 28 of 53</li>
-<li><strong>Part II</strong> — Volume 29 of 53</li>
+<li><strong>Part I</strong> — Volume 30 of 59</li>
+<li><strong>Part II</strong> — Volume 31 of 59</li>
+<li><strong>Part III</strong> — Volume 32 of 59</li>
 </ul>
 </details>
 </li>
@@ -606,8 +623,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIV.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 30 of 53</li>
-<li><strong>Part II</strong> — Volume 31 of 53</li>
+<li><strong>Part I</strong> — Volume 33 of 59</li>
+<li><strong>Part II</strong> — Volume 34 of 59</li>
 </ul>
 </details>
 </li>
@@ -615,8 +632,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XV.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 32 of 53</li>
-<li><strong>Part II</strong> — Volume 33 of 53</li>
+<li><strong>Part I</strong> — Volume 35 of 59</li>
+<li><strong>Part II</strong> — Volume 36 of 59</li>
+<li><strong>Part III</strong> — Volume 37 of 59</li>
 </ul>
 </details>
 </li>
@@ -624,9 +642,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVI.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 34 of 53</li>
-<li><strong>Part II</strong> — Volume 35 of 53</li>
-<li><strong>Part III</strong> — Volume 36 of 53</li>
+<li><strong>Part I</strong> — Volume 38 of 59</li>
+<li><strong>Part II</strong> — Volume 39 of 59</li>
+<li><strong>Part III</strong> — Volume 40 of 59</li>
 </ul>
 </details>
 </li>
@@ -634,8 +652,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 37 of 53</li>
-<li><strong>Part II</strong> — Volume 38 of 53</li>
+<li><strong>Part I</strong> — Volume 41 of 59</li>
+<li><strong>Part II</strong> — Volume 42 of 59</li>
+<li><strong>Part III</strong> — Volume 43 of 59</li>
 </ul>
 </details>
 </li>
@@ -643,8 +662,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVIII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 39 of 53</li>
-<li><strong>Part II</strong> — Volume 40 of 53</li>
+<li><strong>Part I</strong> — Volume 44 of 59</li>
+<li><strong>Part II</strong> — Volume 45 of 59</li>
 </ul>
 </details>
 </li>
@@ -652,7 +671,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIX.</strong></summary>
 <ul>
-<li><strong>Volume 41 of 53</strong> — Volume 41 of 53</li>
+<li><strong>Part I</strong> — Volume 46 of 59</li>
+<li><strong>Part II</strong> — Volume 47 of 59</li>
 </ul>
 </details>
 </li>
@@ -660,8 +680,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XX.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 42 of 53</li>
-<li><strong>Part II</strong> — Volume 43 of 53</li>
+<li><strong>Part I</strong> — Volume 48 of 59</li>
+<li><strong>Part II</strong> — Volume 49 of 59</li>
 </ul>
 </details>
 </li>
@@ -669,8 +689,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXI.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 44 of 53</li>
-<li><strong>Part II</strong> — Volume 45 of 53</li>
+<li><strong>Part I</strong> — Volume 50 of 59</li>
+<li><strong>Part II</strong> — Volume 51 of 59</li>
 </ul>
 </details>
 </li>
@@ -678,8 +698,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 46 of 53</li>
-<li><strong>Part II</strong> — Volume 47 of 53</li>
+<li><strong>Part I</strong> — Volume 52 of 59</li>
+<li><strong>Part II</strong> — Volume 53 of 59</li>
 </ul>
 </details>
 </li>
@@ -687,9 +707,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXIII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 48 of 53</li>
-<li><strong>Part II</strong> — Volume 49 of 53</li>
-<li><strong>Part III</strong> — Volume 50 of 53</li>
+<li><strong>Part I</strong> — Volume 54 of 59</li>
+<li><strong>Part II</strong> — Volume 55 of 59</li>
+<li><strong>Part III</strong> — Volume 56 of 59</li>
 </ul>
 </details>
 </li>
@@ -697,9 +717,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXIV.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 51 of 53</li>
-<li><strong>Part II</strong> — Volume 52 of 53</li>
-<li><strong>Part III</strong> — Volume 53 of 53</li>
+<li><strong>Part I</strong> — Volume 57 of 59</li>
+<li><strong>Part II</strong> — Volume 58 of 59</li>
+<li><strong>Part III</strong> — Volume 59 of 59</li>
 </ul>
 </details>
 </li>
@@ -708,14 +728,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Odyssey</strong> — 36 physical books</summary>
+<summary><strong>The Odyssey</strong> — 50 physical books</summary>
 <p>Homer; Translated by Samuel Butler; from <em>The Odyssey</em>; Project Gutenberg #1727</p>
 <ul>
 <li>
 <details>
 <summary><strong>BOOK I</strong></summary>
 <ul>
-<li><strong>Volume 1 of 36</strong> — Volume 1 of 36</li>
+<li><strong>Part I</strong> — Volume 1 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book I</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 2 of 50</li>
 </ul>
 </details>
 </li>
@@ -723,7 +751,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK II</strong></summary>
 <ul>
-<li><strong>Volume 2 of 36</strong> — Volume 2 of 36</li>
+<li><strong>Part I</strong> — Volume 3 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book II</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 4 of 50</li>
 </ul>
 </details>
 </li>
@@ -731,7 +767,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK III</strong></summary>
 <ul>
-<li><strong>Volume 3 of 36</strong> — Volume 3 of 36</li>
+<li><strong>Part I</strong> — Volume 5 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book III</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 6 of 50</li>
 </ul>
 </details>
 </li>
@@ -739,7 +783,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 4 of 36</li>
+<li><strong>Part I</strong> — Volume 7 of 50</li>
 </ul>
 </details>
 </li>
@@ -747,7 +791,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 5 of 36</li>
+<li><strong>Part II</strong> — Volume 8 of 50</li>
+<li><strong>Part III</strong> — Volume 9 of 50</li>
 </ul>
 </details>
 </li>
@@ -755,7 +800,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK V</strong></summary>
 <ul>
-<li><strong>Volume 6 of 36</strong> — Volume 6 of 36</li>
+<li><strong>Part I</strong> — Volume 10 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book V</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 11 of 50</li>
 </ul>
 </details>
 </li>
@@ -763,7 +816,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VI</strong></summary>
 <ul>
-<li><strong>Volume 7 of 36</strong> — Volume 7 of 36</li>
+<li><strong>Volume 12 of 50</strong> — Volume 12 of 50</li>
 </ul>
 </details>
 </li>
@@ -771,7 +824,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VII</strong></summary>
 <ul>
-<li><strong>Volume 8 of 36</strong> — Volume 8 of 36</li>
+<li><strong>Volume 13 of 50</strong> — Volume 13 of 50</li>
 </ul>
 </details>
 </li>
@@ -779,7 +832,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VIII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 9 of 36</li>
+<li><strong>Part I</strong> — Volume 14 of 50</li>
 </ul>
 </details>
 </li>
@@ -787,7 +840,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VIII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 10 of 36</li>
+<li><strong>Part II</strong> — Volume 15 of 50</li>
 </ul>
 </details>
 </li>
@@ -795,7 +848,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IX</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 11 of 36</li>
+<li><strong>Part I</strong> — Volume 16 of 50</li>
 </ul>
 </details>
 </li>
@@ -803,7 +856,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 12 of 36</li>
+<li><strong>Part II</strong> — Volume 17 of 50</li>
 </ul>
 </details>
 </li>
@@ -811,7 +864,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK X</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 13 of 36</li>
+<li><strong>Part I</strong> — Volume 18 of 50</li>
 </ul>
 </details>
 </li>
@@ -819,7 +872,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book X</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 14 of 36</li>
+<li><strong>Part II</strong> — Volume 19 of 50</li>
 </ul>
 </details>
 </li>
@@ -827,7 +880,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XI</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 15 of 36</li>
+<li><strong>Part I</strong> — Volume 20 of 50</li>
 </ul>
 </details>
 </li>
@@ -835,7 +888,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 16 of 36</li>
+<li><strong>Part II</strong> — Volume 21 of 50</li>
 </ul>
 </details>
 </li>
@@ -843,7 +896,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XII</strong></summary>
 <ul>
-<li><strong>Volume 17 of 36</strong> — Volume 17 of 36</li>
+<li><strong>Part I</strong> — Volume 22 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 23 of 50</li>
 </ul>
 </details>
 </li>
@@ -851,7 +912,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIII</strong></summary>
 <ul>
-<li><strong>Volume 18 of 36</strong> — Volume 18 of 36</li>
+<li><strong>Part I</strong> — Volume 24 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XIII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 25 of 50</li>
 </ul>
 </details>
 </li>
@@ -859,7 +928,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 19 of 36</li>
+<li><strong>Part I</strong> — Volume 26 of 50</li>
 </ul>
 </details>
 </li>
@@ -867,7 +936,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XIV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 20 of 36</li>
+<li><strong>Part II</strong> — Volume 27 of 50</li>
 </ul>
 </details>
 </li>
@@ -875,7 +944,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 21 of 36</li>
+<li><strong>Part I</strong> — Volume 28 of 50</li>
 </ul>
 </details>
 </li>
@@ -883,7 +952,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 22 of 36</li>
+<li><strong>Part II</strong> — Volume 29 of 50</li>
 </ul>
 </details>
 </li>
@@ -891,7 +960,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVI</strong></summary>
 <ul>
-<li><strong>Volume 23 of 36</strong> — Volume 23 of 36</li>
+<li><strong>Part I</strong> — Volume 30 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XVI</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 31 of 50</li>
 </ul>
 </details>
 </li>
@@ -899,7 +976,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 24 of 36</li>
+<li><strong>Part I</strong> — Volume 32 of 50</li>
 </ul>
 </details>
 </li>
@@ -907,7 +984,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XVII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 25 of 36</li>
+<li><strong>Part II</strong> — Volume 33 of 50</li>
 </ul>
 </details>
 </li>
@@ -915,7 +992,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XVIII</strong></summary>
 <ul>
-<li><strong>Volume 26 of 36</strong> — Volume 26 of 36</li>
+<li><strong>Part I</strong> — Volume 34 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XVIII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 35 of 50</li>
 </ul>
 </details>
 </li>
@@ -923,7 +1008,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XIX</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 27 of 36</li>
+<li><strong>Part I</strong> — Volume 36 of 50</li>
 </ul>
 </details>
 </li>
@@ -931,7 +1016,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XIX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 28 of 36</li>
+<li><strong>Part II</strong> — Volume 37 of 50</li>
 </ul>
 </details>
 </li>
@@ -939,7 +1024,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XX</strong></summary>
 <ul>
-<li><strong>Volume 29 of 36</strong> — Volume 29 of 36</li>
+<li><strong>Part I</strong> — Volume 38 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XX</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 39 of 50</li>
 </ul>
 </details>
 </li>
@@ -947,7 +1040,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXI</strong></summary>
 <ul>
-<li><strong>Volume 30 of 36</strong> — Volume 30 of 36</li>
+<li><strong>Part I</strong> — Volume 40 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XXI</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 41 of 50</li>
 </ul>
 </details>
 </li>
@@ -955,7 +1056,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXII</strong></summary>
 <ul>
-<li><strong>Volume 31 of 36</strong> — Volume 31 of 36</li>
+<li><strong>Part I</strong> — Volume 42 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XXII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 43 of 50</li>
 </ul>
 </details>
 </li>
@@ -963,7 +1072,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXIII</strong></summary>
 <ul>
-<li><strong>Volume 32 of 36</strong> — Volume 32 of 36</li>
+<li><strong>Part I</strong> — Volume 44 of 50</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book XXIII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 45 of 50</li>
 </ul>
 </details>
 </li>
@@ -971,7 +1088,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XXIV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 33 of 36</li>
+<li><strong>Part I</strong> — Volume 46 of 50</li>
 </ul>
 </details>
 </li>
@@ -979,9 +1096,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XXIV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 34 of 36</li>
-<li><strong>Part III</strong> — Volume 35 of 36</li>
-<li><strong>Part IV</strong> — Volume 36 of 36</li>
+<li><strong>Part II</strong> — Volume 47 of 50</li>
+<li><strong>Part III</strong> — Volume 48 of 50</li>
+<li><strong>Part IV</strong> — Volume 49 of 50</li>
+<li><strong>Part V</strong> — Volume 50 of 50</li>
 </ul>
 </details>
 </li>
@@ -990,9 +1108,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Shield of Heracles</strong></summary>
+<summary><strong>The Shield of Heracles</strong> — 2 physical books</summary>
 <p>Hesiod; Translated by Hugh G. Evelyn-White; from <em>Hesiod, The Homeric Hymns, and Homerica</em>; Project Gutenberg #348</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1487,7 +1615,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Norse</strong> — 65 works · 84 physical books</summary>
+<summary><strong>Norse</strong> — 65 works · 90 physical books</summary>
 <ul>
 <li>
 <details>
@@ -1554,9 +1682,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Fafnismol</strong></summary>
+<summary><strong>Fafnismol</strong> — 2 physical books</summary>
 <p>Old Norse poetic tradition; Translated by Henry Adams Bellows; from <em>The Poetic Edda</em>; Project Gutenberg #73533</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1616,9 +1754,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Guthrunarkvitha II, en Forna</strong></summary>
+<summary><strong>Guthrunarkvitha II, en Forna</strong> — 2 physical books</summary>
 <p>Old Norse poetic tradition; Translated by Henry Adams Bellows; from <em>The Poetic Edda</em>; Project Gutenberg #73533</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1644,9 +1792,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Harbarthsljoth</strong></summary>
+<summary><strong>Harbarthsljoth</strong> — 2 physical books</summary>
 <p>Old Norse poetic tradition; Translated by Henry Adams Bellows; from <em>The Poetic Edda</em>; Project Gutenberg #73533</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1866,9 +2024,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Reginsmol</strong></summary>
+<summary><strong>Reginsmol</strong> — 2 physical books</summary>
 <p>Old Norse poetic tradition; Translated by Henry Adams Bellows; from <em>The Poetic Edda</em>; Project Gutenberg #73533</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -2032,9 +2200,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Thor’s Adventures</strong></summary>
+<summary><strong>Thor’s Adventures</strong> — 2 physical books</summary>
 <p>Snorri Sturluson; Translated by Rasmus B. Anderson; from <em>The Younger Edda</em>; Project Gutenberg #18947</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -2053,9 +2231,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Vafthruthnismol</strong></summary>
+<summary><strong>Vafthruthnismol</strong> — 2 physical books</summary>
 <p>Old Norse poetic tradition; Translated by Henry Adams Bellows; from <em>The Poetic Edda</em>; Project Gutenberg #73533</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -2112,7 +2300,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Roman</strong> — 2 works · 73 physical books</summary>
+<summary><strong>Roman</strong> — 2 works · 81 physical books</summary>
 <ul>
 <li>
 <details>
@@ -2268,14 +2456,14 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Aeneid</strong> — 34 physical books</summary>
+<summary><strong>The Aeneid</strong> — 42 physical books</summary>
 <p>Virgil; Translated by John Dryden; from <em>The Aeneid</em>; Project Gutenberg #228</p>
 <ul>
 <li>
 <details>
 <summary><strong>Front Matter</strong></summary>
 <ul>
-<li><strong>Volume 1 of 34</strong> — Volume 1 of 34</li>
+<li><strong>Volume 1 of 42</strong> — Volume 1 of 42</li>
 </ul>
 </details>
 </li>
@@ -2283,7 +2471,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK I</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 2 of 34</li>
+<li><strong>Part I</strong> — Volume 2 of 42</li>
 </ul>
 </details>
 </li>
@@ -2291,8 +2479,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book I</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 3 of 34</li>
-<li><strong>Part III</strong> — Volume 4 of 34</li>
+<li><strong>Part II</strong> — Volume 3 of 42</li>
+<li><strong>Part III</strong> — Volume 4 of 42</li>
 </ul>
 </details>
 </li>
@@ -2300,7 +2488,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK II</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 5 of 34</li>
+<li><strong>Part I</strong> — Volume 5 of 42</li>
 </ul>
 </details>
 </li>
@@ -2308,8 +2496,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book II</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 6 of 34</li>
-<li><strong>Part III</strong> — Volume 7 of 34</li>
+<li><strong>Part II</strong> — Volume 6 of 42</li>
+<li><strong>Part III</strong> — Volume 7 of 42</li>
 </ul>
 </details>
 </li>
@@ -2317,7 +2505,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK III</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 8 of 34</li>
+<li><strong>Part I</strong> — Volume 8 of 42</li>
 </ul>
 </details>
 </li>
@@ -2325,7 +2513,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book III</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 9 of 34</li>
+<li><strong>Part II</strong> — Volume 9 of 42</li>
+<li><strong>Part III</strong> — Volume 10 of 42</li>
 </ul>
 </details>
 </li>
@@ -2333,7 +2522,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 34</li>
+<li><strong>Part I</strong> — Volume 11 of 42</li>
 </ul>
 </details>
 </li>
@@ -2341,7 +2530,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 11 of 34</li>
+<li><strong>Part II</strong> — Volume 12 of 42</li>
+<li><strong>Part III</strong> — Volume 13 of 42</li>
 </ul>
 </details>
 </li>
@@ -2349,7 +2539,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK V</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 12 of 34</li>
+<li><strong>Part I</strong> — Volume 14 of 42</li>
 </ul>
 </details>
 </li>
@@ -2357,8 +2547,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book V</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 13 of 34</li>
-<li><strong>Part III</strong> — Volume 14 of 34</li>
+<li><strong>Part II</strong> — Volume 15 of 42</li>
+<li><strong>Part III</strong> — Volume 16 of 42</li>
+<li><strong>Part IV</strong> — Volume 17 of 42</li>
 </ul>
 </details>
 </li>
@@ -2366,7 +2557,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VI</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 15 of 34</li>
+<li><strong>Part I</strong> — Volume 18 of 42</li>
 </ul>
 </details>
 </li>
@@ -2374,8 +2565,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 16 of 34</li>
-<li><strong>Part III</strong> — Volume 17 of 34</li>
+<li><strong>Part II</strong> — Volume 19 of 42</li>
+<li><strong>Part III</strong> — Volume 20 of 42</li>
+<li><strong>Part IV</strong> — Volume 21 of 42</li>
 </ul>
 </details>
 </li>
@@ -2383,7 +2575,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 18 of 34</li>
+<li><strong>Part I</strong> — Volume 22 of 42</li>
 </ul>
 </details>
 </li>
@@ -2391,8 +2583,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 19 of 34</li>
-<li><strong>Part III</strong> — Volume 20 of 34</li>
+<li><strong>Part II</strong> — Volume 23 of 42</li>
+<li><strong>Part III</strong> — Volume 24 of 42</li>
 </ul>
 </details>
 </li>
@@ -2400,7 +2592,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK VIII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 21 of 34</li>
+<li><strong>Part I</strong> — Volume 25 of 42</li>
 </ul>
 </details>
 </li>
@@ -2408,7 +2600,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VIII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 22 of 34</li>
+<li><strong>Part II</strong> — Volume 26 of 42</li>
+<li><strong>Part III</strong> — Volume 27 of 42</li>
 </ul>
 </details>
 </li>
@@ -2416,7 +2609,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK IX</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 23 of 34</li>
+<li><strong>Part I</strong> — Volume 28 of 42</li>
 </ul>
 </details>
 </li>
@@ -2424,8 +2617,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 24 of 34</li>
-<li><strong>Part III</strong> — Volume 25 of 34</li>
+<li><strong>Part II</strong> — Volume 29 of 42</li>
+<li><strong>Part III</strong> — Volume 30 of 42</li>
 </ul>
 </details>
 </li>
@@ -2433,7 +2626,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK X</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 26 of 34</li>
+<li><strong>Part I</strong> — Volume 31 of 42</li>
 </ul>
 </details>
 </li>
@@ -2441,8 +2634,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book X</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 27 of 34</li>
-<li><strong>Part III</strong> — Volume 28 of 34</li>
+<li><strong>Part II</strong> — Volume 32 of 42</li>
+<li><strong>Part III</strong> — Volume 33 of 42</li>
+<li><strong>Part IV</strong> — Volume 34 of 42</li>
 </ul>
 </details>
 </li>
@@ -2450,7 +2644,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XI</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 29 of 34</li>
+<li><strong>Part I</strong> — Volume 35 of 42</li>
 </ul>
 </details>
 </li>
@@ -2458,8 +2652,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 30 of 34</li>
-<li><strong>Part III</strong> — Volume 31 of 34</li>
+<li><strong>Part II</strong> — Volume 36 of 42</li>
+<li><strong>Part III</strong> — Volume 37 of 42</li>
+<li><strong>Part IV</strong> — Volume 38 of 42</li>
 </ul>
 </details>
 </li>
@@ -2467,7 +2662,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK XII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 32 of 34</li>
+<li><strong>Part I</strong> — Volume 39 of 42</li>
 </ul>
 </details>
 </li>
@@ -2475,8 +2670,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 33 of 34</li>
-<li><strong>Part III</strong> — Volume 34 of 34</li>
+<li><strong>Part II</strong> — Volume 40 of 42</li>
+<li><strong>Part III</strong> — Volume 41 of 42</li>
+<li><strong>Part IV</strong> — Volume 42 of 42</li>
 </ul>
 </details>
 </li>

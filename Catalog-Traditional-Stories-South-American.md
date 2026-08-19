@@ -2,7 +2,7 @@
 
 South American — 2 works · 37 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>

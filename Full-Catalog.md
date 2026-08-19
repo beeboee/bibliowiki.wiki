@@ -1,19 +1,19 @@
 # Full Catalog
 
-This is the catalog embedded in the installed **Biblio 1.0.3 for NeoForge 1.21.1** build. The catalog is divided into linked pages so GitHub Wiki can render it reliably.
+This is the catalog embedded in the validated **Biblio 1.0.5 for Minecraft 1.21.1** build. The catalog is divided into linked pages so GitHub Wiki can render it reliably.
 
-**Catalog snapshot: 763 works · 7,247 physical books**
+**Catalog snapshot: 848 works · 12,983 physical books**
 
 ## Browse by category
 
-- [Mythology](Catalog-Mythology) — 117 works · 378 physical books
-- [Traditional Stories](Catalog-Traditional-Stories) — 188 works · 2,193 physical books
-- [Fairy Tales & Folklore](Catalog-Fairy-Tales-and-Folklore) — 221 works · 237 physical books
+- [Mythology](Catalog-Mythology) — 117 works · 427 physical books
+- [Traditional Stories](Catalog-Traditional-Stories) — 188 works · 2,281 physical books
+- [Fairy Tales & Folklore](Catalog-Fairy-Tales-and-Folklore) — 221 works · 247 physical books
 - [Fables](Catalog-Fables) — 78 works · 78 physical books
-- [Literature](Catalog-Literature) — 120 works · 3,381 physical books
-- [Nonfiction](Catalog-Nonfiction) — 11 works · 253 physical books
-- [History](Catalog-History) — 18 works · 400 physical books
-- [Science](Catalog-Science) — 10 works · 327 physical books
+- [Literature](Catalog-Literature) — 155 works · 6,284 physical books
+- [Nonfiction](Catalog-Nonfiction) — 60 works · 2,785 physical books
+- [History](Catalog-History) — 19 works · 503 physical books
+- [Science](Catalog-Science) — 10 works · 378 physical books
 
 ## How to read the catalog
 

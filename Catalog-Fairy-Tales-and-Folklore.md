@@ -1,17 +1,17 @@
 # Catalog: Fairy Tales & Folklore
 
-Fairy Tales & Folklore — 221 works · 237 physical books
+Fairy Tales & Folklore — 221 works · 247 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>Fairy Tales &amp; Folklore</strong> — 221 works · 237 physical books</summary>
+<summary><strong>Fairy Tales &amp; Folklore</strong> — 221 works · 247 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Celtic</strong> — 25 works · 29 physical books</summary>
+<summary><strong>Celtic</strong> — 25 works · 32 physical books</summary>
 <ul>
 <li>
 <details>
@@ -116,24 +116,35 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Battle Of The Birds</strong></summary>
-<p>Joseph Jacobs; Project Gutenberg #7885</p>
-<p>Pristine First Edition</p>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>The Field Of Boliauns</strong> — 4 physical books</summary>
+<summary><strong>The Battle Of The Birds</strong> — 2 physical books</summary>
 <p>Joseph Jacobs; Project Gutenberg #7885</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 4</li>
-<li><strong>Part II</strong> — Volume 2 of 4</li>
-<li><strong>Part III</strong> — Volume 3 of 4</li>
-<li><strong>Part IV</strong> — Volume 4 of 4</li>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>The Field Of Boliauns</strong> — 5 physical books</summary>
+<p>Joseph Jacobs; Project Gutenberg #7885</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 5</li>
+<li><strong>Part II</strong> — Volume 2 of 5</li>
+<li><strong>Part III</strong> — Volume 3 of 5</li>
+<li><strong>Part IV</strong> — Volume 4 of 5</li>
+<li><strong>Part V</strong> — Volume 5 of 5</li>
 </ul>
 </details>
 </li>
@@ -184,9 +195,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Story Of Deirdre</strong></summary>
+<summary><strong>The Story Of Deirdre</strong> — 2 physical books</summary>
 <p>Joseph Jacobs; Project Gutenberg #7885</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -215,7 +236,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Chinese</strong> — 73 works · 75 physical books</summary>
+<summary><strong>Chinese</strong> — 73 works · 76 physical books</summary>
 <ul>
 <li>
 <details>
@@ -359,16 +380,17 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Ape Sun Wu Kung</strong> — 3 physical books</summary>
+<summary><strong>The Ape Sun Wu Kung</strong> — 4 physical books</summary>
 <p>Traditional Chinese / R. Wilhelm; Project Gutenberg #29939</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 3</li>
-<li><strong>Part II</strong> — Volume 2 of 3</li>
-<li><strong>Part III</strong> — Volume 3 of 3</li>
+<li><strong>Part I</strong> — Volume 1 of 4</li>
+<li><strong>Part II</strong> — Volume 2 of 4</li>
+<li><strong>Part III</strong> — Volume 3 of 4</li>
+<li><strong>Part IV</strong> — Volume 4 of 4</li>
 </ul>
 </details>
 </li>
@@ -744,7 +766,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Danish</strong> — 18 works · 23 physical books</summary>
+<summary><strong>Danish</strong> — 18 works · 25 physical books</summary>
 <ul>
 <li>
 <details>
@@ -856,16 +878,17 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Shoes Of Fortune</strong> — 3 physical books</summary>
+<summary><strong>The Shoes Of Fortune</strong> — 4 physical books</summary>
 <p>Hans Christian Andersen; Project Gutenberg #1597</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 3</li>
-<li><strong>Part II</strong> — Volume 2 of 3</li>
-<li><strong>Part III</strong> — Volume 3 of 3</li>
+<li><strong>Part I</strong> — Volume 1 of 4</li>
+<li><strong>Part II</strong> — Volume 2 of 4</li>
+<li><strong>Part III</strong> — Volume 3 of 4</li>
+<li><strong>Part IV</strong> — Volume 4 of 4</li>
 </ul>
 </details>
 </li>
@@ -874,16 +897,17 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Snow Queen</strong> — 3 physical books</summary>
+<summary><strong>The Snow Queen</strong> — 4 physical books</summary>
 <p>Hans Christian Andersen; Project Gutenberg #1597</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 3</li>
-<li><strong>Part II</strong> — Volume 2 of 3</li>
-<li><strong>Part III</strong> — Volume 3 of 3</li>
+<li><strong>Part I</strong> — Volume 1 of 4</li>
+<li><strong>Part II</strong> — Volume 2 of 4</li>
+<li><strong>Part III</strong> — Volume 3 of 4</li>
+<li><strong>Part IV</strong> — Volume 4 of 4</li>
 </ul>
 </details>
 </li>
@@ -1315,7 +1339,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Indian</strong> — 28 works · 29 physical books</summary>
+<summary><strong>Indian</strong> — 28 works · 31 physical books</summary>
 <ul>
 <li>
 <details>
@@ -1354,9 +1378,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Loving Laili</strong></summary>
+<summary><strong>Loving Laili</strong> — 2 physical books</summary>
 <p>Joseph Jacobs; Project Gutenberg #7128</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1497,9 +1531,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Soothsayer'S Son</strong></summary>
+<summary><strong>The Soothsayer'S Son</strong> — 2 physical books</summary>
 <p>Joseph Jacobs; Project Gutenberg #7128</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1528,7 +1572,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Japanese</strong> — 20 works · 24 physical books</summary>
+<summary><strong>Japanese</strong> — 20 works · 26 physical books</summary>
 <ul>
 <li>
 <details>
@@ -1539,9 +1583,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Momotaro, Or The Story Of The Son Of A Peach</strong></summary>
+<summary><strong>Momotaro, Or The Story Of The Son Of A Peach</strong> — 2 physical books</summary>
 <p>Yei Theodora Ozaki; Project Gutenberg #4018</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>
@@ -1684,9 +1738,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Story Of Urashima Taro, The Fisher Lad</strong></summary>
+<summary><strong>The Story Of Urashima Taro, The Fisher Lad</strong> — 2 physical books</summary>
 <p>Yei Theodora Ozaki; Project Gutenberg #4018</p>
-<p>Pristine First Edition</p>
+<ul>
+<li>
+<details>
+<summary><strong>Complete Text</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 </li>
 <li>

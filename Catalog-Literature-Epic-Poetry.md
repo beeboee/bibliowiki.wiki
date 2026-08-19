@@ -1,29 +1,30 @@
 # Catalog: Literature — Epic Poetry
 
-Epic Poetry — 10 works · 666 physical books
+Epic Poetry — 10 works · 681 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>Epic Poetry</strong> — 10 works · 666 physical books</summary>
+<summary><strong>Epic Poetry</strong> — 10 works · 681 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>English</strong> — 1 works · 27 physical books</summary>
+<summary><strong>English</strong> — 1 works · 33 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Paradise Lost</strong> — 27 physical books</summary>
+<summary><strong>Paradise Lost</strong> — 33 physical books</summary>
 <p>John Milton; Project Gutenberg #26</p>
 <ul>
 <li>
 <details>
 <summary><strong>Book I</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 27</li>
-<li><strong>Part II</strong> — Volume 2 of 27</li>
+<li><strong>Part I</strong> — Volume 1 of 33</li>
+<li><strong>Part II</strong> — Volume 2 of 33</li>
+<li><strong>Part III</strong> — Volume 3 of 33</li>
 </ul>
 </details>
 </li>
@@ -31,9 +32,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book II</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 27</li>
-<li><strong>Part II</strong> — Volume 4 of 27</li>
-<li><strong>Part III</strong> — Volume 5 of 27</li>
+<li><strong>Part I</strong> — Volume 4 of 33</li>
+<li><strong>Part II</strong> — Volume 5 of 33</li>
+<li><strong>Part III</strong> — Volume 6 of 33</li>
 </ul>
 </details>
 </li>
@@ -41,8 +42,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book III</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 27</li>
-<li><strong>Part II</strong> — Volume 7 of 27</li>
+<li><strong>Part I</strong> — Volume 7 of 33</li>
+<li><strong>Part II</strong> — Volume 8 of 33</li>
 </ul>
 </details>
 </li>
@@ -50,8 +51,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IV</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 8 of 27</li>
-<li><strong>Part II</strong> — Volume 9 of 27</li>
+<li><strong>Part I</strong> — Volume 9 of 33</li>
+<li><strong>Part II</strong> — Volume 10 of 33</li>
+<li><strong>Part III</strong> — Volume 11 of 33</li>
 </ul>
 </details>
 </li>
@@ -59,8 +61,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book V</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 27</li>
-<li><strong>Part II</strong> — Volume 11 of 27</li>
+<li><strong>Part I</strong> — Volume 12 of 33</li>
+<li><strong>Part II</strong> — Volume 13 of 33</li>
+<li><strong>Part III</strong> — Volume 14 of 33</li>
 </ul>
 </details>
 </li>
@@ -68,8 +71,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VI</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 12 of 27</li>
-<li><strong>Part II</strong> — Volume 13 of 27</li>
+<li><strong>Part I</strong> — Volume 15 of 33</li>
+<li><strong>Part II</strong> — Volume 16 of 33</li>
+<li><strong>Part III</strong> — Volume 17 of 33</li>
 </ul>
 </details>
 </li>
@@ -77,8 +81,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 14 of 27</li>
-<li><strong>Part II</strong> — Volume 15 of 27</li>
+<li><strong>Part I</strong> — Volume 18 of 33</li>
+<li><strong>Part II</strong> — Volume 19 of 33</li>
 </ul>
 </details>
 </li>
@@ -86,8 +90,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book VIII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 16 of 27</li>
-<li><strong>Part II</strong> — Volume 17 of 27</li>
+<li><strong>Part I</strong> — Volume 20 of 33</li>
+<li><strong>Part II</strong> — Volume 21 of 33</li>
 </ul>
 </details>
 </li>
@@ -95,9 +99,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book IX</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 18 of 27</li>
-<li><strong>Part II</strong> — Volume 19 of 27</li>
-<li><strong>Part III</strong> — Volume 20 of 27</li>
+<li><strong>Part I</strong> — Volume 22 of 33</li>
+<li><strong>Part II</strong> — Volume 23 of 33</li>
+<li><strong>Part III</strong> — Volume 24 of 33</li>
+<li><strong>Part IV</strong> — Volume 25 of 33</li>
 </ul>
 </details>
 </li>
@@ -105,9 +110,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book X</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 21 of 27</li>
-<li><strong>Part II</strong> — Volume 22 of 27</li>
-<li><strong>Part III</strong> — Volume 23 of 27</li>
+<li><strong>Part I</strong> — Volume 26 of 33</li>
+<li><strong>Part II</strong> — Volume 27 of 33</li>
+<li><strong>Part III</strong> — Volume 28 of 33</li>
 </ul>
 </details>
 </li>
@@ -115,8 +120,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XI</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 24 of 27</li>
-<li><strong>Part II</strong> — Volume 25 of 27</li>
+<li><strong>Part I</strong> — Volume 29 of 33</li>
+<li><strong>Part II</strong> — Volume 30 of 33</li>
+<li><strong>Part III</strong> — Volume 31 of 33</li>
 </ul>
 </details>
 </li>
@@ -124,8 +130,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book XII</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 26 of 27</li>
-<li><strong>Part II</strong> — Volume 27 of 27</li>
+<li><strong>Part I</strong> — Volume 32 of 33</li>
+<li><strong>Part II</strong> — Volume 33 of 33</li>
 </ul>
 </details>
 </li>
@@ -137,18 +143,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Finnish &amp; Karelian</strong> — 1 works · 60 physical books</summary>
+<summary><strong>Finnish &amp; Karelian</strong> — 1 works · 61 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Kalevala</strong> — 60 physical books</summary>
+<summary><strong>The Kalevala</strong> — 61 physical books</summary>
 <p>Finnish and Karelian oral-poetic tradition; Compiled by Elias Lönnrot; translated by John Martin Crawford; Project Gutenberg #5186</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Kalevala : the Epic Poem of Finland — Complete</strong></summary>
 <ul>
-<li><strong>Volume 1 of 60</strong> — Volume 1 of 60</li>
+<li><strong>Volume 1 of 61</strong> — Volume 1 of 61</li>
 </ul>
 </details>
 </li>
@@ -156,9 +162,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Kalevala THE EPIC POEM OF FINLAND INTO ENGLISH</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 2 of 60</li>
-<li><strong>Part II</strong> — Volume 3 of 60</li>
-<li><strong>Part III</strong> — Volume 4 of 60</li>
+<li><strong>Part I</strong> — Volume 2 of 61</li>
+<li><strong>Part II</strong> — Volume 3 of 61</li>
+<li><strong>Part III</strong> — Volume 4 of 61</li>
+<li><strong>Part IV</strong> — Volume 5 of 61</li>
 </ul>
 </details>
 </li>
@@ -166,7 +173,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PROEM</strong></summary>
 <ul>
-<li><strong>Volume 5 of 60</strong> — Volume 5 of 60</li>
+<li><strong>Volume 6 of 61</strong> — Volume 6 of 61</li>
 </ul>
 </details>
 </li>
@@ -174,7 +181,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE I. BIRTH OF WAINAMOINEN.</strong></summary>
 <ul>
-<li><strong>Volume 6 of 60</strong> — Volume 6 of 60</li>
+<li><strong>Volume 7 of 61</strong> — Volume 7 of 61</li>
 </ul>
 </details>
 </li>
@@ -182,7 +189,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE II. WAINAMOINEN’S SOWING.</strong></summary>
 <ul>
-<li><strong>Volume 7 of 60</strong> — Volume 7 of 60</li>
+<li><strong>Volume 8 of 61</strong> — Volume 8 of 61</li>
 </ul>
 </details>
 </li>
@@ -190,7 +197,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE III. WAINAMOINEN AND YOUKAHAINEN.</strong></summary>
 <ul>
-<li><strong>Volume 8 of 60</strong> — Volume 8 of 60</li>
+<li><strong>Volume 9 of 61</strong> — Volume 9 of 61</li>
 </ul>
 </details>
 </li>
@@ -198,7 +205,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE IV. THE FATE OF AINO.</strong></summary>
 <ul>
-<li><strong>Volume 9 of 60</strong> — Volume 9 of 60</li>
+<li><strong>Volume 10 of 61</strong> — Volume 10 of 61</li>
 </ul>
 </details>
 </li>
@@ -206,7 +213,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE V. WAINAVOINEN’S LAMENTATION.</strong></summary>
 <ul>
-<li><strong>Volume 10 of 60</strong> — Volume 10 of 60</li>
+<li><strong>Volume 11 of 61</strong> — Volume 11 of 61</li>
 </ul>
 </details>
 </li>
@@ -214,7 +221,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE VI. WAINAMOINEN’S HAPLESS JOURNEY.</strong></summary>
 <ul>
-<li><strong>Volume 11 of 60</strong> — Volume 11 of 60</li>
+<li><strong>Volume 12 of 61</strong> — Volume 12 of 61</li>
 </ul>
 </details>
 </li>
@@ -222,7 +229,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE VII. WAINAMOINEN’S RESCUE.</strong></summary>
 <ul>
-<li><strong>Volume 12 of 60</strong> — Volume 12 of 60</li>
+<li><strong>Volume 13 of 61</strong> — Volume 13 of 61</li>
 </ul>
 </details>
 </li>
@@ -230,7 +237,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE VIII. MAIDEN OF THE RAINBOW.</strong></summary>
 <ul>
-<li><strong>Volume 13 of 60</strong> — Volume 13 of 60</li>
+<li><strong>Volume 14 of 61</strong> — Volume 14 of 61</li>
 </ul>
 </details>
 </li>
@@ -238,7 +245,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE IX. ORIGIN OF IRON.</strong></summary>
 <ul>
-<li><strong>Volume 14 of 60</strong> — Volume 14 of 60</li>
+<li><strong>Volume 15 of 61</strong> — Volume 15 of 61</li>
 </ul>
 </details>
 </li>
@@ -246,7 +253,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE X. ILMARINEN FORGES THE SAMPO.</strong></summary>
 <ul>
-<li><strong>Volume 15 of 60</strong> — Volume 15 of 60</li>
+<li><strong>Volume 16 of 61</strong> — Volume 16 of 61</li>
 </ul>
 </details>
 </li>
@@ -254,7 +261,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XI. LEMMINKAINEN’S LAMENT.</strong></summary>
 <ul>
-<li><strong>Volume 16 of 60</strong> — Volume 16 of 60</li>
+<li><strong>Volume 17 of 61</strong> — Volume 17 of 61</li>
 </ul>
 </details>
 </li>
@@ -262,7 +269,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XII. KYLLIKKI’S BROKEN VOW.</strong></summary>
 <ul>
-<li><strong>Volume 17 of 60</strong> — Volume 17 of 60</li>
+<li><strong>Volume 18 of 61</strong> — Volume 18 of 61</li>
 </ul>
 </details>
 </li>
@@ -270,7 +277,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XIII. LEMMINIKAINEN’S SECOND WOOING.</strong></summary>
 <ul>
-<li><strong>Volume 18 of 60</strong> — Volume 18 of 60</li>
+<li><strong>Volume 19 of 61</strong> — Volume 19 of 61</li>
 </ul>
 </details>
 </li>
@@ -278,7 +285,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XIV. DEATH OF LEMMINKAINEN.</strong></summary>
 <ul>
-<li><strong>Volume 19 of 60</strong> — Volume 19 of 60</li>
+<li><strong>Volume 20 of 61</strong> — Volume 20 of 61</li>
 </ul>
 </details>
 </li>
@@ -286,7 +293,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XV. LEMMINKAINEN’S RESTORATION.</strong></summary>
 <ul>
-<li><strong>Volume 20 of 60</strong> — Volume 20 of 60</li>
+<li><strong>Volume 21 of 61</strong> — Volume 21 of 61</li>
 </ul>
 </details>
 </li>
@@ -294,7 +301,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XVI. WAINAMOINEN’S BOAT-BUILDING.</strong></summary>
 <ul>
-<li><strong>Volume 21 of 60</strong> — Volume 21 of 60</li>
+<li><strong>Volume 22 of 61</strong> — Volume 22 of 61</li>
 </ul>
 </details>
 </li>
@@ -302,7 +309,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XVII. WAINAMOINEN FINDS THE LOST-WORD.</strong></summary>
 <ul>
-<li><strong>Volume 22 of 60</strong> — Volume 22 of 60</li>
+<li><strong>Volume 23 of 61</strong> — Volume 23 of 61</li>
 </ul>
 </details>
 </li>
@@ -310,7 +317,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XVIII. THE RIVAL SUITORS.</strong></summary>
 <ul>
-<li><strong>Volume 23 of 60</strong> — Volume 23 of 60</li>
+<li><strong>Volume 24 of 61</strong> — Volume 24 of 61</li>
 </ul>
 </details>
 </li>
@@ -318,7 +325,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XIX. ILMARINEN’S WOOING.</strong></summary>
 <ul>
-<li><strong>Volume 24 of 60</strong> — Volume 24 of 60</li>
+<li><strong>Volume 25 of 61</strong> — Volume 25 of 61</li>
 </ul>
 </details>
 </li>
@@ -326,7 +333,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XX. THE BREWING OF BEER.</strong></summary>
 <ul>
-<li><strong>Volume 25 of 60</strong> — Volume 25 of 60</li>
+<li><strong>Volume 26 of 61</strong> — Volume 26 of 61</li>
 </ul>
 </details>
 </li>
@@ -334,7 +341,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXI. ILMARINEN’S WEDDING-FEAST.</strong></summary>
 <ul>
-<li><strong>Volume 26 of 60</strong> — Volume 26 of 60</li>
+<li><strong>Volume 27 of 61</strong> — Volume 27 of 61</li>
 </ul>
 </details>
 </li>
@@ -342,7 +349,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXII. THE BRIDE’S FAREWELL.</strong></summary>
 <ul>
-<li><strong>Volume 27 of 60</strong> — Volume 27 of 60</li>
+<li><strong>Volume 28 of 61</strong> — Volume 28 of 61</li>
 </ul>
 </details>
 </li>
@@ -350,8 +357,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXIII. OSMOTAR THE BRIDE-ADVISER.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 28 of 60</li>
-<li><strong>Part II</strong> — Volume 29 of 60</li>
+<li><strong>Part I</strong> — Volume 29 of 61</li>
+<li><strong>Part II</strong> — Volume 30 of 61</li>
 </ul>
 </details>
 </li>
@@ -359,7 +366,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXIV. THE BRIDE’S FAREWELL.</strong></summary>
 <ul>
-<li><strong>Volume 30 of 60</strong> — Volume 30 of 60</li>
+<li><strong>Volume 31 of 61</strong> — Volume 31 of 61</li>
 </ul>
 </details>
 </li>
@@ -367,7 +374,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXV. WAINAMOINEN’S WEDDING-SONGS.</strong></summary>
 <ul>
-<li><strong>Volume 31 of 60</strong> — Volume 31 of 60</li>
+<li><strong>Volume 32 of 61</strong> — Volume 32 of 61</li>
 </ul>
 </details>
 </li>
@@ -375,8 +382,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXVI. ORIGIN OF THE SERPENT.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 32 of 60</li>
-<li><strong>Part II</strong> — Volume 33 of 60</li>
+<li><strong>Part I</strong> — Volume 33 of 61</li>
+<li><strong>Part II</strong> — Volume 34 of 61</li>
 </ul>
 </details>
 </li>
@@ -384,7 +391,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXVII. THE UNWELCOME GUEST.</strong></summary>
 <ul>
-<li><strong>Volume 34 of 60</strong> — Volume 34 of 60</li>
+<li><strong>Volume 35 of 61</strong> — Volume 35 of 61</li>
 </ul>
 </details>
 </li>
@@ -392,7 +399,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXVIII. THE MOTHER’S COUNSEL.</strong></summary>
 <ul>
-<li><strong>Volume 35 of 60</strong> — Volume 35 of 60</li>
+<li><strong>Volume 36 of 61</strong> — Volume 36 of 61</li>
 </ul>
 </details>
 </li>
@@ -400,7 +407,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXIX. THE ISLE OF REFUGE.</strong></summary>
 <ul>
-<li><strong>Volume 36 of 60</strong> — Volume 36 of 60</li>
+<li><strong>Volume 37 of 61</strong> — Volume 37 of 61</li>
 </ul>
 </details>
 </li>
@@ -408,7 +415,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXX. THE FROST-FIEND.</strong></summary>
 <ul>
-<li><strong>Volume 37 of 60</strong> — Volume 37 of 60</li>
+<li><strong>Volume 38 of 61</strong> — Volume 38 of 61</li>
 </ul>
 </details>
 </li>
@@ -416,7 +423,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXI. KULLERWOINEN SON OF EVIL.</strong></summary>
 <ul>
-<li><strong>Volume 38 of 60</strong> — Volume 38 of 60</li>
+<li><strong>Volume 39 of 61</strong> — Volume 39 of 61</li>
 </ul>
 </details>
 </li>
@@ -424,7 +431,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXII. KULLERVO AS A SHEPHERD.</strong></summary>
 <ul>
-<li><strong>Volume 39 of 60</strong> — Volume 39 of 60</li>
+<li><strong>Volume 40 of 61</strong> — Volume 40 of 61</li>
 </ul>
 </details>
 </li>
@@ -432,7 +439,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXIII. KULLERVO AND THE CHEAT-CAKE.</strong></summary>
 <ul>
-<li><strong>Volume 40 of 60</strong> — Volume 40 of 60</li>
+<li><strong>Volume 41 of 61</strong> — Volume 41 of 61</li>
 </ul>
 </details>
 </li>
@@ -440,7 +447,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXIV. KULLERVO FINDS HIS TRIBE-FOLK.</strong></summary>
 <ul>
-<li><strong>Volume 41 of 60</strong> — Volume 41 of 60</li>
+<li><strong>Volume 42 of 61</strong> — Volume 42 of 61</li>
 </ul>
 </details>
 </li>
@@ -448,7 +455,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXV. KULLERVO’S EVIL DEEDS.</strong></summary>
 <ul>
-<li><strong>Volume 42 of 60</strong> — Volume 42 of 60</li>
+<li><strong>Volume 43 of 61</strong> — Volume 43 of 61</li>
 </ul>
 </details>
 </li>
@@ -456,7 +463,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXVI. KULLERWOINEN’S VICTORY AND DEATH.</strong></summary>
 <ul>
-<li><strong>Volume 43 of 60</strong> — Volume 43 of 60</li>
+<li><strong>Volume 44 of 61</strong> — Volume 44 of 61</li>
 </ul>
 </details>
 </li>
@@ -464,7 +471,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXVII. ILMARINEN’S BRIDE OF GOLD.</strong></summary>
 <ul>
-<li><strong>Volume 44 of 60</strong> — Volume 44 of 60</li>
+<li><strong>Volume 45 of 61</strong> — Volume 45 of 61</li>
 </ul>
 </details>
 </li>
@@ -472,7 +479,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXVIII. ILMARINEN’S FRUITLESS WOOING.</strong></summary>
 <ul>
-<li><strong>Volume 45 of 60</strong> — Volume 45 of 60</li>
+<li><strong>Volume 46 of 61</strong> — Volume 46 of 61</li>
 </ul>
 </details>
 </li>
@@ -480,7 +487,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XXXIX. WAINAMOINEN’S SAILING.</strong></summary>
 <ul>
-<li><strong>Volume 46 of 60</strong> — Volume 46 of 60</li>
+<li><strong>Volume 47 of 61</strong> — Volume 47 of 61</li>
 </ul>
 </details>
 </li>
@@ -488,7 +495,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XL. BIRTH OF THE HARP.</strong></summary>
 <ul>
-<li><strong>Volume 47 of 60</strong> — Volume 47 of 60</li>
+<li><strong>Volume 48 of 61</strong> — Volume 48 of 61</li>
 </ul>
 </details>
 </li>
@@ -496,7 +503,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLI. WAINAMOINEN’S HARP-SONGS.</strong></summary>
 <ul>
-<li><strong>Volume 48 of 60</strong> — Volume 48 of 60</li>
+<li><strong>Volume 49 of 61</strong> — Volume 49 of 61</li>
 </ul>
 </details>
 </li>
@@ -504,7 +511,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLII. CAPTURE OF THE SAMPO.</strong></summary>
 <ul>
-<li><strong>Volume 49 of 60</strong> — Volume 49 of 60</li>
+<li><strong>Volume 50 of 61</strong> — Volume 50 of 61</li>
 </ul>
 </details>
 </li>
@@ -512,7 +519,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLIII. THE SAMPO LOST IN THE SEA.</strong></summary>
 <ul>
-<li><strong>Volume 50 of 60</strong> — Volume 50 of 60</li>
+<li><strong>Volume 51 of 61</strong> — Volume 51 of 61</li>
 </ul>
 </details>
 </li>
@@ -520,7 +527,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLIV. BIRTH OF THE SECOND HARP.</strong></summary>
 <ul>
-<li><strong>Volume 51 of 60</strong> — Volume 51 of 60</li>
+<li><strong>Volume 52 of 61</strong> — Volume 52 of 61</li>
 </ul>
 </details>
 </li>
@@ -528,7 +535,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLV. BIRTH OF THE NINE DISEASES.</strong></summary>
 <ul>
-<li><strong>Volume 52 of 60</strong> — Volume 52 of 60</li>
+<li><strong>Volume 53 of 61</strong> — Volume 53 of 61</li>
 </ul>
 </details>
 </li>
@@ -536,7 +543,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLVI. OTSO THE HONEY-EATER.</strong></summary>
 <ul>
-<li><strong>Volume 53 of 60</strong> — Volume 53 of 60</li>
+<li><strong>Volume 54 of 61</strong> — Volume 54 of 61</li>
 </ul>
 </details>
 </li>
@@ -544,7 +551,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLVII. LOUHI STEALS SUN, MOON, AND FIRE.</strong></summary>
 <ul>
-<li><strong>Volume 54 of 60</strong> — Volume 54 of 60</li>
+<li><strong>Volume 55 of 61</strong> — Volume 55 of 61</li>
 </ul>
 </details>
 </li>
@@ -552,7 +559,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLVIII. CAPTURE OF THE FIRE-FISH.</strong></summary>
 <ul>
-<li><strong>Volume 55 of 60</strong> — Volume 55 of 60</li>
+<li><strong>Volume 56 of 61</strong> — Volume 56 of 61</li>
 </ul>
 </details>
 </li>
@@ -560,7 +567,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE XLIX. RESTORATION OF THE SUN AND MOON.</strong></summary>
 <ul>
-<li><strong>Volume 56 of 60</strong> — Volume 56 of 60</li>
+<li><strong>Volume 57 of 61</strong> — Volume 57 of 61</li>
 </ul>
 </details>
 </li>
@@ -568,7 +575,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUNE L. MARIATTA—WAINAMOINEN’S DEPARTURE.</strong></summary>
 <ul>
-<li><strong>Volume 57 of 60</strong> — Volume 57 of 60</li>
+<li><strong>Volume 58 of 61</strong> — Volume 58 of 61</li>
 </ul>
 </details>
 </li>
@@ -576,7 +583,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>EPILOGUE</strong></summary>
 <ul>
-<li><strong>Volume 58 of 60</strong> — Volume 58 of 60</li>
+<li><strong>Volume 59 of 61</strong> — Volume 59 of 61</li>
 </ul>
 </details>
 </li>
@@ -584,7 +591,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>GLOSSARY</strong></summary>
 <ul>
-<li><strong>Volume 59 of 60</strong> — Volume 59 of 60</li>
+<li><strong>Volume 60 of 61</strong> — Volume 60 of 61</li>
 </ul>
 </details>
 </li>
@@ -592,7 +599,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 60 of 60</strong> — Volume 60 of 60</li>
+<li><strong>Volume 61 of 61</strong> — Volume 61 of 61</li>
 </ul>
 </details>
 </li>
@@ -604,18 +611,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>German</strong> — 1 works · 48 physical books</summary>
+<summary><strong>German</strong> — 1 works · 52 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Nibelungenlied</strong> — 48 physical books</summary>
+<summary><strong>The Nibelungenlied</strong> — 52 physical books</summary>
 <p>Middle High German epic tradition; Translated by Daniel B. Shumway; Project Gutenberg #1151</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of The Nibelungenlied</strong></summary>
 <ul>
-<li><strong>Volume 1 of 48</strong> — Volume 1 of 48</li>
+<li><strong>Volume 1 of 52</strong> — Volume 1 of 52</li>
 </ul>
 </details>
 </li>
@@ -623,7 +630,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Translated by Daniel B. Shumway</strong></summary>
 <ul>
-<li><strong>Volume 2 of 48</strong> — Volume 2 of 48</li>
+<li><strong>Volume 2 of 52</strong> — Volume 2 of 52</li>
 </ul>
 </details>
 </li>
@@ -631,7 +638,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>OTHER TRANSLATIONS—</strong></summary>
 <ul>
-<li><strong>Volume 3 of 48</strong> — Volume 3 of 48</li>
+<li><strong>Volume 3 of 52</strong> — Volume 3 of 52</li>
 </ul>
 </details>
 </li>
@@ -639,9 +646,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>INTRODUCTORY SKETCH</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 4 of 48</li>
-<li><strong>Part II</strong> — Volume 5 of 48</li>
-<li><strong>Part III</strong> — Volume 6 of 48</li>
+<li><strong>Part I</strong> — Volume 4 of 52</li>
+<li><strong>Part II</strong> — Volume 5 of 52</li>
+<li><strong>Part III</strong> — Volume 6 of 52</li>
+<li><strong>Part IV</strong> — Volume 7 of 52</li>
 </ul>
 </details>
 </li>
@@ -649,7 +657,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE I (2)</strong></summary>
 <ul>
-<li><strong>Volume 7 of 48</strong> — Volume 7 of 48</li>
+<li><strong>Volume 8 of 52</strong> — Volume 8 of 52</li>
 </ul>
 </details>
 </li>
@@ -657,7 +665,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE II. Of Siegfried.</strong></summary>
 <ul>
-<li><strong>Volume 8 of 48</strong> — Volume 8 of 48</li>
+<li><strong>Volume 9 of 52</strong> — Volume 9 of 52</li>
 </ul>
 </details>
 </li>
@@ -665,7 +673,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE III. How Siegfried Came to Worms.</strong></summary>
 <ul>
-<li><strong>Volume 9 of 48</strong> — Volume 9 of 48</li>
+<li><strong>Part I</strong> — Volume 10 of 52</li>
+<li><strong>Part II</strong> — Volume 11 of 52</li>
 </ul>
 </details>
 </li>
@@ -673,8 +682,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE IV. How He Fought with the Saxons. (1)</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 48</li>
-<li><strong>Part II</strong> — Volume 11 of 48</li>
+<li><strong>Part I</strong> — Volume 12 of 52</li>
+<li><strong>Part II</strong> — Volume 13 of 52</li>
 </ul>
 </details>
 </li>
@@ -682,7 +691,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE V. How Siegfried First Saw Kriemhild.</strong></summary>
 <ul>
-<li><strong>Volume 12 of 48</strong> — Volume 12 of 48</li>
+<li><strong>Volume 14 of 52</strong> — Volume 14 of 52</li>
 </ul>
 </details>
 </li>
@@ -690,7 +699,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VI. How Gunther Fared To Isenland (1) for Brunhild.</strong></summary>
 <ul>
-<li><strong>Volume 13 of 48</strong> — Volume 13 of 48</li>
+<li><strong>Volume 15 of 52</strong> — Volume 15 of 52</li>
 </ul>
 </details>
 </li>
@@ -698,7 +707,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VII. How Gunther Won Brunhild.</strong></summary>
 <ul>
-<li><strong>Volume 14 of 48</strong> — Volume 14 of 48</li>
+<li><strong>Volume 16 of 52</strong> — Volume 16 of 52</li>
 </ul>
 </details>
 </li>
@@ -706,7 +715,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VIII. How Siegfried Fared To His Men-At-Arms, the Nibelungs.(1)</strong></summary>
 <ul>
-<li><strong>Volume 15 of 48</strong> — Volume 15 of 48</li>
+<li><strong>Volume 17 of 52</strong> — Volume 17 of 52</li>
 </ul>
 </details>
 </li>
@@ -714,7 +723,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE IX. How Siegfried Was Sent To Worms.</strong></summary>
 <ul>
-<li><strong>Volume 16 of 48</strong> — Volume 16 of 48</li>
+<li><strong>Volume 18 of 52</strong> — Volume 18 of 52</li>
 </ul>
 </details>
 </li>
@@ -722,7 +731,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE X. How Brunhild Was Received At Worms.</strong></summary>
 <ul>
-<li><strong>Volume 17 of 48</strong> — Volume 17 of 48</li>
+<li><strong>Part I</strong> — Volume 19 of 52</li>
+<li><strong>Part II</strong> — Volume 20 of 52</li>
 </ul>
 </details>
 </li>
@@ -730,7 +740,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XI. How Siegfried Journeyed Homeward With His Wife.</strong></summary>
 <ul>
-<li><strong>Volume 18 of 48</strong> — Volume 18 of 48</li>
+<li><strong>Volume 21 of 52</strong> — Volume 21 of 52</li>
 </ul>
 </details>
 </li>
@@ -738,7 +748,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XII. How Gunther Bade Siegfried To The Feasting.</strong></summary>
 <ul>
-<li><strong>Volume 19 of 48</strong> — Volume 19 of 48</li>
+<li><strong>Volume 22 of 52</strong> — Volume 22 of 52</li>
 </ul>
 </details>
 </li>
@@ -746,7 +756,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XIII. How They Journeyed To The Feasting.</strong></summary>
 <ul>
-<li><strong>Volume 20 of 48</strong> — Volume 20 of 48</li>
+<li><strong>Volume 23 of 52</strong> — Volume 23 of 52</li>
 </ul>
 </details>
 </li>
@@ -754,7 +764,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XIV. How The Queens Reviled Each Other.</strong></summary>
 <ul>
-<li><strong>Volume 21 of 48</strong> — Volume 21 of 48</li>
+<li><strong>Volume 24 of 52</strong> — Volume 24 of 52</li>
 </ul>
 </details>
 </li>
@@ -762,7 +772,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XV. How Siegfried Was Betrayed.</strong></summary>
 <ul>
-<li><strong>Volume 22 of 48</strong> — Volume 22 of 48</li>
+<li><strong>Volume 25 of 52</strong> — Volume 25 of 52</li>
 </ul>
 </details>
 </li>
@@ -770,7 +780,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XVI. How Siegfried Was Slain.</strong></summary>
 <ul>
-<li><strong>Volume 23 of 48</strong> — Volume 23 of 48</li>
+<li><strong>Volume 26 of 52</strong> — Volume 26 of 52</li>
 </ul>
 </details>
 </li>
@@ -778,7 +788,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XVII. How Kriemhild Mourned Her Husband And How He Was Buried.</strong></summary>
 <ul>
-<li><strong>Volume 24 of 48</strong> — Volume 24 of 48</li>
+<li><strong>Volume 27 of 52</strong> — Volume 27 of 52</li>
 </ul>
 </details>
 </li>
@@ -786,7 +796,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XVIII. How Siegmund Journeyed Home Again.</strong></summary>
 <ul>
-<li><strong>Volume 25 of 48</strong> — Volume 25 of 48</li>
+<li><strong>Volume 28 of 52</strong> — Volume 28 of 52</li>
 </ul>
 </details>
 </li>
@@ -794,7 +804,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XIX. How The Nibelung Hoard Was Brought to Worms.</strong></summary>
 <ul>
-<li><strong>Volume 26 of 48</strong> — Volume 26 of 48</li>
+<li><strong>Volume 29 of 52</strong> — Volume 29 of 52</li>
 </ul>
 </details>
 </li>
@@ -802,8 +812,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XX. How King Etzel (1) Sent To Burgundy For Kriemhild.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 27 of 48</li>
-<li><strong>Part II</strong> — Volume 28 of 48</li>
+<li><strong>Part I</strong> — Volume 30 of 52</li>
+<li><strong>Part II</strong> — Volume 31 of 52</li>
 </ul>
 </details>
 </li>
@@ -811,7 +821,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXI. How Kriemhild Journeyed To The Huns.</strong></summary>
 <ul>
-<li><strong>Volume 29 of 48</strong> — Volume 29 of 48</li>
+<li><strong>Volume 32 of 52</strong> — Volume 32 of 52</li>
 </ul>
 </details>
 </li>
@@ -819,7 +829,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXII. How Etzel Made Kriemhild His Bride.</strong></summary>
 <ul>
-<li><strong>Volume 30 of 48</strong> — Volume 30 of 48</li>
+<li><strong>Volume 33 of 52</strong> — Volume 33 of 52</li>
 </ul>
 </details>
 </li>
@@ -827,7 +837,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXIII. How Kriemhild Thought To Avenge Her Wrongs.</strong></summary>
 <ul>
-<li><strong>Volume 31 of 48</strong> — Volume 31 of 48</li>
+<li><strong>Volume 34 of 52</strong> — Volume 34 of 52</li>
 </ul>
 </details>
 </li>
@@ -835,7 +845,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXIV. How Werbel And Swemmel Brought The Message.</strong></summary>
 <ul>
-<li><strong>Volume 32 of 48</strong> — Volume 32 of 48</li>
+<li><strong>Volume 35 of 52</strong> — Volume 35 of 52</li>
 </ul>
 </details>
 </li>
@@ -843,7 +853,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXV. How The Lords All Journeyed To The Huns.</strong></summary>
 <ul>
-<li><strong>Volume 33 of 48</strong> — Volume 33 of 48</li>
+<li><strong>Volume 36 of 52</strong> — Volume 36 of 52</li>
 </ul>
 </details>
 </li>
@@ -851,7 +861,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXVI (1) How Gelfrat Was Slain By Dankwart.</strong></summary>
 <ul>
-<li><strong>Volume 34 of 48</strong> — Volume 34 of 48</li>
+<li><strong>Volume 37 of 52</strong> — Volume 37 of 52</li>
 </ul>
 </details>
 </li>
@@ -859,7 +869,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXVII. How They Came To Bechelaren.</strong></summary>
 <ul>
-<li><strong>Volume 35 of 48</strong> — Volume 35 of 48</li>
+<li><strong>Volume 38 of 52</strong> — Volume 38 of 52</li>
 </ul>
 </details>
 </li>
@@ -867,7 +877,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXVIII. How The Burgundians Came To Etzel's Castle.</strong></summary>
 <ul>
-<li><strong>Volume 36 of 48</strong> — Volume 36 of 48</li>
+<li><strong>Volume 39 of 52</strong> — Volume 39 of 52</li>
 </ul>
 </details>
 </li>
@@ -875,7 +885,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXIX. How Hagen Would Not Rise For Kriemhild.</strong></summary>
 <ul>
-<li><strong>Volume 37 of 48</strong> — Volume 37 of 48</li>
+<li><strong>Volume 40 of 52</strong> — Volume 40 of 52</li>
 </ul>
 </details>
 </li>
@@ -883,7 +893,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXX. How They Kept The Watch.</strong></summary>
 <ul>
-<li><strong>Volume 38 of 48</strong> — Volume 38 of 48</li>
+<li><strong>Volume 41 of 52</strong> — Volume 41 of 52</li>
 </ul>
 </details>
 </li>
@@ -891,7 +901,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXI. (1) How They Went To Church.</strong></summary>
 <ul>
-<li><strong>Volume 39 of 48</strong> — Volume 39 of 48</li>
+<li><strong>Volume 42 of 52</strong> — Volume 42 of 52</li>
 </ul>
 </details>
 </li>
@@ -899,7 +909,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXII (1) How Bloedel Was Slain.</strong></summary>
 <ul>
-<li><strong>Volume 40 of 48</strong> — Volume 40 of 48</li>
+<li><strong>Volume 43 of 52</strong> — Volume 43 of 52</li>
 </ul>
 </details>
 </li>
@@ -907,7 +917,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXIII. How The Burgundians Fought The Huns.</strong></summary>
 <ul>
-<li><strong>Volume 41 of 48</strong> — Volume 41 of 48</li>
+<li><strong>Volume 44 of 52</strong> — Volume 44 of 52</li>
 </ul>
 </details>
 </li>
@@ -915,7 +925,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXIV. How They Cast Out The Dead.</strong></summary>
 <ul>
-<li><strong>Volume 42 of 48</strong> — Volume 42 of 48</li>
+<li><strong>Volume 45 of 52</strong> — Volume 45 of 52</li>
 </ul>
 </details>
 </li>
@@ -923,7 +933,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXV. How Iring Was Slain.</strong></summary>
 <ul>
-<li><strong>Volume 43 of 48</strong> — Volume 43 of 48</li>
+<li><strong>Volume 46 of 52</strong> — Volume 46 of 52</li>
 </ul>
 </details>
 </li>
@@ -931,7 +941,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXVI. How The Queen Gave Orders To Burn the Hall.</strong></summary>
 <ul>
-<li><strong>Volume 44 of 48</strong> — Volume 44 of 48</li>
+<li><strong>Volume 47 of 52</strong> — Volume 47 of 52</li>
 </ul>
 </details>
 </li>
@@ -939,7 +949,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXVII. How Margrave Rudeger Was Slain.</strong></summary>
 <ul>
-<li><strong>Volume 45 of 48</strong> — Volume 45 of 48</li>
+<li><strong>Part I</strong> — Volume 48 of 52</li>
+<li><strong>Part II</strong> — Volume 49 of 52</li>
 </ul>
 </details>
 </li>
@@ -947,7 +958,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXVIII. How All Sir Dietrich's Warriors Were Slain.</strong></summary>
 <ul>
-<li><strong>Volume 46 of 48</strong> — Volume 46 of 48</li>
+<li><strong>Volume 50 of 52</strong> — Volume 50 of 52</li>
 </ul>
 </details>
 </li>
@@ -955,7 +966,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XXXIX. How Gunther And Hagen And Kriemhild Were Slain.</strong></summary>
 <ul>
-<li><strong>Volume 47 of 48</strong> — Volume 47 of 48</li>
+<li><strong>Volume 51 of 52</strong> — Volume 51 of 52</li>
 </ul>
 </details>
 </li>
@@ -963,7 +974,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 48 of 48</strong> — Volume 48 of 48</li>
+<li><strong>Volume 52 of 52</strong> — Volume 52 of 52</li>
 </ul>
 </details>
 </li>
@@ -4308,18 +4319,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Persian</strong> — 1 works · 111 physical books</summary>
+<summary><strong>Persian</strong> — 1 works · 115 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Shah Nameh</strong> — 111 physical books</summary>
+<summary><strong>The Shah Nameh</strong> — 115 physical books</summary>
 <p>Ferdowsi; Translated by James Atkinson; from <em>Persian Literature, Volume 1</em>; Project Gutenberg #10315</p>
 <ul>
 <li>
 <details>
 <summary><strong>THE SHÁH NÁMEH, THE RUBÁIYÁT THE DIVAN, AND THE GULISTAN</strong></summary>
 <ul>
-<li><strong>Volume 1 of 111</strong> — Volume 1 of 111</li>
+<li><strong>Volume 1 of 115</strong> — Volume 1 of 115</li>
 </ul>
 </details>
 </li>
@@ -4327,7 +4338,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SPECIAL INTRODUCTION</strong></summary>
 <ul>
-<li><strong>Volume 2 of 111</strong> — Volume 2 of 111</li>
+<li><strong>Part I</strong> — Volume 2 of 115</li>
+<li><strong>Part II</strong> — Volume 3 of 115</li>
 </ul>
 </details>
 </li>
@@ -4335,7 +4347,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SHÁH NÁMEH</strong></summary>
 <ul>
-<li><strong>Volume 3 of 111</strong> — Volume 3 of 111</li>
+<li><strong>Volume 4 of 115</strong> — Volume 4 of 115</li>
 </ul>
 </details>
 </li>
@@ -4343,7 +4355,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FIRDUSI</strong></summary>
 <ul>
-<li><strong>Volume 4 of 111</strong> — Volume 4 of 111</li>
+<li><strong>Volume 5 of 115</strong> — Volume 5 of 115</li>
 </ul>
 </details>
 </li>
@@ -4351,7 +4363,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>KAIÚMERS</strong></summary>
 <ul>
-<li><strong>Volume 5 of 111</strong> — Volume 5 of 111</li>
+<li><strong>Volume 6 of 115</strong> — Volume 6 of 115</li>
 </ul>
 </details>
 </li>
@@ -4359,7 +4371,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>HÚSHENG</strong></summary>
 <ul>
-<li><strong>Volume 6 of 111</strong> — Volume 6 of 111</li>
+<li><strong>Volume 7 of 115</strong> — Volume 7 of 115</li>
 </ul>
 </details>
 </li>
@@ -4367,7 +4379,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>TAHÚMERS</strong></summary>
 <ul>
-<li><strong>Volume 7 of 111</strong> — Volume 7 of 111</li>
+<li><strong>Volume 8 of 115</strong> — Volume 8 of 115</li>
 </ul>
 </details>
 </li>
@@ -4375,7 +4387,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>JEMSHÍD</strong></summary>
 <ul>
-<li><strong>Volume 8 of 111</strong> — Volume 8 of 111</li>
+<li><strong>Volume 9 of 115</strong> — Volume 9 of 115</li>
 </ul>
 </details>
 </li>
@@ -4383,8 +4395,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MIRTÁS-TÁZÍ, AND HIS SON ZOHÁK</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 9 of 111</li>
-<li><strong>Part II</strong> — Volume 10 of 111</li>
+<li><strong>Part I</strong> — Volume 10 of 115</li>
+<li><strong>Part II</strong> — Volume 11 of 115</li>
 </ul>
 </details>
 </li>
@@ -4392,7 +4404,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>KAVAH, THE BLACKSMITH</strong></summary>
 <ul>
-<li><strong>Volume 11 of 111</strong> — Volume 11 of 111</li>
+<li><strong>Volume 12 of 115</strong> — Volume 12 of 115</li>
 </ul>
 </details>
 </li>
@@ -4400,7 +4412,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FERIDÚN</strong></summary>
 <ul>
-<li><strong>Volume 12 of 111</strong> — Volume 12 of 111</li>
+<li><strong>Volume 13 of 115</strong> — Volume 13 of 115</li>
 </ul>
 </details>
 </li>
@@ -4408,7 +4420,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FERIDÚN AND HIS THREE SONS</strong></summary>
 <ul>
-<li><strong>Volume 13 of 111</strong> — Volume 13 of 111</li>
+<li><strong>Volume 14 of 115</strong> — Volume 14 of 115</li>
 </ul>
 </details>
 </li>
@@ -4416,7 +4428,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MINÚCHIHR</strong></summary>
 <ul>
-<li><strong>Volume 14 of 111</strong> — Volume 14 of 111</li>
+<li><strong>Volume 15 of 115</strong> — Volume 15 of 115</li>
 </ul>
 </details>
 </li>
@@ -4424,7 +4436,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ZÁL, THE SON OF SÁM</strong></summary>
 <ul>
-<li><strong>Volume 15 of 111</strong> — Volume 15 of 111</li>
+<li><strong>Volume 16 of 115</strong> — Volume 16 of 115</li>
 </ul>
 </details>
 </li>
@@ -4432,7 +4444,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DREAM OF SÁM</strong></summary>
 <ul>
-<li><strong>Volume 16 of 111</strong> — Volume 16 of 111</li>
+<li><strong>Volume 17 of 115</strong> — Volume 17 of 115</li>
 </ul>
 </details>
 </li>
@@ -4440,8 +4452,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RÚDÁBEH</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 17 of 111</li>
-<li><strong>Part II</strong> — Volume 18 of 111</li>
+<li><strong>Part I</strong> — Volume 18 of 115</li>
+<li><strong>Part II</strong> — Volume 19 of 115</li>
 </ul>
 </details>
 </li>
@@ -4449,7 +4461,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>DEATH OF MINÚCHIHR</strong></summary>
 <ul>
-<li><strong>Volume 19 of 111</strong> — Volume 19 of 111</li>
+<li><strong>Volume 20 of 115</strong> — Volume 20 of 115</li>
 </ul>
 </details>
 </li>
@@ -4457,7 +4469,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NAUDER</strong></summary>
 <ul>
-<li><strong>Volume 20 of 111</strong> — Volume 20 of 111</li>
+<li><strong>Volume 21 of 115</strong> — Volume 21 of 115</li>
 </ul>
 </details>
 </li>
@@ -4465,7 +4477,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>AFRÁSIYÁB MARCHES AGAINST NAUDER</strong></summary>
 <ul>
-<li><strong>Volume 21 of 111</strong> — Volume 21 of 111</li>
+<li><strong>Volume 22 of 115</strong> — Volume 22 of 115</li>
 </ul>
 </details>
 </li>
@@ -4473,7 +4485,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>AFRÁSIYÁB</strong></summary>
 <ul>
-<li><strong>Volume 22 of 111</strong> — Volume 22 of 111</li>
+<li><strong>Volume 23 of 115</strong> — Volume 23 of 115</li>
 </ul>
 </details>
 </li>
@@ -4481,7 +4493,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ZAU</strong></summary>
 <ul>
-<li><strong>Volume 23 of 111</strong> — Volume 23 of 111</li>
+<li><strong>Volume 24 of 115</strong> — Volume 24 of 115</li>
 </ul>
 </details>
 </li>
@@ -4489,7 +4501,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>GARSHÁSP</strong></summary>
 <ul>
-<li><strong>Volume 24 of 111</strong> — Volume 24 of 111</li>
+<li><strong>Volume 25 of 115</strong> — Volume 25 of 115</li>
 </ul>
 </details>
 </li>
@@ -4497,7 +4509,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>KAI-KOBÁD</strong></summary>
 <ul>
-<li><strong>Volume 25 of 111</strong> — Volume 25 of 111</li>
+<li><strong>Volume 26 of 115</strong> — Volume 26 of 115</li>
 </ul>
 </details>
 </li>
@@ -4505,7 +4517,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>KAI-KÁÚS</strong></summary>
 <ul>
-<li><strong>Volume 26 of 111</strong> — Volume 26 of 111</li>
+<li><strong>Volume 27 of 115</strong> — Volume 27 of 115</li>
 </ul>
 </details>
 </li>
@@ -4513,8 +4525,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SEVEN LABORS OF RUSTEM</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 27 of 111</li>
-<li><strong>Part II</strong> — Volume 28 of 111</li>
+<li><strong>Part I</strong> — Volume 28 of 115</li>
+<li><strong>Part II</strong> — Volume 29 of 115</li>
 </ul>
 </details>
 </li>
@@ -4522,7 +4534,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>INVASION OF IRÁN BY AFRÁSIYÁB</strong></summary>
 <ul>
-<li><strong>Volume 29 of 111</strong> — Volume 29 of 111</li>
+<li><strong>Volume 30 of 115</strong> — Volume 30 of 115</li>
 </ul>
 </details>
 </li>
@@ -4530,7 +4542,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE RETURN OF KAI-KÁÚS</strong></summary>
 <ul>
-<li><strong>Volume 30 of 111</strong> — Volume 30 of 111</li>
+<li><strong>Volume 31 of 115</strong> — Volume 31 of 115</li>
 </ul>
 </details>
 </li>
@@ -4538,10 +4550,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>STORY OF SOHRÁB</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 31 of 111</li>
-<li><strong>Part II</strong> — Volume 32 of 111</li>
-<li><strong>Part III</strong> — Volume 33 of 111</li>
-<li><strong>Part IV</strong> — Volume 34 of 111</li>
+<li><strong>Part I</strong> — Volume 32 of 115</li>
+<li><strong>Part II</strong> — Volume 33 of 115</li>
+<li><strong>Part III</strong> — Volume 34 of 115</li>
+<li><strong>Part IV</strong> — Volume 35 of 115</li>
 </ul>
 </details>
 </li>
@@ -4549,9 +4561,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF SAIÁWUSH</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 35 of 111</li>
-<li><strong>Part II</strong> — Volume 36 of 111</li>
-<li><strong>Part III</strong> — Volume 37 of 111</li>
+<li><strong>Part I</strong> — Volume 36 of 115</li>
+<li><strong>Part II</strong> — Volume 37 of 115</li>
+<li><strong>Part III</strong> — Volume 38 of 115</li>
+<li><strong>Part IV</strong> — Volume 39 of 115</li>
 </ul>
 </details>
 </li>
@@ -4559,8 +4572,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>KAI-KHOSRÁU</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 38 of 111</li>
-<li><strong>Part II</strong> — Volume 39 of 111</li>
+<li><strong>Part I</strong> — Volume 40 of 115</li>
+<li><strong>Part II</strong> — Volume 41 of 115</li>
 </ul>
 </details>
 </li>
@@ -4568,7 +4581,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>AKWÁN DÍW</strong></summary>
 <ul>
-<li><strong>Volume 40 of 111</strong> — Volume 40 of 111</li>
+<li><strong>Volume 42 of 115</strong> — Volume 42 of 115</li>
 </ul>
 </details>
 </li>
@@ -4576,8 +4589,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF BYZUN AND MANÍJEH</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 41 of 111</li>
-<li><strong>Part II</strong> — Volume 42 of 111</li>
+<li><strong>Part I</strong> — Volume 43 of 115</li>
+<li><strong>Part II</strong> — Volume 44 of 115</li>
 </ul>
 </details>
 </li>
@@ -4585,7 +4598,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BARZÚ, AND HIS CONFLICT WITH RUSTEM</strong></summary>
 <ul>
-<li><strong>Volume 43 of 111</strong> — Volume 43 of 111</li>
+<li><strong>Volume 45 of 115</strong> — Volume 45 of 115</li>
 </ul>
 </details>
 </li>
@@ -4593,7 +4606,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SÚSEN AND AFRÁSIYÁB</strong></summary>
 <ul>
-<li><strong>Volume 44 of 111</strong> — Volume 44 of 111</li>
+<li><strong>Volume 46 of 115</strong> — Volume 46 of 115</li>
 </ul>
 </details>
 </li>
@@ -4601,7 +4614,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE EXPEDITION OF GÚDARZ</strong></summary>
 <ul>
-<li><strong>Volume 45 of 111</strong> — Volume 45 of 111</li>
+<li><strong>Volume 47 of 115</strong> — Volume 47 of 115</li>
 </ul>
 </details>
 </li>
@@ -4609,7 +4622,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEATH OF AFRÁSIYÁB</strong></summary>
 <ul>
-<li><strong>Volume 46 of 111</strong> — Volume 46 of 111</li>
+<li><strong>Volume 48 of 115</strong> — Volume 48 of 115</li>
 </ul>
 </details>
 </li>
@@ -4617,7 +4630,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEATH OF KAI-KHOSRÁU</strong></summary>
 <ul>
-<li><strong>Volume 47 of 111</strong> — Volume 47 of 111</li>
+<li><strong>Volume 49 of 115</strong> — Volume 49 of 115</li>
 </ul>
 </details>
 </li>
@@ -4625,7 +4638,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LOHURÁSP</strong></summary>
 <ul>
-<li><strong>Volume 48 of 111</strong> — Volume 48 of 111</li>
+<li><strong>Part I</strong> — Volume 50 of 115</li>
+<li><strong>Part II</strong> — Volume 51 of 115</li>
 </ul>
 </details>
 </li>
@@ -4633,8 +4647,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>GUSHTÁSP, AND THE FAITH OF ZERDUSHT</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 49 of 111</li>
-<li><strong>Part II</strong> — Volume 50 of 111</li>
+<li><strong>Part I</strong> — Volume 52 of 115</li>
+<li><strong>Part II</strong> — Volume 53 of 115</li>
 </ul>
 </details>
 </li>
@@ -4642,7 +4656,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE HEFT-KHAN OF ISFENDIYÁR</strong></summary>
 <ul>
-<li><strong>Volume 51 of 111</strong> — Volume 51 of 111</li>
+<li><strong>Part I</strong> — Volume 54 of 115</li>
+<li><strong>Part II</strong> — Volume 55 of 115</li>
 </ul>
 </details>
 </li>
@@ -4650,9 +4665,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CAPTURE OF THE BRAZEN FORTRESS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 52 of 111</li>
-<li><strong>Part II</strong> — Volume 53 of 111</li>
-<li><strong>Part III</strong> — Volume 54 of 111</li>
+<li><strong>Part I</strong> — Volume 56 of 115</li>
+<li><strong>Part II</strong> — Volume 57 of 115</li>
+<li><strong>Part III</strong> — Volume 58 of 115</li>
 </ul>
 </details>
 </li>
@@ -4660,7 +4675,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEATH OF ISFENDIYÁR</strong></summary>
 <ul>
-<li><strong>Volume 55 of 111</strong> — Volume 55 of 111</li>
+<li><strong>Volume 59 of 115</strong> — Volume 59 of 115</li>
 </ul>
 </details>
 </li>
@@ -4668,7 +4683,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEATH OF RUSTEM</strong></summary>
 <ul>
-<li><strong>Volume 56 of 111</strong> — Volume 56 of 111</li>
+<li><strong>Volume 60 of 115</strong> — Volume 60 of 115</li>
 </ul>
 </details>
 </li>
@@ -4676,7 +4691,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BAHMAN</strong></summary>
 <ul>
-<li><strong>Volume 57 of 111</strong> — Volume 57 of 111</li>
+<li><strong>Volume 61 of 115</strong> — Volume 61 of 115</li>
 </ul>
 </details>
 </li>
@@ -4684,7 +4699,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>HÚMAI AND THE BIRTH OF DÁRÁB</strong></summary>
 <ul>
-<li><strong>Volume 58 of 111</strong> — Volume 58 of 111</li>
+<li><strong>Volume 62 of 115</strong> — Volume 62 of 115</li>
 </ul>
 </details>
 </li>
@@ -4692,7 +4707,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>DÁRÁB AND DÁRÁ</strong></summary>
 <ul>
-<li><strong>Volume 59 of 111</strong> — Volume 59 of 111</li>
+<li><strong>Volume 63 of 115</strong> — Volume 63 of 115</li>
 </ul>
 </details>
 </li>
@@ -4700,7 +4715,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SIKANDER</strong></summary>
 <ul>
-<li><strong>Volume 60 of 111</strong> — Volume 60 of 111</li>
+<li><strong>Volume 64 of 115</strong> — Volume 64 of 115</li>
 </ul>
 </details>
 </li>
@@ -4708,7 +4723,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FIRDUSI'S INVOCATION</strong></summary>
 <ul>
-<li><strong>Volume 61 of 111</strong> — Volume 61 of 111</li>
+<li><strong>Volume 65 of 115</strong> — Volume 65 of 115</li>
 </ul>
 </details>
 </li>
@@ -4716,7 +4731,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FIRDUSI'S SATIRE ON MAHMUD</strong></summary>
 <ul>
-<li><strong>Volume 62 of 111</strong> — Volume 62 of 111</li>
+<li><strong>Volume 66 of 115</strong> — Volume 66 of 115</li>
 </ul>
 </details>
 </li>
@@ -4724,7 +4739,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SIR HENRY WOTTON.]</strong></summary>
 <ul>
-<li><strong>Volume 63 of 111</strong> — Volume 63 of 111</li>
+<li><strong>Volume 67 of 115</strong> — Volume 67 of 115</li>
 </ul>
 </details>
 </li>
@@ -4732,7 +4747,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE RUBÁIYÁT OF OMAR KHAYYÁM</strong></summary>
 <ul>
-<li><strong>Volume 64 of 111</strong> — Volume 64 of 111</li>
+<li><strong>Volume 68 of 115</strong> — Volume 68 of 115</li>
 </ul>
 </details>
 </li>
@@ -4740,7 +4755,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>E.W.</strong></summary>
 <ul>
-<li><strong>Volume 65 of 111</strong> — Volume 65 of 111</li>
+<li><strong>Volume 69 of 115</strong> — Volume 69 of 115</li>
 </ul>
 </details>
 </li>
@@ -4748,7 +4763,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE RUBÁIYÁT</strong></summary>
 <ul>
-<li><strong>Volume 66 of 111</strong> — Volume 66 of 111</li>
+<li><strong>Volume 70 of 115</strong> — Volume 70 of 115</li>
 </ul>
 </details>
 </li>
@@ -4756,7 +4771,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE</strong></summary>
 <ul>
-<li><strong>Volume 67 of 111</strong> — Volume 67 of 111</li>
+<li><strong>Volume 71 of 115</strong> — Volume 71 of 115</li>
 </ul>
 </details>
 </li>
@@ -4764,7 +4779,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FRAGMENT BY HÁFIZ</strong></summary>
 <ul>
-<li><strong>Volume 68 of 111</strong> — Volume 68 of 111</li>
+<li><strong>Volume 72 of 115</strong> — Volume 72 of 115</li>
 </ul>
 </details>
 </li>
@@ -4772,7 +4787,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>I</strong></summary>
 <ul>
-<li><strong>Volume 69 of 111</strong> — Volume 69 of 111</li>
+<li><strong>Volume 73 of 115</strong> — Volume 73 of 115</li>
 </ul>
 </details>
 </li>
@@ -4780,7 +4795,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II</strong></summary>
 <ul>
-<li><strong>Volume 70 of 111</strong> — Volume 70 of 111</li>
+<li><strong>Volume 74 of 115</strong> — Volume 74 of 115</li>
 </ul>
 </details>
 </li>
@@ -4788,7 +4803,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>V</strong></summary>
 <ul>
-<li><strong>Volume 71 of 111</strong> — Volume 71 of 111</li>
+<li><strong>Volume 75 of 115</strong> — Volume 75 of 115</li>
 </ul>
 </details>
 </li>
@@ -4796,7 +4811,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VI</strong></summary>
 <ul>
-<li><strong>Volume 72 of 111</strong> — Volume 72 of 111</li>
+<li><strong>Volume 76 of 115</strong> — Volume 76 of 115</li>
 </ul>
 </details>
 </li>
@@ -4804,7 +4819,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XII</strong></summary>
 <ul>
-<li><strong>Volume 73 of 111</strong> — Volume 73 of 111</li>
+<li><strong>Volume 77 of 115</strong> — Volume 77 of 115</li>
 </ul>
 </details>
 </li>
@@ -4812,7 +4827,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIV</strong></summary>
 <ul>
-<li><strong>Volume 74 of 111</strong> — Volume 74 of 111</li>
+<li><strong>Volume 78 of 115</strong> — Volume 78 of 115</li>
 </ul>
 </details>
 </li>
@@ -4820,7 +4835,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVI</strong></summary>
 <ul>
-<li><strong>Volume 75 of 111</strong> — Volume 75 of 111</li>
+<li><strong>Volume 79 of 115</strong> — Volume 79 of 115</li>
 </ul>
 </details>
 </li>
@@ -4828,7 +4843,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVII</strong></summary>
 <ul>
-<li><strong>Volume 76 of 111</strong> — Volume 76 of 111</li>
+<li><strong>Volume 80 of 115</strong> — Volume 80 of 115</li>
 </ul>
 </details>
 </li>
@@ -4836,7 +4851,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIX</strong></summary>
 <ul>
-<li><strong>Volume 77 of 111</strong> — Volume 77 of 111</li>
+<li><strong>Volume 81 of 115</strong> — Volume 81 of 115</li>
 </ul>
 </details>
 </li>
@@ -4844,7 +4859,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XX</strong></summary>
 <ul>
-<li><strong>Volume 78 of 111</strong> — Volume 78 of 111</li>
+<li><strong>Volume 82 of 115</strong> — Volume 82 of 115</li>
 </ul>
 </details>
 </li>
@@ -4852,7 +4867,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXII</strong></summary>
 <ul>
-<li><strong>Volume 79 of 111</strong> — Volume 79 of 111</li>
+<li><strong>Volume 83 of 115</strong> — Volume 83 of 115</li>
 </ul>
 </details>
 </li>
@@ -4860,7 +4875,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXIII</strong></summary>
 <ul>
-<li><strong>Volume 80 of 111</strong> — Volume 80 of 111</li>
+<li><strong>Volume 84 of 115</strong> — Volume 84 of 115</li>
 </ul>
 </details>
 </li>
@@ -4868,7 +4883,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXV</strong></summary>
 <ul>
-<li><strong>Volume 81 of 111</strong> — Volume 81 of 111</li>
+<li><strong>Volume 85 of 115</strong> — Volume 85 of 115</li>
 </ul>
 </details>
 </li>
@@ -4876,7 +4891,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXIX</strong></summary>
 <ul>
-<li><strong>Volume 82 of 111</strong> — Volume 82 of 111</li>
+<li><strong>Volume 86 of 115</strong> — Volume 86 of 115</li>
 </ul>
 </details>
 </li>
@@ -4884,7 +4899,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXXI</strong></summary>
 <ul>
-<li><strong>Volume 83 of 111</strong> — Volume 83 of 111</li>
+<li><strong>Volume 87 of 115</strong> — Volume 87 of 115</li>
 </ul>
 </details>
 </li>
@@ -4892,7 +4907,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXXV</strong></summary>
 <ul>
-<li><strong>Volume 84 of 111</strong> — Volume 84 of 111</li>
+<li><strong>Volume 88 of 115</strong> — Volume 88 of 115</li>
 </ul>
 </details>
 </li>
@@ -4900,7 +4915,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XLII</strong></summary>
 <ul>
-<li><strong>Volume 85 of 111</strong> — Volume 85 of 111</li>
+<li><strong>Volume 89 of 115</strong> — Volume 89 of 115</li>
 </ul>
 </details>
 </li>
@@ -4908,7 +4923,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XLIII</strong></summary>
 <ul>
-<li><strong>Volume 86 of 111</strong> — Volume 86 of 111</li>
+<li><strong>Volume 90 of 115</strong> — Volume 90 of 115</li>
 </ul>
 </details>
 </li>
@@ -4916,7 +4931,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XLV</strong></summary>
 <ul>
-<li><strong>Volume 87 of 111</strong> — Volume 87 of 111</li>
+<li><strong>Volume 91 of 115</strong> — Volume 91 of 115</li>
 </ul>
 </details>
 </li>
@@ -4924,7 +4939,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LIX</strong></summary>
 <ul>
-<li><strong>Volume 88 of 111</strong> — Volume 88 of 111</li>
+<li><strong>Volume 92 of 115</strong> — Volume 92 of 115</li>
 </ul>
 </details>
 </li>
@@ -4932,7 +4947,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXIII</strong></summary>
 <ul>
-<li><strong>Volume 89 of 111</strong> — Volume 89 of 111</li>
+<li><strong>Volume 93 of 115</strong> — Volume 93 of 115</li>
 </ul>
 </details>
 </li>
@@ -4940,7 +4955,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXIX</strong></summary>
 <ul>
-<li><strong>Volume 90 of 111</strong> — Volume 90 of 111</li>
+<li><strong>Volume 94 of 115</strong> — Volume 94 of 115</li>
 </ul>
 </details>
 </li>
@@ -4948,7 +4963,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXI</strong></summary>
 <ul>
-<li><strong>Volume 91 of 111</strong> — Volume 91 of 111</li>
+<li><strong>Volume 95 of 115</strong> — Volume 95 of 115</li>
 </ul>
 </details>
 </li>
@@ -4956,7 +4971,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXVII</strong></summary>
 <ul>
-<li><strong>Volume 92 of 111</strong> — Volume 92 of 111</li>
+<li><strong>Volume 96 of 115</strong> — Volume 96 of 115</li>
 </ul>
 </details>
 </li>
@@ -4964,7 +4979,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXXV</strong></summary>
 <ul>
-<li><strong>Volume 93 of 111</strong> — Volume 93 of 111</li>
+<li><strong>Volume 97 of 115</strong> — Volume 97 of 115</li>
 </ul>
 </details>
 </li>
@@ -4972,7 +4987,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXXVI</strong></summary>
 <ul>
-<li><strong>Volume 94 of 111</strong> — Volume 94 of 111</li>
+<li><strong>Volume 98 of 115</strong> — Volume 98 of 115</li>
 </ul>
 </details>
 </li>
@@ -4980,7 +4995,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXXVII</strong></summary>
 <ul>
-<li><strong>Volume 95 of 111</strong> — Volume 95 of 111</li>
+<li><strong>Volume 99 of 115</strong> — Volume 99 of 115</li>
 </ul>
 </details>
 </li>
@@ -4988,7 +5003,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LXXXVIII</strong></summary>
 <ul>
-<li><strong>Volume 96 of 111</strong> — Volume 96 of 111</li>
+<li><strong>Volume 100 of 115</strong> — Volume 100 of 115</li>
 </ul>
 </details>
 </li>
@@ -4996,7 +5011,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CI</strong></summary>
 <ul>
-<li><strong>Volume 97 of 111</strong> — Volume 97 of 111</li>
+<li><strong>Volume 101 of 115</strong> — Volume 101 of 115</li>
 </ul>
 </details>
 </li>
@@ -5004,7 +5019,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXV</strong></summary>
 <ul>
-<li><strong>Volume 98 of 111</strong> — Volume 98 of 111</li>
+<li><strong>Volume 102 of 115</strong> — Volume 102 of 115</li>
 </ul>
 </details>
 </li>
@@ -5012,7 +5027,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXXIX</strong></summary>
 <ul>
-<li><strong>Volume 99 of 111</strong> — Volume 99 of 111</li>
+<li><strong>Volume 103 of 115</strong> — Volume 103 of 115</li>
 </ul>
 </details>
 </li>
@@ -5020,7 +5035,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXXXIV</strong></summary>
 <ul>
-<li><strong>Volume 100 of 111</strong> — Volume 100 of 111</li>
+<li><strong>Volume 104 of 115</strong> — Volume 104 of 115</li>
 </ul>
 </details>
 </li>
@@ -5028,7 +5043,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXXXV</strong></summary>
 <ul>
-<li><strong>Volume 101 of 111</strong> — Volume 101 of 111</li>
+<li><strong>Volume 105 of 115</strong> — Volume 105 of 115</li>
 </ul>
 </details>
 </li>
@@ -5036,7 +5051,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXLV</strong></summary>
 <ul>
-<li><strong>Volume 102 of 111</strong> — Volume 102 of 111</li>
+<li><strong>Volume 106 of 115</strong> — Volume 106 of 115</li>
 </ul>
 </details>
 </li>
@@ -5044,7 +5059,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXLVI</strong></summary>
 <ul>
-<li><strong>Volume 103 of 111</strong> — Volume 103 of 111</li>
+<li><strong>Volume 107 of 115</strong> — Volume 107 of 115</li>
 </ul>
 </details>
 </li>
@@ -5052,7 +5067,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CXLIX</strong></summary>
 <ul>
-<li><strong>Volume 104 of 111</strong> — Volume 104 of 111</li>
+<li><strong>Volume 108 of 115</strong> — Volume 108 of 115</li>
 </ul>
 </details>
 </li>
@@ -5060,7 +5075,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLV</strong></summary>
 <ul>
-<li><strong>Volume 105 of 111</strong> — Volume 105 of 111</li>
+<li><strong>Volume 109 of 115</strong> — Volume 109 of 115</li>
 </ul>
 </details>
 </li>
@@ -5068,7 +5083,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLVII</strong></summary>
 <ul>
-<li><strong>Volume 106 of 111</strong> — Volume 106 of 111</li>
+<li><strong>Volume 110 of 115</strong> — Volume 110 of 115</li>
 </ul>
 </details>
 </li>
@@ -5076,7 +5091,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLIX</strong></summary>
 <ul>
-<li><strong>Volume 107 of 111</strong> — Volume 107 of 111</li>
+<li><strong>Volume 111 of 115</strong> — Volume 111 of 115</li>
 </ul>
 </details>
 </li>
@@ -5084,7 +5099,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLXVI</strong></summary>
 <ul>
-<li><strong>Volume 108 of 111</strong> — Volume 108 of 111</li>
+<li><strong>Volume 112 of 115</strong> — Volume 112 of 115</li>
 </ul>
 </details>
 </li>
@@ -5092,7 +5107,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLXXIII</strong></summary>
 <ul>
-<li><strong>Volume 109 of 111</strong> — Volume 109 of 111</li>
+<li><strong>Volume 113 of 115</strong> — Volume 113 of 115</li>
 </ul>
 </details>
 </li>
@@ -5100,7 +5115,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLXXX</strong></summary>
 <ul>
-<li><strong>Volume 110 of 111</strong> — Volume 110 of 111</li>
+<li><strong>Volume 114 of 115</strong> — Volume 114 of 115</li>
 </ul>
 </details>
 </li>
@@ -5108,7 +5123,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 111 of 111</strong> — Volume 111 of 111</li>
+<li><strong>Volume 115 of 115</strong> — Volume 115 of 115</li>
 </ul>
 </details>
 </li>

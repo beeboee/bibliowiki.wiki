@@ -2,7 +2,7 @@
 
 Biblio is a Minecraft Java Edition mod that turns public-domain literature into collectible written books and scatters them through structure loot.
 
-The catalog embedded in Biblio 1.0.3 contains **763 works** represented by **7,247 physical in-game books**. Short works fit in one book. Longer works follow their natural chapters, acts, cantos, letters, stories, essays, or other divisions and continue across multiple volumes when necessary.
+The catalog embedded in Biblio 1.0.5 contains **848 works** represented by **12,983 physical in-game books**. Short works fit in one book. Longer works follow their natural chapters, acts, cantos, letters, stories, essays, or other divisions and continue across multiple volumes when necessary.
 
 ## What Biblio adds
 

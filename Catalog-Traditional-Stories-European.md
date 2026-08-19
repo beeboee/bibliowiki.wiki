@@ -1,28 +1,28 @@
 # Catalog: Traditional Stories — European
 
-European — 8 works · 325 physical books
+European — 8 works · 340 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>European</strong> — 8 works · 325 physical books</summary>
+<summary><strong>European</strong> — 8 works · 340 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Finnish</strong> — 1 works · 35 physical books</summary>
+<summary><strong>Finnish</strong> — 1 works · 39 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Mighty Mikko: Finnish Fairy Tales and Folk Tales</strong> — 35 physical books</summary>
+<summary><strong>Mighty Mikko: Finnish Fairy Tales and Folk Tales</strong> — 39 physical books</summary>
 <p>Finnish oral tradition; Retold by Parker Fillmore; Project Gutenberg #38112</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Mighty Mikko: A Book of Finnish Fairy Tales and Folk Tales</strong></summary>
 <ul>
-<li><strong>Volume 1 of 35</strong> — Volume 1 of 35</li>
+<li><strong>Volume 1 of 39</strong> — Volume 1 of 39</li>
 </ul>
 </details>
 </li>
@@ -30,7 +30,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE</strong></summary>
 <ul>
-<li><strong>Volume 2 of 35</strong> — Volume 2 of 35</li>
+<li><strong>Volume 2 of 39</strong> — Volume 2 of 39</li>
 </ul>
 </details>
 </li>
@@ -38,7 +38,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TRUE BRIDE</strong></summary>
 <ul>
-<li><strong>Volume 3 of 35</strong> — Volume 3 of 35</li>
+<li><strong>Part I</strong> — Volume 3 of 39</li>
+<li><strong>Part II</strong> — Volume 4 of 39</li>
 </ul>
 </details>
 </li>
@@ -46,7 +47,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MIGHTY MIKKO</strong></summary>
 <ul>
-<li><strong>Volume 4 of 35</strong> — Volume 4 of 35</li>
+<li><strong>Part I</strong> — Volume 5 of 39</li>
+<li><strong>Part II</strong> — Volume 6 of 39</li>
 </ul>
 </details>
 </li>
@@ -54,7 +56,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE THREE CHESTS</strong></summary>
 <ul>
-<li><strong>Volume 5 of 35</strong> — Volume 5 of 35</li>
+<li><strong>Volume 7 of 39</strong> — Volume 7 of 39</li>
 </ul>
 </details>
 </li>
@@ -62,8 +64,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LOG</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 35</li>
-<li><strong>Part II</strong> — Volume 7 of 35</li>
+<li><strong>Part I</strong> — Volume 8 of 39</li>
+<li><strong>Part II</strong> — Volume 9 of 39</li>
 </ul>
 </details>
 </li>
@@ -71,7 +73,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE LITTLE SISTER</strong></summary>
 <ul>
-<li><strong>Volume 8 of 35</strong> — Volume 8 of 35</li>
+<li><strong>Part I</strong> — Volume 10 of 39</li>
+<li><strong>Part II</strong> — Volume 11 of 39</li>
 </ul>
 </details>
 </li>
@@ -79,7 +82,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FOREST BRIDE</strong></summary>
 <ul>
-<li><strong>Volume 9 of 35</strong> — Volume 9 of 35</li>
+<li><strong>Volume 12 of 39</strong> — Volume 12 of 39</li>
 </ul>
 </details>
 </li>
@@ -87,7 +90,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE ENCHANTED GROUSE</strong></summary>
 <ul>
-<li><strong>Volume 10 of 35</strong> — Volume 10 of 35</li>
+<li><strong>Volume 13 of 39</strong> — Volume 13 of 39</li>
 </ul>
 </details>
 </li>
@@ -95,7 +98,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TERRIBLE OLLI</strong></summary>
 <ul>
-<li><strong>Volume 11 of 35</strong> — Volume 11 of 35</li>
+<li><strong>Volume 14 of 39</strong> — Volume 14 of 39</li>
 </ul>
 </details>
 </li>
@@ -103,7 +106,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEVIL’S HIDE</strong></summary>
 <ul>
-<li><strong>Volume 12 of 35</strong> — Volume 12 of 35</li>
+<li><strong>Part I</strong> — Volume 15 of 39</li>
+<li><strong>Part II</strong> — Volume 16 of 39</li>
 </ul>
 </details>
 </li>
@@ -111,7 +115,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE MYSTERIOUS SERVANT</strong></summary>
 <ul>
-<li><strong>Volume 13 of 35</strong> — Volume 13 of 35</li>
+<li><strong>Volume 17 of 39</strong> — Volume 17 of 39</li>
 </ul>
 </details>
 </li>
@@ -119,7 +123,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>FAMILIAR FACES</strong></summary>
 <ul>
-<li><strong>Volume 14 of 35</strong> — Volume 14 of 35</li>
+<li><strong>Volume 18 of 39</strong> — Volume 18 of 39</li>
 </ul>
 </details>
 </li>
@@ -127,7 +131,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>I MARY, MARY, SO CONTRARY!</strong></summary>
 <ul>
-<li><strong>Volume 15 of 35</strong> — Volume 15 of 35</li>
+<li><strong>Volume 19 of 39</strong> — Volume 19 of 39</li>
 </ul>
 </details>
 </li>
@@ -135,7 +139,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II JANE, JANE, DON’T COMPLAIN!</strong></summary>
 <ul>
-<li><strong>Volume 16 of 35</strong> — Volume 16 of 35</li>
+<li><strong>Volume 20 of 39</strong> — Volume 20 of 39</li>
 </ul>
 </details>
 </li>
@@ -143,7 +147,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III SUSAN WALKER, WHAT A TALKER!</strong></summary>
 <ul>
-<li><strong>Volume 17 of 35</strong> — Volume 17 of 35</li>
+<li><strong>Volume 21 of 39</strong> — Volume 21 of 39</li>
 </ul>
 </details>
 </li>
@@ -151,7 +155,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MIKKO, THE FOX</strong></summary>
 <ul>
-<li><strong>Volume 18 of 35</strong> — Volume 18 of 35</li>
+<li><strong>Volume 22 of 39</strong> — Volume 22 of 39</li>
 </ul>
 </details>
 </li>
@@ -159,7 +163,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE I THE ANIMALS TAKE A BITE</strong></summary>
 <ul>
-<li><strong>Volume 19 of 35</strong> — Volume 19 of 35</li>
+<li><strong>Volume 23 of 39</strong> — Volume 23 of 39</li>
 </ul>
 </details>
 </li>
@@ -167,7 +171,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE II THE PARTNERS</strong></summary>
 <ul>
-<li><strong>Volume 20 of 35</strong> — Volume 20 of 35</li>
+<li><strong>Volume 24 of 39</strong> — Volume 24 of 39</li>
 </ul>
 </details>
 </li>
@@ -175,7 +179,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE III THE FOX AND THE CROW</strong></summary>
 <ul>
-<li><strong>Volume 21 of 35</strong> — Volume 21 of 35</li>
+<li><strong>Volume 25 of 39</strong> — Volume 25 of 39</li>
 </ul>
 </details>
 </li>
@@ -183,7 +187,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE IV THE CHIEF MOURNER</strong></summary>
 <ul>
-<li><strong>Volume 22 of 35</strong> — Volume 22 of 35</li>
+<li><strong>Volume 26 of 39</strong> — Volume 26 of 39</li>
 </ul>
 </details>
 </li>
@@ -191,7 +195,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE V MIRRI, THE CAT</strong></summary>
 <ul>
-<li><strong>Volume 23 of 35</strong> — Volume 23 of 35</li>
+<li><strong>Volume 27 of 39</strong> — Volume 27 of 39</li>
 </ul>
 </details>
 </li>
@@ -199,7 +203,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VI THE FOX’S SERVANT</strong></summary>
 <ul>
-<li><strong>Volume 24 of 35</strong> — Volume 24 of 35</li>
+<li><strong>Volume 28 of 39</strong> — Volume 28 of 39</li>
 </ul>
 </details>
 </li>
@@ -207,7 +211,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VII THE WOLF SINGS</strong></summary>
 <ul>
-<li><strong>Volume 25 of 35</strong> — Volume 25 of 35</li>
+<li><strong>Volume 29 of 39</strong> — Volume 29 of 39</li>
 </ul>
 </details>
 </li>
@@ -215,7 +219,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE VIII THE CLEVER GOAT</strong></summary>
 <ul>
-<li><strong>Volume 26 of 35</strong> — Volume 26 of 35</li>
+<li><strong>Volume 30 of 39</strong> — Volume 30 of 39</li>
 </ul>
 </details>
 </li>
@@ -223,7 +227,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE IX THE HARVEST</strong></summary>
 <ul>
-<li><strong>Volume 27 of 35</strong> — Volume 27 of 35</li>
+<li><strong>Volume 31 of 39</strong> — Volume 31 of 39</li>
 </ul>
 </details>
 </li>
@@ -231,7 +235,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE X THE PORRIDGE</strong></summary>
 <ul>
-<li><strong>Volume 28 of 35</strong> — Volume 28 of 35</li>
+<li><strong>Volume 32 of 39</strong> — Volume 32 of 39</li>
 </ul>
 </details>
 </li>
@@ -239,7 +243,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XI NURSE MIKKO</strong></summary>
 <ul>
-<li><strong>Volume 29 of 35</strong> — Volume 29 of 35</li>
+<li><strong>Volume 33 of 39</strong> — Volume 33 of 39</li>
 </ul>
 </details>
 </li>
@@ -247,7 +251,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XII THE BEAR SAYS NORTH</strong></summary>
 <ul>
-<li><strong>Volume 30 of 35</strong> — Volume 30 of 35</li>
+<li><strong>Volume 34 of 39</strong> — Volume 34 of 39</li>
 </ul>
 </details>
 </li>
@@ -255,7 +259,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XIII OSMO’S SHARE</strong></summary>
 <ul>
-<li><strong>Volume 31 of 35</strong> — Volume 31 of 35</li>
+<li><strong>Volume 35 of 39</strong> — Volume 35 of 39</li>
 </ul>
 </details>
 </li>
@@ -263,7 +267,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XIV THE REWARD OF KINDNESS</strong></summary>
 <ul>
-<li><strong>Volume 32 of 35</strong> — Volume 32 of 35</li>
+<li><strong>Volume 36 of 39</strong> — Volume 36 of 39</li>
 </ul>
 </details>
 </li>
@@ -271,7 +275,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XV THE BEAR AND THE MOUSE</strong></summary>
 <ul>
-<li><strong>Volume 33 of 35</strong> — Volume 33 of 35</li>
+<li><strong>Volume 37 of 39</strong> — Volume 37 of 39</li>
 </ul>
 </details>
 </li>
@@ -279,7 +283,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVENTURE XVI THE LAST OF OSMO</strong></summary>
 <ul>
-<li><strong>Volume 34 of 35</strong> — Volume 34 of 35</li>
+<li><strong>Volume 38 of 39</strong> — Volume 38 of 39</li>
 </ul>
 </details>
 </li>
@@ -287,7 +291,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 35 of 35</strong> — Volume 35 of 35</li>
+<li><strong>Volume 39 of 39</strong> — Volume 39 of 39</li>
 </ul>
 </details>
 </li>
@@ -938,18 +942,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Polish</strong> — 1 works · 11 physical books</summary>
+<summary><strong>Polish</strong> — 1 works · 13 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Polish Fairy Tales</strong> — 11 physical books</summary>
+<summary><strong>Polish Fairy Tales</strong> — 13 physical books</summary>
 <p>Polish oral tradition; Translated by Maude Ashurst Biggs; Project Gutenberg #36668</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Polish Fairy Tales</strong></summary>
 <ul>
-<li><strong>Volume 1 of 11</strong> — Volume 1 of 11</li>
+<li><strong>Volume 1 of 13</strong> — Volume 1 of 13</li>
 </ul>
 </details>
 </li>
@@ -957,7 +961,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>POLISH FAIRY TALES</strong></summary>
 <ul>
-<li><strong>Volume 2 of 11</strong> — Volume 2 of 11</li>
+<li><strong>Volume 2 of 13</strong> — Volume 2 of 13</li>
 </ul>
 </details>
 </li>
@@ -965,7 +969,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FROG PRINCESS</strong></summary>
 <ul>
-<li><strong>Volume 3 of 11</strong> — Volume 3 of 11</li>
+<li><strong>Volume 3 of 13</strong> — Volume 3 of 13</li>
 </ul>
 </details>
 </li>
@@ -973,7 +977,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PRINCESS MIRANDA AND PRINCE HERO</strong></summary>
 <ul>
-<li><strong>Volume 4 of 11</strong> — Volume 4 of 11</li>
+<li><strong>Volume 4 of 13</strong> — Volume 4 of 13</li>
 </ul>
 </details>
 </li>
@@ -981,7 +985,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE EAGLES</strong></summary>
 <ul>
-<li><strong>Volume 5 of 11</strong> — Volume 5 of 11</li>
+<li><strong>Volume 5 of 13</strong> — Volume 5 of 13</li>
 </ul>
 </details>
 </li>
@@ -989,7 +993,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WHIRLWIND</strong></summary>
 <ul>
-<li><strong>Volume 6 of 11</strong> — Volume 6 of 11</li>
+<li><strong>Part I</strong> — Volume 6 of 13</li>
+<li><strong>Part II</strong> — Volume 7 of 13</li>
 </ul>
 </details>
 </li>
@@ -997,7 +1002,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE GOOD FERRYMAN AND THE WATER NYMPHS</strong></summary>
 <ul>
-<li><strong>Volume 7 of 11</strong> — Volume 7 of 11</li>
+<li><strong>Part I</strong> — Volume 8 of 13</li>
+<li><strong>Part II</strong> — Volume 9 of 13</li>
 </ul>
 </details>
 </li>
@@ -1005,7 +1011,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PRINCESS OF THE BRAZEN MOUNTAIN</strong></summary>
 <ul>
-<li><strong>Volume 8 of 11</strong> — Volume 8 of 11</li>
+<li><strong>Volume 10 of 13</strong> — Volume 10 of 13</li>
 </ul>
 </details>
 </li>
@@ -1013,7 +1019,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE BEAR IN THE FOREST HUT.</strong></summary>
 <ul>
-<li><strong>Volume 9 of 11</strong> — Volume 9 of 11</li>
+<li><strong>Volume 11 of 13</strong> — Volume 11 of 13</li>
 </ul>
 </details>
 </li>
@@ -1021,7 +1027,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>APPENDIX</strong></summary>
 <ul>
-<li><strong>Volume 10 of 11</strong> — Volume 10 of 11</li>
+<li><strong>Volume 12 of 13</strong> — Volume 12 of 13</li>
 </ul>
 </details>
 </li>
@@ -1029,7 +1035,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 11 of 11</strong> — Volume 11 of 11</li>
+<li><strong>Volume 13 of 13</strong> — Volume 13 of 13</li>
 </ul>
 </details>
 </li>
@@ -1041,18 +1047,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Russian</strong> — 1 works · 79 physical books</summary>
+<summary><strong>Russian</strong> — 1 works · 83 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Russian Folk-Tales</strong> — 79 physical books</summary>
+<summary><strong>Russian Folk-Tales</strong> — 83 physical books</summary>
 <p>Russian oral tradition; Collected by Alexander Afanasyev; translated by Leonard Magnus; Project Gutenberg #62509</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Russian Folk-Tales</strong></summary>
 <ul>
-<li><strong>Volume 1 of 79</strong> — Volume 1 of 79</li>
+<li><strong>Volume 1 of 83</strong> — Volume 1 of 83</li>
 </ul>
 </details>
 </li>
@@ -1060,7 +1066,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>RUSSIAN FOLK-TALES (TRANSLATED FROM THE RUSSIAN) WITH INTRODUCTION AND NOTES</strong></summary>
 <ul>
-<li><strong>Volume 2 of 79</strong> — Volume 2 of 79</li>
+<li><strong>Volume 2 of 83</strong> — Volume 2 of 83</li>
 </ul>
 </details>
 </li>
@@ -1068,7 +1074,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PRONUNCIATION OF RUSSIAN WORDS</strong></summary>
 <ul>
-<li><strong>Volume 3 of 79</strong> — Volume 3 of 79</li>
+<li><strong>Volume 3 of 83</strong> — Volume 3 of 83</li>
 </ul>
 </details>
 </li>
@@ -1076,7 +1082,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DUN COW</strong></summary>
 <ul>
-<li><strong>Volume 4 of 79</strong> — Volume 4 of 79</li>
+<li><strong>Volume 4 of 83</strong> — Volume 4 of 83</li>
 </ul>
 </details>
 </li>
@@ -1084,7 +1090,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>A TALE OF THE DEAD</strong></summary>
 <ul>
-<li><strong>Volume 5 of 79</strong> — Volume 5 of 79</li>
+<li><strong>Volume 5 of 83</strong> — Volume 5 of 83</li>
 </ul>
 </details>
 </li>
@@ -1092,7 +1098,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE BEAR, THE DOG, AND THE CAT</strong></summary>
 <ul>
-<li><strong>Volume 6 of 79</strong> — Volume 6 of 79</li>
+<li><strong>Volume 6 of 83</strong> — Volume 6 of 83</li>
 </ul>
 </details>
 </li>
@@ -1100,7 +1106,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>EGÓRI THE BRAVE AND THE GIPSY</strong></summary>
 <ul>
-<li><strong>Volume 7 of 79</strong> — Volume 7 of 79</li>
+<li><strong>Volume 7 of 83</strong> — Volume 7 of 83</li>
 </ul>
 </details>
 </li>
@@ -1108,7 +1114,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>DANÍLO THE UNFORTUNATE</strong></summary>
 <ul>
-<li><strong>Volume 8 of 79</strong> — Volume 8 of 79</li>
+<li><strong>Volume 8 of 83</strong> — Volume 8 of 83</li>
 </ul>
 </details>
 </li>
@@ -1116,7 +1122,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SORRY DRUNKARD</strong></summary>
 <ul>
-<li><strong>Volume 9 of 79</strong> — Volume 9 of 79</li>
+<li><strong>Volume 9 of 83</strong> — Volume 9 of 83</li>
 </ul>
 </details>
 </li>
@@ -1124,7 +1130,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WOLF AND THE TAILOR</strong></summary>
 <ul>
-<li><strong>Volume 10 of 79</strong> — Volume 10 of 79</li>
+<li><strong>Volume 10 of 83</strong> — Volume 10 of 83</li>
 </ul>
 </details>
 </li>
@@ -1132,7 +1138,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TALE OF THE SILVER SAUCER AND THE CRYSTAL APPLE</strong></summary>
 <ul>
-<li><strong>Volume 11 of 79</strong> — Volume 11 of 79</li>
+<li><strong>Volume 11 of 83</strong> — Volume 11 of 83</li>
 </ul>
 </details>
 </li>
@@ -1140,7 +1146,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FOUNDLING PRINCE</strong></summary>
 <ul>
-<li><strong>Volume 12 of 79</strong> — Volume 12 of 79</li>
+<li><strong>Volume 12 of 83</strong> — Volume 12 of 83</li>
 </ul>
 </details>
 </li>
@@ -1148,7 +1154,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SUN AND HOW IT WAS MADE BY DIVINE WILL</strong></summary>
 <ul>
-<li><strong>Volume 13 of 79</strong> — Volume 13 of 79</li>
+<li><strong>Volume 13 of 83</strong> — Volume 13 of 83</li>
 </ul>
 </details>
 </li>
@@ -1156,7 +1162,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE LANGUAGE OF THE BIRDS</strong></summary>
 <ul>
-<li><strong>Volume 14 of 79</strong> — Volume 14 of 79</li>
+<li><strong>Volume 14 of 83</strong> — Volume 14 of 83</li>
 </ul>
 </details>
 </li>
@@ -1164,7 +1170,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BÁBA YAGÁ AND ZAMORÝSHEK</strong></summary>
 <ul>
-<li><strong>Volume 15 of 79</strong> — Volume 15 of 79</li>
+<li><strong>Volume 15 of 83</strong> — Volume 15 of 83</li>
 </ul>
 </details>
 </li>
@@ -1172,7 +1178,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE MIRACULOUS HEN</strong></summary>
 <ul>
-<li><strong>Volume 16 of 79</strong> — Volume 16 of 79</li>
+<li><strong>Volume 16 of 83</strong> — Volume 16 of 83</li>
 </ul>
 </details>
 </li>
@@ -1180,7 +1186,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MARK THE RICH</strong></summary>
 <ul>
-<li><strong>Volume 17 of 79</strong> — Volume 17 of 79</li>
+<li><strong>Volume 17 of 83</strong> — Volume 17 of 83</li>
 </ul>
 </details>
 </li>
@@ -1188,7 +1194,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BY COMMAND OF THE PRINCE DANIEL</strong></summary>
 <ul>
-<li><strong>Volume 18 of 79</strong> — Volume 18 of 79</li>
+<li><strong>Volume 18 of 83</strong> — Volume 18 of 83</li>
 </ul>
 </details>
 </li>
@@ -1196,7 +1202,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE THOUGHTLESS WORD</strong></summary>
 <ul>
-<li><strong>Volume 19 of 79</strong> — Volume 19 of 79</li>
+<li><strong>Volume 19 of 83</strong> — Volume 19 of 83</li>
 </ul>
 </details>
 </li>
@@ -1204,7 +1210,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TSARÍTSA HARPIST</strong></summary>
 <ul>
-<li><strong>Volume 20 of 79</strong> — Volume 20 of 79</li>
+<li><strong>Volume 20 of 83</strong> — Volume 20 of 83</li>
 </ul>
 </details>
 </li>
@@ -1212,7 +1218,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TALE OF IVÁN TSARÉVICH, THE BIRD OF LIGHT, AND THE GREY WOLF</strong></summary>
 <ul>
-<li><strong>Volume 21 of 79</strong> — Volume 21 of 79</li>
+<li><strong>Part I</strong> — Volume 21 of 83</li>
+<li><strong>Part II</strong> — Volume 22 of 83</li>
 </ul>
 </details>
 </li>
@@ -1220,7 +1227,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PRIEST WITH THE ENVIOUS EYES</strong></summary>
 <ul>
-<li><strong>Volume 22 of 79</strong> — Volume 22 of 79</li>
+<li><strong>Volume 23 of 83</strong> — Volume 23 of 83</li>
 </ul>
 </details>
 </li>
@@ -1228,7 +1235,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SOLDIER AND DEATH</strong></summary>
 <ul>
-<li><strong>Volume 23 of 79</strong> — Volume 23 of 79</li>
+<li><strong>Volume 24 of 83</strong> — Volume 24 of 83</li>
 </ul>
 </details>
 </li>
@@ -1236,7 +1243,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE MIDNIGHT DANCE</strong></summary>
 <ul>
-<li><strong>Volume 24 of 79</strong> — Volume 24 of 79</li>
+<li><strong>Volume 25 of 83</strong> — Volume 25 of 83</li>
 </ul>
 </details>
 </li>
@@ -1244,7 +1251,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VASILÍSA THE FAIR</strong></summary>
 <ul>
-<li><strong>Volume 25 of 79</strong> — Volume 25 of 79</li>
+<li><strong>Volume 26 of 83</strong> — Volume 26 of 83</li>
 </ul>
 </details>
 </li>
@@ -1252,7 +1259,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE ANIMALS IN THE PIT</strong></summary>
 <ul>
-<li><strong>Volume 26 of 79</strong> — Volume 26 of 79</li>
+<li><strong>Volume 27 of 83</strong> — Volume 27 of 83</li>
 </ul>
 </details>
 </li>
@@ -1260,7 +1267,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE POOR WIDOW</strong></summary>
 <ul>
-<li><strong>Volume 27 of 79</strong> — Volume 27 of 79</li>
+<li><strong>Volume 28 of 83</strong> — Volume 28 of 83</li>
 </ul>
 </details>
 </li>
@@ -1268,7 +1275,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ILYÁ MÚROMETS AND SVYATOGÓR THE KNIGHT</strong></summary>
 <ul>
-<li><strong>Volume 28 of 79</strong> — Volume 28 of 79</li>
+<li><strong>Volume 29 of 83</strong> — Volume 29 of 83</li>
 </ul>
 </details>
 </li>
@@ -1276,7 +1283,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SMITH AND THE DEVIL</strong></summary>
 <ul>
-<li><strong>Volume 29 of 79</strong> — Volume 29 of 79</li>
+<li><strong>Volume 30 of 83</strong> — Volume 30 of 83</li>
 </ul>
 </details>
 </li>
@@ -1284,7 +1291,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PRINCESS WHO WOULD NOT SMILE</strong></summary>
 <ul>
-<li><strong>Volume 30 of 79</strong> — Volume 30 of 79</li>
+<li><strong>Volume 31 of 83</strong> — Volume 31 of 83</li>
 </ul>
 </details>
 </li>
@@ -1292,7 +1299,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TSARÉVICH AND DYÁD’KA</strong></summary>
 <ul>
-<li><strong>Volume 31 of 79</strong> — Volume 31 of 79</li>
+<li><strong>Volume 32 of 83</strong> — Volume 32 of 83</li>
 </ul>
 </details>
 </li>
@@ -1300,7 +1307,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PRINCE EVSTÁFI</strong></summary>
 <ul>
-<li><strong>Volume 32 of 79</strong> — Volume 32 of 79</li>
+<li><strong>Volume 33 of 83</strong> — Volume 33 of 83</li>
 </ul>
 </details>
 </li>
@@ -1308,7 +1315,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VASILÍSA POPÓVNA</strong></summary>
 <ul>
-<li><strong>Volume 33 of 79</strong> — Volume 33 of 79</li>
+<li><strong>Volume 34 of 83</strong> — Volume 34 of 83</li>
 </ul>
 </details>
 </li>
@@ -1316,7 +1323,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DREAM</strong></summary>
 <ul>
-<li><strong>Volume 34 of 79</strong> — Volume 34 of 79</li>
+<li><strong>Volume 35 of 83</strong> — Volume 35 of 83</li>
 </ul>
 </details>
 </li>
@@ -1324,7 +1331,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SOLDIER AND THE TSAR IN THE FOREST</strong></summary>
 <ul>
-<li><strong>Volume 35 of 79</strong> — Volume 35 of 79</li>
+<li><strong>Volume 36 of 83</strong> — Volume 36 of 83</li>
 </ul>
 </details>
 </li>
@@ -1332,7 +1339,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TALE OF ALEXANDER OF MACEDON</strong></summary>
 <ul>
-<li><strong>Volume 36 of 79</strong> — Volume 36 of 79</li>
+<li><strong>Volume 37 of 83</strong> — Volume 37 of 83</li>
 </ul>
 </details>
 </li>
@@ -1340,7 +1347,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE BROTHER OF CHRIST</strong></summary>
 <ul>
-<li><strong>Volume 37 of 79</strong> — Volume 37 of 79</li>
+<li><strong>Volume 38 of 83</strong> — Volume 38 of 83</li>
 </ul>
 </details>
 </li>
@@ -1348,7 +1355,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ALYÓSHA POPÓVICH</strong></summary>
 <ul>
-<li><strong>Volume 38 of 79</strong> — Volume 38 of 79</li>
+<li><strong>Volume 39 of 83</strong> — Volume 39 of 83</li>
 </ul>
 </details>
 </li>
@@ -1356,7 +1363,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>GOD’S BLESSING COMPASSES ALL THINGS</strong></summary>
 <ul>
-<li><strong>Volume 39 of 79</strong> — Volume 39 of 79</li>
+<li><strong>Volume 40 of 83</strong> — Volume 40 of 83</li>
 </ul>
 </details>
 </li>
@@ -1364,7 +1371,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SHEMYÁK THE JUDGE</strong></summary>
 <ul>
-<li><strong>Volume 40 of 79</strong> — Volume 40 of 79</li>
+<li><strong>Volume 41 of 83</strong> — Volume 41 of 83</li>
 </ul>
 </details>
 </li>
@@ -1372,7 +1379,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>A STORY OF SAINT NICHOLAS</strong></summary>
 <ul>
-<li><strong>Volume 41 of 79</strong> — Volume 41 of 79</li>
+<li><strong>Volume 42 of 83</strong> — Volume 42 of 83</li>
 </ul>
 </details>
 </li>
@@ -1380,7 +1387,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE POTTER</strong></summary>
 <ul>
-<li><strong>Volume 42 of 79</strong> — Volume 42 of 79</li>
+<li><strong>Volume 43 of 83</strong> — Volume 43 of 83</li>
 </ul>
 </details>
 </li>
@@ -1388,7 +1395,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WITCH AND THE SISTER OF THE SUN</strong></summary>
 <ul>
-<li><strong>Volume 43 of 79</strong> — Volume 43 of 79</li>
+<li><strong>Volume 44 of 83</strong> — Volume 44 of 83</li>
 </ul>
 </details>
 </li>
@@ -1396,7 +1403,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>MÁRYA MORYÉVNA</strong></summary>
 <ul>
-<li><strong>Volume 44 of 79</strong> — Volume 44 of 79</li>
+<li><strong>Part I</strong> — Volume 45 of 83</li>
+<li><strong>Part II</strong> — Volume 46 of 83</li>
 </ul>
 </details>
 </li>
@@ -1404,7 +1412,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE REALM OF STONE</strong></summary>
 <ul>
-<li><strong>Volume 45 of 79</strong> — Volume 45 of 79</li>
+<li><strong>Volume 47 of 83</strong> — Volume 47 of 83</li>
 </ul>
 </details>
 </li>
@@ -1412,7 +1420,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF TSAR ANGÉY AND HOW HE SUFFERED FOR PRIDE</strong></summary>
 <ul>
-<li><strong>Volume 46 of 79</strong> — Volume 46 of 79</li>
+<li><strong>Volume 48 of 83</strong> — Volume 48 of 83</li>
 </ul>
 </details>
 </li>
@@ -1420,7 +1428,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FEAST OF THE DEAD</strong></summary>
 <ul>
-<li><strong>Volume 47 of 79</strong> — Volume 47 of 79</li>
+<li><strong>Volume 49 of 83</strong> — Volume 49 of 83</li>
 </ul>
 </details>
 </li>
@@ -1428,7 +1436,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE QUARRELSOME WIFE</strong></summary>
 <ul>
-<li><strong>Volume 48 of 79</strong> — Volume 48 of 79</li>
+<li><strong>Volume 50 of 83</strong> — Volume 50 of 83</li>
 </ul>
 </details>
 </li>
@@ -1436,7 +1444,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ELIJAH THE PROPHET AND ST. NICHOLAS</strong></summary>
 <ul>
-<li><strong>Volume 49 of 79</strong> — Volume 49 of 79</li>
+<li><strong>Volume 51 of 83</strong> — Volume 51 of 83</li>
 </ul>
 </details>
 </li>
@@ -1444,7 +1452,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PRINCESS TO BE KISSED AT A CHARGE</strong></summary>
 <ul>
-<li><strong>Volume 50 of 79</strong> — Volume 50 of 79</li>
+<li><strong>Volume 52 of 83</strong> — Volume 52 of 83</li>
 </ul>
 </details>
 </li>
@@ -1452,7 +1460,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WOOD SPRITE</strong></summary>
 <ul>
-<li><strong>Volume 51 of 79</strong> — Volume 51 of 79</li>
+<li><strong>Volume 53 of 83</strong> — Volume 53 of 83</li>
 </ul>
 </details>
 </li>
@@ -1460,7 +1468,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE REALMS OF COPPER, SILVER AND GOLD</strong></summary>
 <ul>
-<li><strong>Volume 52 of 79</strong> — Volume 52 of 79</li>
+<li><strong>Volume 54 of 83</strong> — Volume 54 of 83</li>
 </ul>
 </details>
 </li>
@@ -1468,7 +1476,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHUFÍL-FÍLYUSHKA</strong></summary>
 <ul>
-<li><strong>Volume 53 of 79</strong> — Volume 53 of 79</li>
+<li><strong>Volume 55 of 83</strong> — Volume 55 of 83</li>
 </ul>
 </details>
 </li>
@@ -1476,7 +1484,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>DONOTKNOW</strong></summary>
 <ul>
-<li><strong>Volume 54 of 79</strong> — Volume 54 of 79</li>
+<li><strong>Volume 56 of 83</strong> — Volume 56 of 83</li>
 </ul>
 </details>
 </li>
@@ -1484,7 +1492,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SEA TSAR AND VASILÍSA THE WISE</strong></summary>
 <ul>
-<li><strong>Volume 55 of 79</strong> — Volume 55 of 79</li>
+<li><strong>Part I</strong> — Volume 57 of 83</li>
+<li><strong>Part II</strong> — Volume 58 of 83</li>
 </ul>
 </details>
 </li>
@@ -1492,7 +1501,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE ANIMALS’ WINTER QUARTERS</strong></summary>
 <ul>
-<li><strong>Volume 56 of 79</strong> — Volume 56 of 79</li>
+<li><strong>Volume 59 of 83</strong> — Volume 59 of 83</li>
 </ul>
 </details>
 </li>
@@ -1500,7 +1509,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF THE BRAVE AND DOUGHTY KNIGHT ILYÁ MÚROMETS AND THE NIGHTINGALE ROBBER</strong></summary>
 <ul>
-<li><strong>Volume 57 of 79</strong> — Volume 57 of 79</li>
+<li><strong>Volume 60 of 83</strong> — Volume 60 of 83</li>
 </ul>
 </details>
 </li>
@@ -1508,7 +1517,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NIKÍTA THE TANNER</strong></summary>
 <ul>
-<li><strong>Volume 58 of 79</strong> — Volume 58 of 79</li>
+<li><strong>Volume 61 of 83</strong> — Volume 61 of 83</li>
 </ul>
 </details>
 </li>
@@ -1516,7 +1525,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SINGING-TREE AND THE SPEAKING-BIRD</strong></summary>
 <ul>
-<li><strong>Volume 59 of 79</strong> — Volume 59 of 79</li>
+<li><strong>Volume 62 of 83</strong> — Volume 62 of 83</li>
 </ul>
 </details>
 </li>
@@ -1524,7 +1533,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>AT THE BEHEST OF THE PIKE</strong></summary>
 <ul>
-<li><strong>Volume 60 of 79</strong> — Volume 60 of 79</li>
+<li><strong>Volume 63 of 83</strong> — Volume 63 of 83</li>
 </ul>
 </details>
 </li>
@@ -1532,7 +1541,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE JOURNEY TO JERUSALEM</strong></summary>
 <ul>
-<li><strong>Volume 61 of 79</strong> — Volume 61 of 79</li>
+<li><strong>Volume 64 of 83</strong> — Volume 64 of 83</li>
 </ul>
 </details>
 </li>
@@ -1540,7 +1549,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VAZÚZA AND VÓLGA</strong></summary>
 <ul>
-<li><strong>Volume 62 of 79</strong> — Volume 62 of 79</li>
+<li><strong>Volume 65 of 83</strong> — Volume 65 of 83</li>
 </ul>
 </details>
 </li>
@@ -1548,7 +1557,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE ENCHANTED TSARÉVICH</strong></summary>
 <ul>
-<li><strong>Volume 63 of 79</strong> — Volume 63 of 79</li>
+<li><strong>Volume 66 of 83</strong> — Volume 66 of 83</li>
 </ul>
 </details>
 </li>
@@ -1556,7 +1565,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SNAKE PRINCESS</strong></summary>
 <ul>
-<li><strong>Volume 64 of 79</strong> — Volume 64 of 79</li>
+<li><strong>Volume 67 of 83</strong> — Volume 67 of 83</li>
 </ul>
 </details>
 </li>
@@ -1564,7 +1573,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BEER AND BREAD</strong></summary>
 <ul>
-<li><strong>Volume 65 of 79</strong> — Volume 65 of 79</li>
+<li><strong>Volume 68 of 83</strong> — Volume 68 of 83</li>
 </ul>
 </details>
 </li>
@@ -1572,7 +1581,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SORROW</strong></summary>
 <ul>
-<li><strong>Volume 66 of 79</strong> — Volume 66 of 79</li>
+<li><strong>Volume 69 of 83</strong> — Volume 69 of 83</li>
 </ul>
 </details>
 </li>
@@ -1580,7 +1589,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IVÁSHKO AND THE WISE WOMAN</strong></summary>
 <ul>
-<li><strong>Volume 67 of 79</strong> — Volume 67 of 79</li>
+<li><strong>Volume 70 of 83</strong> — Volume 70 of 83</li>
 </ul>
 </details>
 </li>
@@ -1588,7 +1597,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NEVER-WASH</strong></summary>
 <ul>
-<li><strong>Volume 68 of 79</strong> — Volume 68 of 79</li>
+<li><strong>Volume 71 of 83</strong> — Volume 71 of 83</li>
 </ul>
 </details>
 </li>
@@ -1596,7 +1605,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHRIST AND THE GEESE</strong></summary>
 <ul>
-<li><strong>Volume 69 of 79</strong> — Volume 69 of 79</li>
+<li><strong>Volume 72 of 83</strong> — Volume 72 of 83</li>
 </ul>
 </details>
 </li>
@@ -1604,7 +1613,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHRIST AND FOLK-SONGS</strong></summary>
 <ul>
-<li><strong>Volume 70 of 79</strong> — Volume 70 of 79</li>
+<li><strong>Volume 73 of 83</strong> — Volume 73 of 83</li>
 </ul>
 </details>
 </li>
@@ -1612,7 +1621,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE DEVIL IN THE DOUGH-PAN</strong></summary>
 <ul>
-<li><strong>Volume 71 of 79</strong> — Volume 71 of 79</li>
+<li><strong>Volume 74 of 83</strong> — Volume 74 of 83</li>
 </ul>
 </details>
 </li>
@@ -1620,7 +1629,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SUN, THE MOON, AND CROW CROWSON</strong></summary>
 <ul>
-<li><strong>Volume 72 of 79</strong> — Volume 72 of 79</li>
+<li><strong>Volume 75 of 83</strong> — Volume 75 of 83</li>
 </ul>
 </details>
 </li>
@@ -1628,7 +1637,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE LEGLESS KNIGHT AND THE BLIND KNIGHT</strong></summary>
 <ul>
-<li><strong>Volume 73 of 79</strong> — Volume 73 of 79</li>
+<li><strong>Part I</strong> — Volume 76 of 83</li>
+<li><strong>Part II</strong> — Volume 77 of 83</li>
 </ul>
 </details>
 </li>
@@ -1636,7 +1646,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>A CURE FOR STORY-TELLING</strong></summary>
 <ul>
-<li><strong>Volume 74 of 79</strong> — Volume 74 of 79</li>
+<li><strong>Volume 78 of 83</strong> — Volume 78 of 83</li>
 </ul>
 </details>
 </li>
@@ -1644,7 +1654,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>The Crystal Apple and the Silver Saucer</strong></summary>
 <ul>
-<li><strong>Volume 75 of 79</strong> — Volume 75 of 79</li>
+<li><strong>Volume 79 of 83</strong> — Volume 79 of 83</li>
 </ul>
 </details>
 </li>
@@ -1652,7 +1662,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>The Dream. Notes</strong></summary>
 <ul>
-<li><strong>Volume 76 of 79</strong> — Volume 76 of 79</li>
+<li><strong>Volume 80 of 83</strong> — Volume 80 of 83</li>
 </ul>
 </details>
 </li>
@@ -1660,7 +1670,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Midnight Dance. General Notes to this Story</strong></summary>
 <ul>
-<li><strong>Volume 77 of 79</strong> — Volume 77 of 79</li>
+<li><strong>Volume 81 of 83</strong> — Volume 81 of 83</li>
 </ul>
 </details>
 </li>
@@ -1668,7 +1678,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>GLOSSARY</strong></summary>
 <ul>
-<li><strong>Volume 78 of 79</strong> — Volume 78 of 79</li>
+<li><strong>Volume 82 of 83</strong> — Volume 82 of 83</li>
 </ul>
 </details>
 </li>
@@ -1676,7 +1686,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 79 of 79</strong> — Volume 79 of 79</li>
+<li><strong>Volume 83 of 83</strong> — Volume 83 of 83</li>
 </ul>
 </details>
 </li>
@@ -2399,18 +2409,19 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Sámi &amp; Lapland Sources</strong> — 1 works · 1 physical books</summary>
+<summary><strong>Sámi &amp; Lapland Sources</strong> — 1 works · 2 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Fox and the Lapp</strong> — 1 physical books</summary>
+<summary><strong>The Fox and the Lapp</strong> — 2 physical books</summary>
 <p>Lapland tale in an outsider source; Retold by Andrew Lang; direct Sámi provenance unavailable; from <em>The Brown Fairy Book</em>; Project Gutenberg #31201</p>
 <ul>
 <li>
 <details>
 <summary><strong>Complete Text</strong></summary>
 <ul>
-<li><strong>Volume 1 of 1</strong> — Volume 1 of 1</li>
+<li><strong>Part I</strong> — Volume 1 of 2</li>
+<li><strong>Part II</strong> — Volume 2 of 2</li>
 </ul>
 </details>
 </li>
@@ -2422,18 +2433,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Ukrainian &amp; Ruthenian</strong> — 1 works · 35 physical books</summary>
+<summary><strong>Ukrainian &amp; Ruthenian</strong> — 1 works · 39 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Cossack Fairy Tales</strong> — 35 physical books</summary>
+<summary><strong>Cossack Fairy Tales</strong> — 39 physical books</summary>
 <p>Ukrainian and Ruthenian oral traditions; Translated and edited by R. Nisbet Bain; Project Gutenberg #29672</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Cossack Fairy Tales and Folk Tales</strong></summary>
 <ul>
-<li><strong>Volume 1 of 35</strong> — Volume 1 of 35</li>
+<li><strong>Volume 1 of 39</strong> — Volume 1 of 39</li>
 </ul>
 </details>
 </li>
@@ -2441,7 +2452,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>COSSACK FAIRY TALES</strong></summary>
 <ul>
-<li><strong>Volume 2 of 35</strong> — Volume 2 of 35</li>
+<li><strong>Volume 2 of 39</strong> — Volume 2 of 39</li>
 </ul>
 </details>
 </li>
@@ -2449,7 +2460,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>COSSACK FAIRY TALES AND FOLK TALES SELECTED EDITED AND TRANSLATED BY R. NISBET BAIN ILLUSTRATED BY NOEL L. NISBET</strong></summary>
 <ul>
-<li><strong>Volume 3 of 35</strong> — Volume 3 of 35</li>
+<li><strong>Volume 3 of 39</strong> — Volume 3 of 39</li>
 </ul>
 </details>
 </li>
@@ -2457,7 +2468,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>INTRODUCTION TO THE FIRST EDITION</strong></summary>
 <ul>
-<li><strong>Volume 4 of 35</strong> — Volume 4 of 35</li>
+<li><strong>Volume 4 of 39</strong> — Volume 4 of 39</li>
 </ul>
 </details>
 </li>
@@ -2465,7 +2476,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>OH: THE TSAR OF THE FOREST</strong></summary>
 <ul>
-<li><strong>Volume 5 of 35</strong> — Volume 5 of 35</li>
+<li><strong>Part I</strong> — Volume 5 of 39</li>
+<li><strong>Part II</strong> — Volume 6 of 39</li>
 </ul>
 </details>
 </li>
@@ -2473,8 +2485,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF THE WIND</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 35</li>
-<li><strong>Part II</strong> — Volume 7 of 35</li>
+<li><strong>Part I</strong> — Volume 7 of 39</li>
+<li><strong>Part II</strong> — Volume 8 of 39</li>
 </ul>
 </details>
 </li>
@@ -2482,7 +2494,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE VOICES AT THE WINDOW</strong></summary>
 <ul>
-<li><strong>Volume 8 of 35</strong> — Volume 8 of 35</li>
+<li><strong>Volume 9 of 39</strong> — Volume 9 of 39</li>
 </ul>
 </details>
 </li>
@@ -2490,8 +2502,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF LITTLE TSAR NOVISHNY, THE FALSE SISTER, AND THE FAITHFUL BEASTS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 9 of 35</li>
-<li><strong>Part II</strong> — Volume 10 of 35</li>
+<li><strong>Part I</strong> — Volume 10 of 39</li>
+<li><strong>Part II</strong> — Volume 11 of 39</li>
+<li><strong>Part III</strong> — Volume 12 of 39</li>
 </ul>
 </details>
 </li>
@@ -2499,7 +2512,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE VAMPIRE AND ST MICHAEL</strong></summary>
 <ul>
-<li><strong>Volume 11 of 35</strong> — Volume 11 of 35</li>
+<li><strong>Volume 13 of 39</strong> — Volume 13 of 39</li>
 </ul>
 </details>
 </li>
@@ -2507,7 +2520,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF TREMSIN, THE BIRD ZHAR, AND NASTASIA, THE LOVELY MAID OF THE SEA</strong></summary>
 <ul>
-<li><strong>Volume 12 of 35</strong> — Volume 12 of 35</li>
+<li><strong>Volume 14 of 39</strong> — Volume 14 of 39</li>
 </ul>
 </details>
 </li>
@@ -2515,7 +2528,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SERPENT-WIFE</strong></summary>
 <ul>
-<li><strong>Volume 13 of 35</strong> — Volume 13 of 35</li>
+<li><strong>Volume 15 of 39</strong> — Volume 15 of 39</li>
 </ul>
 </details>
 </li>
@@ -2523,7 +2536,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF UNLUCKY DANIEL</strong></summary>
 <ul>
-<li><strong>Volume 14 of 35</strong> — Volume 14 of 35</li>
+<li><strong>Volume 16 of 39</strong> — Volume 16 of 39</li>
 </ul>
 </details>
 </li>
@@ -2531,7 +2544,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SPARROW AND THE BUSH</strong></summary>
 <ul>
-<li><strong>Volume 15 of 35</strong> — Volume 15 of 35</li>
+<li><strong>Volume 17 of 39</strong> — Volume 17 of 39</li>
 </ul>
 </details>
 </li>
@@ -2539,7 +2552,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE OLD DOG</strong></summary>
 <ul>
-<li><strong>Volume 16 of 35</strong> — Volume 16 of 35</li>
+<li><strong>Volume 18 of 39</strong> — Volume 18 of 39</li>
 </ul>
 </details>
 </li>
@@ -2547,7 +2560,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FOX AND THE CAT</strong></summary>
 <ul>
-<li><strong>Volume 17 of 35</strong> — Volume 17 of 35</li>
+<li><strong>Volume 19 of 39</strong> — Volume 19 of 39</li>
 </ul>
 </details>
 </li>
@@ -2555,7 +2568,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STRAW OX</strong></summary>
 <ul>
-<li><strong>Volume 18 of 35</strong> — Volume 18 of 35</li>
+<li><strong>Volume 20 of 39</strong> — Volume 20 of 39</li>
 </ul>
 </details>
 </li>
@@ -2563,7 +2576,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE GOLDEN SLIPPER</strong></summary>
 <ul>
-<li><strong>Volume 19 of 35</strong> — Volume 19 of 35</li>
+<li><strong>Volume 21 of 39</strong> — Volume 21 of 39</li>
 </ul>
 </details>
 </li>
@@ -2571,7 +2584,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE IRON WOLF</strong></summary>
 <ul>
-<li><strong>Volume 20 of 35</strong> — Volume 20 of 35</li>
+<li><strong>Volume 22 of 39</strong> — Volume 22 of 39</li>
 </ul>
 </details>
 </li>
@@ -2579,7 +2592,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE THREE BROTHERS</strong></summary>
 <ul>
-<li><strong>Volume 21 of 35</strong> — Volume 21 of 35</li>
+<li><strong>Volume 23 of 39</strong> — Volume 23 of 39</li>
 </ul>
 </details>
 </li>
@@ -2587,7 +2600,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TSAR AND THE ANGEL</strong></summary>
 <ul>
-<li><strong>Volume 22 of 35</strong> — Volume 22 of 35</li>
+<li><strong>Volume 24 of 39</strong> — Volume 24 of 39</li>
 </ul>
 </details>
 </li>
@@ -2595,7 +2608,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF IVAN AND THE DAUGHTER OF THE SUN</strong></summary>
 <ul>
-<li><strong>Volume 23 of 35</strong> — Volume 23 of 35</li>
+<li><strong>Volume 25 of 39</strong> — Volume 25 of 39</li>
 </ul>
 </details>
 </li>
@@ -2603,7 +2616,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE CAT, THE COCK, AND THE FOX</strong></summary>
 <ul>
-<li><strong>Volume 24 of 35</strong> — Volume 24 of 35</li>
+<li><strong>Volume 26 of 39</strong> — Volume 26 of 39</li>
 </ul>
 </details>
 </li>
@@ -2611,7 +2624,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SERPENT-TSAREVICH AND HIS TWO WIVES</strong></summary>
 <ul>
-<li><strong>Volume 25 of 35</strong> — Volume 25 of 35</li>
+<li><strong>Volume 27 of 39</strong> — Volume 27 of 39</li>
 </ul>
 </details>
 </li>
@@ -2619,7 +2632,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE ORIGIN OF THE MOLE</strong></summary>
 <ul>
-<li><strong>Volume 26 of 35</strong> — Volume 26 of 35</li>
+<li><strong>Volume 28 of 39</strong> — Volume 28 of 39</li>
 </ul>
 </details>
 </li>
@@ -2627,7 +2640,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE TWO PRINCES</strong></summary>
 <ul>
-<li><strong>Volume 27 of 35</strong> — Volume 27 of 35</li>
+<li><strong>Volume 29 of 39</strong> — Volume 29 of 39</li>
 </ul>
 </details>
 </li>
@@ -2635,7 +2648,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE UNGRATEFUL CHILDREN AND THE OLD FATHER WHO WENT TO SCHOOL AGAIN</strong></summary>
 <ul>
-<li><strong>Volume 28 of 35</strong> — Volume 28 of 35</li>
+<li><strong>Volume 30 of 39</strong> — Volume 30 of 39</li>
 </ul>
 </details>
 </li>
@@ -2643,7 +2656,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IVAN THE FOOL AND ST PETER’S FIFE</strong></summary>
 <ul>
-<li><strong>Volume 29 of 35</strong> — Volume 29 of 35</li>
+<li><strong>Volume 31 of 39</strong> — Volume 31 of 39</li>
 </ul>
 </details>
 </li>
@@ -2651,7 +2664,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE MAGIC EGG</strong></summary>
 <ul>
-<li><strong>Volume 30 of 35</strong> — Volume 30 of 35</li>
+<li><strong>Part I</strong> — Volume 32 of 39</li>
+<li><strong>Part II</strong> — Volume 33 of 39</li>
 </ul>
 </details>
 </li>
@@ -2659,7 +2673,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF THE FORTY-FIRST BROTHER</strong></summary>
 <ul>
-<li><strong>Volume 31 of 35</strong> — Volume 31 of 35</li>
+<li><strong>Volume 34 of 39</strong> — Volume 34 of 39</li>
 </ul>
 </details>
 </li>
@@ -2667,7 +2681,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STORY OF THE UNLUCKY DAYS</strong></summary>
 <ul>
-<li><strong>Volume 32 of 35</strong> — Volume 32 of 35</li>
+<li><strong>Volume 35 of 39</strong> — Volume 35 of 39</li>
 </ul>
 </details>
 </li>
@@ -2675,8 +2689,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WONDROUS STORY OF IVAN GOLIK AND THE SERPENTS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 33 of 35</li>
-<li><strong>Part II</strong> — Volume 34 of 35</li>
+<li><strong>Part I</strong> — Volume 36 of 39</li>
+<li><strong>Part II</strong> — Volume 37 of 39</li>
+<li><strong>Part III</strong> — Volume 38 of 39</li>
 </ul>
 </details>
 </li>
@@ -2684,7 +2699,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 35 of 35</strong> — Volume 35 of 35</li>
+<li><strong>Volume 39 of 39</strong> — Volume 39 of 39</li>
 </ul>
 </details>
 </li>

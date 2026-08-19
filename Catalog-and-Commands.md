@@ -56,7 +56,7 @@ Request another unsigned quality with:
 /biblio collection quality=damaged
 ```
 
-Collections are always unsigned. In Biblio 1.0.3, each collection contains 7,247 books in 296 color-coded shulker boxes, organized into 8 top-level catalog categories across 15 barrels.
+Collections are always unsigned. In Biblio 1.0.5, each collection contains 12,983 books in 522 color-coded shulker boxes, organized into 8 top-level catalog categories across 24 barrels.
 
 **Placement warning:** the command places a labeled barrel wall two blocks south of the player and replaces blocks in those positions. Stand in a prepared area with sufficient room before running it.
 

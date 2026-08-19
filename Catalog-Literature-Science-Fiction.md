@@ -1,28 +1,28 @@
 # Catalog: Literature — Science Fiction
 
-Science Fiction — 9 works · 269 physical books
+Science Fiction — 9 works · 282 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>Science Fiction</strong> — 9 works · 269 physical books</summary>
+<summary><strong>Science Fiction</strong> — 9 works · 282 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Edward Everett Hale</strong> — 1 works · 50 physical books</summary>
+<summary><strong>Edward Everett Hale</strong> — 1 works · 54 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Brick Moon and Other Stories</strong> — 50 physical books</summary>
+<summary><strong>The Brick Moon and Other Stories</strong> — 54 physical books</summary>
 <p>Edward Everett Hale; Project Gutenberg #1633</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of The Brick Moon, and Other Stories</strong></summary>
 <ul>
-<li><strong>Volume 1 of 50</strong> — Volume 1 of 50</li>
+<li><strong>Volume 1 of 54</strong> — Volume 1 of 54</li>
 </ul>
 </details>
 </li>
@@ -30,7 +30,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>The Brick Moon and Other Stories</strong></summary>
 <ul>
-<li><strong>Volume 2 of 50</strong> — Volume 2 of 50</li>
+<li><strong>Volume 2 of 54</strong> — Volume 2 of 54</li>
 </ul>
 </details>
 </li>
@@ -38,8 +38,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>I PREPARATION</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 50</li>
-<li><strong>Part II</strong> — Volume 4 of 50</li>
+<li><strong>Part I</strong> — Volume 3 of 54</li>
+<li><strong>Part II</strong> — Volume 4 of 54</li>
 </ul>
 </details>
 </li>
@@ -47,8 +47,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II HOW WE BUILT IT</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 5 of 50</li>
-<li><strong>Part II</strong> — Volume 6 of 50</li>
+<li><strong>Part I</strong> — Volume 5 of 54</li>
+<li><strong>Part II</strong> — Volume 6 of 54</li>
 </ul>
 </details>
 </li>
@@ -56,8 +56,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III FULFILMENT</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 7 of 50</li>
-<li><strong>Part II</strong> — Volume 8 of 50</li>
+<li><strong>Part I</strong> — Volume 7 of 54</li>
+<li><strong>Part II</strong> — Volume 8 of 54</li>
 </ul>
 </details>
 </li>
@@ -65,8 +65,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IV INDEPENDENCE</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 9 of 50</li>
-<li><strong>Part II</strong> — Volume 10 of 50</li>
+<li><strong>Part I</strong> — Volume 9 of 54</li>
+<li><strong>Part II</strong> — Volume 10 of 54</li>
 </ul>
 </details>
 </li>
@@ -74,7 +74,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PART I</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 11 of 50</li>
+<li><strong>Part I</strong> — Volume 11 of 54</li>
 </ul>
 </details>
 </li>
@@ -82,7 +82,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Part I</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 12 of 50</li>
+<li><strong>Part II</strong> — Volume 12 of 54</li>
+<li><strong>Part III</strong> — Volume 13 of 54</li>
 </ul>
 </details>
 </li>
@@ -90,7 +91,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PART II</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 13 of 50</li>
+<li><strong>Part I</strong> — Volume 14 of 54</li>
 </ul>
 </details>
 </li>
@@ -98,7 +99,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Part II</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 14 of 50</li>
+<li><strong>Part II</strong> — Volume 15 of 54</li>
+<li><strong>Part III</strong> — Volume 16 of 54</li>
 </ul>
 </details>
 </li>
@@ -106,7 +108,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BREAD ON THE WATERS A WASHINGTON CHRISTMAS</strong></summary>
 <ul>
-<li><strong>Volume 15 of 50</strong> — Volume 15 of 50</li>
+<li><strong>Volume 17 of 54</strong> — Volume 17 of 54</li>
 </ul>
 </details>
 </li>
@@ -114,7 +116,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER I MAKE READY</strong></summary>
 <ul>
-<li><strong>Volume 16 of 50</strong> — Volume 16 of 50</li>
+<li><strong>Part I</strong> — Volume 18 of 54</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Chapter I</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 19 of 54</li>
 </ul>
 </details>
 </li>
@@ -122,7 +132,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER II CHRISTMAS MORNING</strong></summary>
 <ul>
-<li><strong>Volume 17 of 50</strong> — Volume 17 of 50</li>
+<li><strong>Volume 20 of 54</strong> — Volume 20 of 54</li>
 </ul>
 </details>
 </li>
@@ -130,7 +140,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER III CHURCH AND SERMON</strong></summary>
 <ul>
-<li><strong>Volume 18 of 50</strong> — Volume 18 of 50</li>
+<li><strong>Volume 21 of 54</strong> — Volume 21 of 54</li>
 </ul>
 </details>
 </li>
@@ -138,7 +148,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER IV IS THIS CHRISTMAS?</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 19 of 50</li>
+<li><strong>Part I</strong> — Volume 22 of 54</li>
 </ul>
 </details>
 </li>
@@ -146,7 +156,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter IV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 20 of 50</li>
+<li><strong>Part II</strong> — Volume 23 of 54</li>
 </ul>
 </details>
 </li>
@@ -154,7 +164,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER V THIS IS CHRISTMAS</strong></summary>
 <ul>
-<li><strong>Volume 21 of 50</strong> — Volume 21 of 50</li>
+<li><strong>Part I</strong> — Volume 24 of 54</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Chapter V</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 25 of 54</li>
 </ul>
 </details>
 </li>
@@ -162,8 +180,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE LOST PALACE [From the Ingham Papers.]</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 22 of 50</li>
-<li><strong>Part II</strong> — Volume 23 of 50</li>
+<li><strong>Part I</strong> — Volume 26 of 54</li>
+<li><strong>Part II</strong> — Volume 27 of 54</li>
 </ul>
 </details>
 </li>
@@ -171,8 +189,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>99 LINWOOD STREET A CHRISTMAS STORY</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 24 of 50</li>
-<li><strong>Part II</strong> — Volume 25 of 50</li>
+<li><strong>Part I</strong> — Volume 28 of 54</li>
+<li><strong>Part II</strong> — Volume 29 of 54</li>
 </ul>
 </details>
 </li>
@@ -180,7 +198,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER I IN ACCOUNT</strong></summary>
 <ul>
-<li><strong>Volume 26 of 50</strong> — Volume 26 of 50</li>
+<li><strong>Volume 30 of 54</strong> — Volume 30 of 54</li>
 </ul>
 </details>
 </li>
@@ -188,7 +206,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER II STRIKING THE BALANCE</strong></summary>
 <ul>
-<li><strong>Volume 27 of 50</strong> — Volume 27 of 50</li>
+<li><strong>Volume 31 of 54</strong> — Volume 31 of 54</li>
 </ul>
 </details>
 </li>
@@ -196,7 +214,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>REPORT.</strong></summary>
 <ul>
-<li><strong>Volume 28 of 50</strong> — Volume 28 of 50</li>
+<li><strong>Volume 32 of 54</strong> — Volume 32 of 54</li>
 </ul>
 </details>
 </li>
@@ -204,7 +222,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER III FULFILMENT</strong></summary>
 <ul>
-<li><strong>Volume 29 of 50</strong> — Volume 29 of 50</li>
+<li><strong>Volume 33 of 54</strong> — Volume 33 of 54</li>
 </ul>
 </details>
 </li>
@@ -212,7 +230,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER IV HOME AGAIN</strong></summary>
 <ul>
-<li><strong>Volume 30 of 50</strong> — Volume 30 of 50</li>
+<li><strong>Volume 34 of 54</strong> — Volume 34 of 54</li>
 </ul>
 </details>
 </li>
@@ -220,7 +238,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SCENE I DOWN</strong></summary>
 <ul>
-<li><strong>Volume 31 of 50</strong> — Volume 31 of 50</li>
+<li><strong>Volume 35 of 54</strong> — Volume 35 of 54</li>
 </ul>
 </details>
 </li>
@@ -228,7 +246,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SCENE II UP</strong></summary>
 <ul>
-<li><strong>Volume 32 of 50</strong> — Volume 32 of 50</li>
+<li><strong>Volume 36 of 54</strong> — Volume 36 of 54</li>
 </ul>
 </details>
 </li>
@@ -236,7 +254,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SCENE III CHRISTMAS—THE END</strong></summary>
 <ul>
-<li><strong>Volume 33 of 50</strong> — Volume 33 of 50</li>
+<li><strong>Volume 37 of 54</strong> — Volume 37 of 54</li>
 </ul>
 </details>
 </li>
@@ -244,7 +262,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>I</strong></summary>
 <ul>
-<li><strong>Volume 34 of 50</strong> — Volume 34 of 50</li>
+<li><strong>Volume 38 of 54</strong> — Volume 38 of 54</li>
 </ul>
 </details>
 </li>
@@ -252,7 +270,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II</strong></summary>
 <ul>
-<li><strong>Volume 35 of 50</strong> — Volume 35 of 50</li>
+<li><strong>Volume 39 of 54</strong> — Volume 39 of 54</li>
 </ul>
 </details>
 </li>
@@ -260,7 +278,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III</strong></summary>
 <ul>
-<li><strong>Volume 36 of 50</strong> — Volume 36 of 50</li>
+<li><strong>Volume 40 of 54</strong> — Volume 40 of 54</li>
 </ul>
 </details>
 </li>
@@ -268,7 +286,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IV</strong></summary>
 <ul>
-<li><strong>Volume 37 of 50</strong> — Volume 37 of 50</li>
+<li><strong>Volume 41 of 54</strong> — Volume 41 of 54</li>
 </ul>
 </details>
 </li>
@@ -276,7 +294,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>V</strong></summary>
 <ul>
-<li><strong>Volume 38 of 50</strong> — Volume 38 of 50</li>
+<li><strong>Volume 42 of 54</strong> — Volume 42 of 54</li>
 </ul>
 </details>
 </li>
@@ -284,7 +302,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VI</strong></summary>
 <ul>
-<li><strong>Volume 39 of 50</strong> — Volume 39 of 50</li>
+<li><strong>Volume 43 of 54</strong> — Volume 43 of 54</li>
 </ul>
 </details>
 </li>
@@ -292,7 +310,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VII</strong></summary>
 <ul>
-<li><strong>Volume 40 of 50</strong> — Volume 40 of 50</li>
+<li><strong>Volume 44 of 54</strong> — Volume 44 of 54</li>
 </ul>
 </details>
 </li>
@@ -300,7 +318,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SURVIVOR’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 41 of 50</strong> — Volume 41 of 50</li>
+<li><strong>Volume 45 of 54</strong> — Volume 45 of 54</li>
 </ul>
 </details>
 </li>
@@ -308,7 +326,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE PENNY-A-LINER’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 42 of 50</strong> — Volume 42 of 50</li>
+<li><strong>Volume 46 of 54</strong> — Volume 46 of 54</li>
 </ul>
 </details>
 </li>
@@ -316,7 +334,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE SCHOOLMISTRESS’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 43 of 50</strong> — Volume 43 of 50</li>
+<li><strong>Volume 47 of 54</strong> — Volume 47 of 54</li>
 </ul>
 </details>
 </li>
@@ -324,7 +342,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE INSPECTOR OF GAS-METERS’ STORY</strong></summary>
 <ul>
-<li><strong>Volume 44 of 50</strong> — Volume 44 of 50</li>
+<li><strong>Volume 48 of 54</strong> — Volume 48 of 54</li>
 </ul>
 </details>
 </li>
@@ -332,7 +350,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WHEELER AND WILSON’S OPERATIVE’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 45 of 50</strong> — Volume 45 of 50</li>
+<li><strong>Volume 49 of 54</strong> — Volume 49 of 54</li>
 </ul>
 </details>
 </li>
@@ -340,7 +358,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE CONDUCTOR’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 46 of 50</strong> — Volume 46 of 50</li>
+<li><strong>Volume 50 of 54</strong> — Volume 50 of 54</li>
 </ul>
 </details>
 </li>
@@ -348,7 +366,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE WIFE OF BIDDEFORD’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 47 of 50</strong> — Volume 47 of 50</li>
+<li><strong>Volume 51 of 54</strong> — Volume 51 of 54</li>
 </ul>
 </details>
 </li>
@@ -356,7 +374,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE STOKER’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 48 of 50</strong> — Volume 48 of 50</li>
+<li><strong>Volume 52 of 54</strong> — Volume 52 of 54</li>
 </ul>
 </details>
 </li>
@@ -364,7 +382,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE N. E. HISTORICAL GENEALOGIST’S STORY</strong></summary>
 <ul>
-<li><strong>Volume 49 of 50</strong> — Volume 49 of 50</li>
+<li><strong>Volume 53 of 54</strong> — Volume 53 of 54</li>
 </ul>
 </details>
 </li>
@@ -372,7 +390,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 50 of 50</strong> — Volume 50 of 50</li>
+<li><strong>Volume 54 of 54</strong> — Volume 54 of 54</li>
 </ul>
 </details>
 </li>
@@ -599,7 +617,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>H. G. Wells</strong> — 4 works · 95 physical books</summary>
+<summary><strong>H. G. Wells</strong> — 4 works · 101 physical books</summary>
 <ul>
 <li>
 <details>
@@ -835,14 +853,14 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>The Island of Doctor Moreau</strong> — 22 physical books</summary>
+<summary><strong>The Island of Doctor Moreau</strong> — 25 physical books</summary>
 <p>H. G. Wells; Project Gutenberg #159</p>
 <ul>
 <li>
 <details>
 <summary><strong>I. IN THE DINGEY OF THE “LADY VAIN.”</strong></summary>
 <ul>
-<li><strong>Volume 1 of 22</strong> — Volume 1 of 22</li>
+<li><strong>Volume 1 of 25</strong> — Volume 1 of 25</li>
 </ul>
 </details>
 </li>
@@ -850,7 +868,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II. THE MAN WHO WAS GOING NOWHERE.</strong></summary>
 <ul>
-<li><strong>Volume 2 of 22</strong> — Volume 2 of 22</li>
+<li><strong>Volume 2 of 25</strong> — Volume 2 of 25</li>
 </ul>
 </details>
 </li>
@@ -858,7 +876,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III. THE STRANGE FACE.</strong></summary>
 <ul>
-<li><strong>Volume 3 of 22</strong> — Volume 3 of 22</li>
+<li><strong>Volume 3 of 25</strong> — Volume 3 of 25</li>
 </ul>
 </details>
 </li>
@@ -866,7 +884,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IV. AT THE SCHOONER’S RAIL.</strong></summary>
 <ul>
-<li><strong>Volume 4 of 22</strong> — Volume 4 of 22</li>
+<li><strong>Volume 4 of 25</strong> — Volume 4 of 25</li>
 </ul>
 </details>
 </li>
@@ -874,7 +892,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>V. THE MAN WHO HAD NOWHERE TO GO.</strong></summary>
 <ul>
-<li><strong>Volume 5 of 22</strong> — Volume 5 of 22</li>
+<li><strong>Volume 5 of 25</strong> — Volume 5 of 25</li>
 </ul>
 </details>
 </li>
@@ -882,7 +900,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VI. THE EVIL-LOOKING BOATMEN.</strong></summary>
 <ul>
-<li><strong>Volume 6 of 22</strong> — Volume 6 of 22</li>
+<li><strong>Volume 6 of 25</strong> — Volume 6 of 25</li>
 </ul>
 </details>
 </li>
@@ -890,7 +908,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VII. THE LOCKED DOOR.</strong></summary>
 <ul>
-<li><strong>Volume 7 of 22</strong> — Volume 7 of 22</li>
+<li><strong>Volume 7 of 25</strong> — Volume 7 of 25</li>
 </ul>
 </details>
 </li>
@@ -898,7 +916,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VIII. THE CRYING OF THE PUMA.</strong></summary>
 <ul>
-<li><strong>Volume 8 of 22</strong> — Volume 8 of 22</li>
+<li><strong>Volume 8 of 25</strong> — Volume 8 of 25</li>
 </ul>
 </details>
 </li>
@@ -906,7 +924,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IX. THE THING IN THE FOREST.</strong></summary>
 <ul>
-<li><strong>Volume 9 of 22</strong> — Volume 9 of 22</li>
+<li><strong>Volume 9 of 25</strong> — Volume 9 of 25</li>
 </ul>
 </details>
 </li>
@@ -914,7 +932,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>X. THE CRYING OF THE MAN.</strong></summary>
 <ul>
-<li><strong>Volume 10 of 22</strong> — Volume 10 of 22</li>
+<li><strong>Volume 10 of 25</strong> — Volume 10 of 25</li>
 </ul>
 </details>
 </li>
@@ -922,7 +940,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XI. THE HUNTING OF THE MAN.</strong></summary>
 <ul>
-<li><strong>Volume 11 of 22</strong> — Volume 11 of 22</li>
+<li><strong>Volume 11 of 25</strong> — Volume 11 of 25</li>
 </ul>
 </details>
 </li>
@@ -930,7 +948,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XII. THE SAYERS OF THE LAW.</strong></summary>
 <ul>
-<li><strong>Volume 12 of 22</strong> — Volume 12 of 22</li>
+<li><strong>Volume 12 of 25</strong> — Volume 12 of 25</li>
 </ul>
 </details>
 </li>
@@ -938,7 +956,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIII. A PARLEY.</strong></summary>
 <ul>
-<li><strong>Volume 13 of 22</strong> — Volume 13 of 22</li>
+<li><strong>Volume 13 of 25</strong> — Volume 13 of 25</li>
 </ul>
 </details>
 </li>
@@ -946,7 +964,15 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIV. DOCTOR MOREAU EXPLAINS.</strong></summary>
 <ul>
-<li><strong>Volume 14 of 22</strong> — Volume 14 of 22</li>
+<li><strong>Part I</strong> — Volume 14 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIV</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 15 of 25</li>
 </ul>
 </details>
 </li>
@@ -954,7 +980,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XV. CONCERNING THE BEAST FOLK.</strong></summary>
 <ul>
-<li><strong>Volume 15 of 22</strong> — Volume 15 of 22</li>
+<li><strong>Volume 16 of 25</strong> — Volume 16 of 25</li>
 </ul>
 </details>
 </li>
@@ -962,327 +988,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVI. HOW THE BEAST FOLK TASTE BLOOD.</strong></summary>
 <ul>
-<li><strong>Volume 16 of 22</strong> — Volume 16 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XVII. A CATASTROPHE.</strong></summary>
-<ul>
-<li><strong>Volume 17 of 22</strong> — Volume 17 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XVIII. THE FINDING OF MOREAU.</strong></summary>
-<ul>
-<li><strong>Volume 18 of 22</strong> — Volume 18 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XIX. MONTGOMERY’S “BANK HOLIDAY.”</strong></summary>
-<ul>
-<li><strong>Volume 19 of 22</strong> — Volume 19 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XX. ALONE WITH THE BEAST FOLK.</strong></summary>
-<ul>
-<li><strong>Volume 20 of 22</strong> — Volume 20 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XXI. THE REVERSION OF THE BEAST FOLK.</strong></summary>
-<ul>
-<li><strong>Volume 21 of 22</strong> — Volume 21 of 22</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XXII. THE MAN ALONE.</strong></summary>
-<ul>
-<li><strong>Volume 22 of 22</strong> — Volume 22 of 22</li>
-</ul>
-</details>
-</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>The Time Machine</strong> — 16 physical books</summary>
-<p>H. G. Wells; Project Gutenberg #35</p>
-<ul>
-<li>
-<details>
-<summary><strong>I. Introduction</strong></summary>
-<ul>
-<li><strong>Volume 1 of 16</strong> — Volume 1 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>II. The Machine</strong></summary>
-<ul>
-<li><strong>Volume 2 of 16</strong> — Volume 2 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>III. The Time Traveller Returns</strong></summary>
-<ul>
-<li><strong>Volume 3 of 16</strong> — Volume 3 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>IV. Time Travelling</strong></summary>
-<ul>
-<li><strong>Volume 4 of 16</strong> — Volume 4 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>V. In the Golden Age</strong></summary>
-<ul>
-<li><strong>Volume 5 of 16</strong> — Volume 5 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>VI. The Sunset of Mankind</strong></summary>
-<ul>
-<li><strong>Volume 6 of 16</strong> — Volume 6 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>VII. A Sudden Shock</strong></summary>
-<ul>
-<li><strong>Volume 7 of 16</strong> — Volume 7 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>VIII. Explanation</strong></summary>
-<ul>
-<li><strong>Volume 8 of 16</strong> — Volume 8 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>IX. The Morlocks</strong></summary>
-<ul>
-<li><strong>Volume 9 of 16</strong> — Volume 9 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>X. When Night Came</strong></summary>
-<ul>
-<li><strong>Volume 10 of 16</strong> — Volume 10 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XI. The Palace of Green Porcelain</strong></summary>
-<ul>
-<li><strong>Volume 11 of 16</strong> — Volume 11 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XII. In the Darkness</strong></summary>
-<ul>
-<li><strong>Volume 12 of 16</strong> — Volume 12 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XIII. The Trap of the White Sphinx</strong></summary>
-<ul>
-<li><strong>Volume 13 of 16</strong> — Volume 13 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XIV. The Further Vision</strong></summary>
-<ul>
-<li><strong>Volume 14 of 16</strong> — Volume 14 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XV. The Time Traveller’s Return</strong></summary>
-<ul>
-<li><strong>Volume 15 of 16</strong> — Volume 15 of 16</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XVI. After the Story</strong></summary>
-<ul>
-<li><strong>Volume 16 of 16</strong> — Volume 16 of 16</li>
-</ul>
-</details>
-</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>The War of the Worlds</strong> — 29 physical books</summary>
-<p>H. G. Wells; Project Gutenberg #36</p>
-<ul>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: I. THE EVE OF THE WAR.</strong></summary>
-<ul>
-<li><strong>Volume 1 of 29</strong> — Volume 1 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: II. THE FALLING STAR.</strong></summary>
-<ul>
-<li><strong>Volume 2 of 29</strong> — Volume 2 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: III. ON HORSELL COMMON.</strong></summary>
-<ul>
-<li><strong>Volume 3 of 29</strong> — Volume 3 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: IV. THE CYLINDER OPENS.</strong></summary>
-<ul>
-<li><strong>Volume 4 of 29</strong> — Volume 4 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: V. THE HEAT-RAY.</strong></summary>
-<ul>
-<li><strong>Volume 5 of 29</strong> — Volume 5 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VI. THE HEAT-RAY IN THE CHOBHAM ROAD.</strong></summary>
-<ul>
-<li><strong>Volume 6 of 29</strong> — Volume 6 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VII. HOW I REACHED HOME.</strong></summary>
-<ul>
-<li><strong>Volume 7 of 29</strong> — Volume 7 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VIII. FRIDAY NIGHT.</strong></summary>
-<ul>
-<li><strong>Volume 8 of 29</strong> — Volume 8 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: IX. THE FIGHTING BEGINS.</strong></summary>
-<ul>
-<li><strong>Volume 9 of 29</strong> — Volume 9 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: X. IN THE STORM.</strong></summary>
-<ul>
-<li><strong>Volume 10 of 29</strong> — Volume 10 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: XI. AT THE WINDOW.</strong></summary>
-<ul>
-<li><strong>Volume 11 of 29</strong> — Volume 11 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON.</strong></summary>
-<ul>
-<li><strong>Volume 12 of 29</strong> — Volume 12 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XIII. HOW I FELL IN WITH THE CURATE.</strong></summary>
-<ul>
-<li><strong>Volume 13 of 29</strong> — Volume 13 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XIV. IN LONDON.</strong></summary>
-<ul>
-<li><strong>Volume 14 of 29</strong> — Volume 14 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XV. WHAT HAD HAPPENED IN SURREY.</strong></summary>
-<ul>
-<li><strong>Volume 15 of 29</strong> — Volume 15 of 29</li>
-</ul>
-</details>
-</li>
-<li>
-<details>
-<summary><strong>XVI. THE EXODUS FROM LONDON.</strong></summary>
-<ul>
-<li><strong>Part I</strong> — Volume 16 of 29</li>
+<li><strong>Part I</strong> — Volume 17 of 25</li>
 </ul>
 </details>
 </li>
@@ -1290,7 +996,367 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 17 of 29</li>
+<li><strong>Part II</strong> — Volume 18 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XVII. A CATASTROPHE.</strong></summary>
+<ul>
+<li><strong>Volume 19 of 25</strong> — Volume 19 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XVIII. THE FINDING OF MOREAU.</strong></summary>
+<ul>
+<li><strong>Volume 20 of 25</strong> — Volume 20 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIX. MONTGOMERY’S “BANK HOLIDAY.”</strong></summary>
+<ul>
+<li><strong>Volume 21 of 25</strong> — Volume 21 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XX. ALONE WITH THE BEAST FOLK.</strong></summary>
+<ul>
+<li><strong>Volume 22 of 25</strong> — Volume 22 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XXI. THE REVERSION OF THE BEAST FOLK.</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 23 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XXI</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 24 of 25</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XXII. THE MAN ALONE.</strong></summary>
+<ul>
+<li><strong>Volume 25 of 25</strong> — Volume 25 of 25</li>
+</ul>
+</details>
+</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>The Time Machine</strong> — 17 physical books</summary>
+<p>H. G. Wells; Project Gutenberg #35</p>
+<ul>
+<li>
+<details>
+<summary><strong>I. Introduction</strong></summary>
+<ul>
+<li><strong>Volume 1 of 17</strong> — Volume 1 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>II. The Machine</strong></summary>
+<ul>
+<li><strong>Volume 2 of 17</strong> — Volume 2 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>III. The Time Traveller Returns</strong></summary>
+<ul>
+<li><strong>Volume 3 of 17</strong> — Volume 3 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>IV. Time Travelling</strong></summary>
+<ul>
+<li><strong>Volume 4 of 17</strong> — Volume 4 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>V. In the Golden Age</strong></summary>
+<ul>
+<li><strong>Volume 5 of 17</strong> — Volume 5 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>VI. The Sunset of Mankind</strong></summary>
+<ul>
+<li><strong>Volume 6 of 17</strong> — Volume 6 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>VII. A Sudden Shock</strong></summary>
+<ul>
+<li><strong>Volume 7 of 17</strong> — Volume 7 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>VIII. Explanation</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 8 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>VIII</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 9 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>IX. The Morlocks</strong></summary>
+<ul>
+<li><strong>Volume 10 of 17</strong> — Volume 10 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>X. When Night Came</strong></summary>
+<ul>
+<li><strong>Volume 11 of 17</strong> — Volume 11 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XI. The Palace of Green Porcelain</strong></summary>
+<ul>
+<li><strong>Volume 12 of 17</strong> — Volume 12 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XII. In the Darkness</strong></summary>
+<ul>
+<li><strong>Volume 13 of 17</strong> — Volume 13 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIII. The Trap of the White Sphinx</strong></summary>
+<ul>
+<li><strong>Volume 14 of 17</strong> — Volume 14 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIV. The Further Vision</strong></summary>
+<ul>
+<li><strong>Volume 15 of 17</strong> — Volume 15 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XV. The Time Traveller’s Return</strong></summary>
+<ul>
+<li><strong>Volume 16 of 17</strong> — Volume 16 of 17</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XVI. After the Story</strong></summary>
+<ul>
+<li><strong>Volume 17 of 17</strong> — Volume 17 of 17</li>
+</ul>
+</details>
+</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>The War of the Worlds</strong> — 31 physical books</summary>
+<p>H. G. Wells; Project Gutenberg #36</p>
+<ul>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: I. THE EVE OF THE WAR.</strong></summary>
+<ul>
+<li><strong>Volume 1 of 31</strong> — Volume 1 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: II. THE FALLING STAR.</strong></summary>
+<ul>
+<li><strong>Volume 2 of 31</strong> — Volume 2 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: III. ON HORSELL COMMON.</strong></summary>
+<ul>
+<li><strong>Volume 3 of 31</strong> — Volume 3 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: IV. THE CYLINDER OPENS.</strong></summary>
+<ul>
+<li><strong>Volume 4 of 31</strong> — Volume 4 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: V. THE HEAT-RAY.</strong></summary>
+<ul>
+<li><strong>Volume 5 of 31</strong> — Volume 5 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VI. THE HEAT-RAY IN THE CHOBHAM ROAD.</strong></summary>
+<ul>
+<li><strong>Volume 6 of 31</strong> — Volume 6 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VII. HOW I REACHED HOME.</strong></summary>
+<ul>
+<li><strong>Volume 7 of 31</strong> — Volume 7 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: VIII. FRIDAY NIGHT.</strong></summary>
+<ul>
+<li><strong>Volume 8 of 31</strong> — Volume 8 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: IX. THE FIGHTING BEGINS.</strong></summary>
+<ul>
+<li><strong>Volume 9 of 31</strong> — Volume 9 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: X. IN THE STORM.</strong></summary>
+<ul>
+<li><strong>Volume 10 of 31</strong> — Volume 10 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: XI. AT THE WINDOW.</strong></summary>
+<ul>
+<li><strong>Volume 11 of 31</strong> — Volume 11 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>BOOK ONE THE COMING OF THE MARTIANS: XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON.</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 12 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>Book ONE</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 13 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIII. HOW I FELL IN WITH THE CURATE.</strong></summary>
+<ul>
+<li><strong>Volume 14 of 31</strong> — Volume 14 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIV. IN LONDON.</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 15 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XIV</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 16 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XV. WHAT HAD HAPPENED IN SURREY.</strong></summary>
+<ul>
+<li><strong>Volume 17 of 31</strong> — Volume 17 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XVI. THE EXODUS FROM LONDON.</strong></summary>
+<ul>
+<li><strong>Part I</strong> — Volume 18 of 31</li>
+</ul>
+</details>
+</li>
+<li>
+<details>
+<summary><strong>XVI</strong></summary>
+<ul>
+<li><strong>Part II</strong> — Volume 19 of 31</li>
 </ul>
 </details>
 </li>
@@ -1298,7 +1364,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVII. THE “THUNDER CHILD”.</strong></summary>
 <ul>
-<li><strong>Volume 18 of 29</strong> — Volume 18 of 29</li>
+<li><strong>Volume 20 of 31</strong> — Volume 20 of 31</li>
 </ul>
 </details>
 </li>
@@ -1306,7 +1372,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: I. UNDER FOOT.</strong></summary>
 <ul>
-<li><strong>Volume 19 of 29</strong> — Volume 19 of 29</li>
+<li><strong>Volume 21 of 31</strong> — Volume 21 of 31</li>
 </ul>
 </details>
 </li>
@@ -1314,7 +1380,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: II. WHAT WE SAW FROM THE RUINED HOUSE.</strong></summary>
 <ul>
-<li><strong>Volume 20 of 29</strong> — Volume 20 of 29</li>
+<li><strong>Volume 22 of 31</strong> — Volume 22 of 31</li>
 </ul>
 </details>
 </li>
@@ -1322,7 +1388,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: III. THE DAYS OF IMPRISONMENT.</strong></summary>
 <ul>
-<li><strong>Volume 21 of 29</strong> — Volume 21 of 29</li>
+<li><strong>Volume 23 of 31</strong> — Volume 23 of 31</li>
 </ul>
 </details>
 </li>
@@ -1330,7 +1396,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: IV. THE DEATH OF THE CURATE.</strong></summary>
 <ul>
-<li><strong>Volume 22 of 29</strong> — Volume 22 of 29</li>
+<li><strong>Volume 24 of 31</strong> — Volume 24 of 31</li>
 </ul>
 </details>
 </li>
@@ -1338,7 +1404,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: V. THE STILLNESS.</strong></summary>
 <ul>
-<li><strong>Volume 23 of 29</strong> — Volume 23 of 29</li>
+<li><strong>Volume 25 of 31</strong> — Volume 25 of 31</li>
 </ul>
 </details>
 </li>
@@ -1346,7 +1412,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: VI. THE WORK OF FIFTEEN DAYS.</strong></summary>
 <ul>
-<li><strong>Volume 24 of 29</strong> — Volume 24 of 29</li>
+<li><strong>Volume 26 of 31</strong> — Volume 26 of 31</li>
 </ul>
 </details>
 </li>
@@ -1354,7 +1420,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: VII. THE MAN ON PUTNEY HILL.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 25 of 29</li>
+<li><strong>Part I</strong> — Volume 27 of 31</li>
 </ul>
 </details>
 </li>
@@ -1362,7 +1428,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Book TWO</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 26 of 29</li>
+<li><strong>Part II</strong> — Volume 28 of 31</li>
 </ul>
 </details>
 </li>
@@ -1370,7 +1436,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: VIII. DEAD LONDON.</strong></summary>
 <ul>
-<li><strong>Volume 27 of 29</strong> — Volume 27 of 29</li>
+<li><strong>Volume 29 of 31</strong> — Volume 29 of 31</li>
 </ul>
 </details>
 </li>
@@ -1378,7 +1444,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: IX. WRECKAGE.</strong></summary>
 <ul>
-<li><strong>Volume 28 of 29</strong> — Volume 28 of 29</li>
+<li><strong>Volume 30 of 31</strong> — Volume 30 of 31</li>
 </ul>
 </details>
 </li>
@@ -1386,7 +1452,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>BOOK TWO THE EARTH UNDER THE MARTIANS.: X. THE EPILOGUE.</strong></summary>
 <ul>
-<li><strong>Volume 29 of 29</strong> — Volume 29 of 29</li>
+<li><strong>Volume 31 of 31</strong> — Volume 31 of 31</li>
 </ul>
 </details>
 </li>
@@ -1398,18 +1464,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Jack London</strong> — 1 works · 7 physical books</summary>
+<summary><strong>Jack London</strong> — 1 works · 10 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Scarlet Plague</strong> — 7 physical books</summary>
+<summary><strong>The Scarlet Plague</strong> — 10 physical books</summary>
 <p>Jack London; Project Gutenberg #21970</p>
 <ul>
 <li>
 <details>
 <summary><strong>1915</strong></summary>
 <ul>
-<li><strong>Volume 1 of 7</strong> — Volume 1 of 7</li>
+<li><strong>Volume 1 of 10</strong> — Volume 1 of 10</li>
 </ul>
 </details>
 </li>
@@ -1417,7 +1483,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>I</strong></summary>
 <ul>
-<li><strong>Volume 2 of 7</strong> — Volume 2 of 7</li>
+<li><strong>Part I</strong> — Volume 2 of 10</li>
+<li><strong>Part II</strong> — Volume 3 of 10</li>
 </ul>
 </details>
 </li>
@@ -1425,7 +1492,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II</strong></summary>
 <ul>
-<li><strong>Volume 3 of 7</strong> — Volume 3 of 7</li>
+<li><strong>Volume 4 of 10</strong> — Volume 4 of 10</li>
 </ul>
 </details>
 </li>
@@ -1433,7 +1500,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III</strong></summary>
 <ul>
-<li><strong>Volume 4 of 7</strong> — Volume 4 of 7</li>
+<li><strong>Part I</strong> — Volume 5 of 10</li>
+<li><strong>Part II</strong> — Volume 6 of 10</li>
 </ul>
 </details>
 </li>
@@ -1441,7 +1509,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IV</strong></summary>
 <ul>
-<li><strong>Volume 5 of 7</strong> — Volume 5 of 7</li>
+<li><strong>Part I</strong> — Volume 7 of 10</li>
+<li><strong>Part II</strong> — Volume 8 of 10</li>
 </ul>
 </details>
 </li>
@@ -1449,7 +1518,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>V</strong></summary>
 <ul>
-<li><strong>Volume 6 of 7</strong> — Volume 6 of 7</li>
+<li><strong>Volume 9 of 10</strong> — Volume 9 of 10</li>
 </ul>
 </details>
 </li>
@@ -1457,7 +1526,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VI</strong></summary>
 <ul>
-<li><strong>Volume 7 of 7</strong> — Volume 7 of 7</li>
+<li><strong>Volume 10 of 10</strong> — Volume 10 of 10</li>
 </ul>
 </details>
 </li>

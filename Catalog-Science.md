@@ -1,32 +1,32 @@
 # Catalog: Science
 
-Science — 10 works · 327 physical books
+Science — 10 works · 378 physical books
 
-This page is copied from the catalog embedded in Biblio 1.0.3. Source links were converted to plain text so every wiki link remains inside this wiki.
+This page is copied from the catalog embedded in Biblio 1.0.5. Source links were converted to plain text so every wiki link remains inside this wiki.
 
 <ul>
 <li>
 <details>
-<summary><strong>Science</strong> — 10 works · 327 physical books</summary>
+<summary><strong>Science</strong> — 10 works · 378 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Astronomy</strong> — 1 works · 31 physical books</summary>
+<summary><strong>Astronomy</strong> — 1 works · 32 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Isabel Martin Lewis</strong> — 1 works · 31 physical books</summary>
+<summary><strong>Isabel Martin Lewis</strong> — 1 works · 32 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Astronomy for Young Folks</strong> — 31 physical books</summary>
+<summary><strong>Astronomy for Young Folks</strong> — 32 physical books</summary>
 <p>Isabel Martin Lewis; Project Gutenberg #45112</p>
 <ul>
 <li>
 <details>
 <summary><strong>I THE CONSTELLATIONS</strong></summary>
 <ul>
-<li><strong>Volume 1 of 31</strong> — Volume 1 of 31</li>
+<li><strong>Volume 1 of 32</strong> — Volume 1 of 32</li>
 </ul>
 </details>
 </li>
@@ -34,7 +34,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>II JANUARY</strong></summary>
 <ul>
-<li><strong>Volume 2 of 31</strong> — Volume 2 of 31</li>
+<li><strong>Volume 2 of 32</strong> — Volume 2 of 32</li>
 </ul>
 </details>
 </li>
@@ -42,7 +42,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>III FEBRUARY</strong></summary>
 <ul>
-<li><strong>Volume 3 of 31</strong> — Volume 3 of 31</li>
+<li><strong>Volume 3 of 32</strong> — Volume 3 of 32</li>
 </ul>
 </details>
 </li>
@@ -50,7 +50,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IV MARCH</strong></summary>
 <ul>
-<li><strong>Volume 4 of 31</strong> — Volume 4 of 31</li>
+<li><strong>Volume 4 of 32</strong> — Volume 4 of 32</li>
 </ul>
 </details>
 </li>
@@ -58,7 +58,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>V APRIL</strong></summary>
 <ul>
-<li><strong>Volume 5 of 31</strong> — Volume 5 of 31</li>
+<li><strong>Volume 5 of 32</strong> — Volume 5 of 32</li>
 </ul>
 </details>
 </li>
@@ -66,7 +66,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VI MAY</strong></summary>
 <ul>
-<li><strong>Volume 6 of 31</strong> — Volume 6 of 31</li>
+<li><strong>Volume 6 of 32</strong> — Volume 6 of 32</li>
 </ul>
 </details>
 </li>
@@ -74,7 +74,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VII JUNE</strong></summary>
 <ul>
-<li><strong>Volume 7 of 31</strong> — Volume 7 of 31</li>
+<li><strong>Volume 7 of 32</strong> — Volume 7 of 32</li>
 </ul>
 </details>
 </li>
@@ -82,7 +82,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>VIII JULY</strong></summary>
 <ul>
-<li><strong>Volume 8 of 31</strong> — Volume 8 of 31</li>
+<li><strong>Volume 8 of 32</strong> — Volume 8 of 32</li>
 </ul>
 </details>
 </li>
@@ -90,7 +90,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>IX AUGUST</strong></summary>
 <ul>
-<li><strong>Volume 9 of 31</strong> — Volume 9 of 31</li>
+<li><strong>Volume 9 of 32</strong> — Volume 9 of 32</li>
 </ul>
 </details>
 </li>
@@ -98,7 +98,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>X SEPTEMBER</strong></summary>
 <ul>
-<li><strong>Volume 10 of 31</strong> — Volume 10 of 31</li>
+<li><strong>Volume 10 of 32</strong> — Volume 10 of 32</li>
 </ul>
 </details>
 </li>
@@ -106,7 +106,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XI OCTOBER</strong></summary>
 <ul>
-<li><strong>Volume 11 of 31</strong> — Volume 11 of 31</li>
+<li><strong>Volume 11 of 32</strong> — Volume 11 of 32</li>
 </ul>
 </details>
 </li>
@@ -114,7 +114,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XII NOVEMBER</strong></summary>
 <ul>
-<li><strong>Volume 12 of 31</strong> — Volume 12 of 31</li>
+<li><strong>Volume 12 of 32</strong> — Volume 12 of 32</li>
 </ul>
 </details>
 </li>
@@ -122,7 +122,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIII DECEMBER</strong></summary>
 <ul>
-<li><strong>Volume 13 of 31</strong> — Volume 13 of 31</li>
+<li><strong>Volume 13 of 32</strong> — Volume 13 of 32</li>
 </ul>
 </details>
 </li>
@@ -130,7 +130,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIV STARS OF THE SOUTHERN HEMISPHERE</strong></summary>
 <ul>
-<li><strong>Volume 14 of 31</strong> — Volume 14 of 31</li>
+<li><strong>Volume 14 of 32</strong> — Volume 14 of 32</li>
 </ul>
 </details>
 </li>
@@ -138,7 +138,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XV THE MILKY WAY OR GALAXY</strong></summary>
 <ul>
-<li><strong>Volume 15 of 31</strong> — Volume 15 of 31</li>
+<li><strong>Volume 15 of 32</strong> — Volume 15 of 32</li>
 </ul>
 </details>
 </li>
@@ -146,7 +146,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVI THE SURFACE OF THE SUN</strong></summary>
 <ul>
-<li><strong>Volume 16 of 31</strong> — Volume 16 of 31</li>
+<li><strong>Volume 16 of 32</strong> — Volume 16 of 32</li>
 </ul>
 </details>
 </li>
@@ -154,7 +154,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVII THE SOLAR SYSTEM</strong></summary>
 <ul>
-<li><strong>Volume 17 of 31</strong> — Volume 17 of 31</li>
+<li><strong>Volume 17 of 32</strong> — Volume 17 of 32</li>
 </ul>
 </details>
 </li>
@@ -162,7 +162,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XVIII THE ORIGIN OF THE EARTH</strong></summary>
 <ul>
-<li><strong>Volume 18 of 31</strong> — Volume 18 of 31</li>
+<li><strong>Volume 18 of 32</strong> — Volume 18 of 32</li>
 </ul>
 </details>
 </li>
@@ -170,7 +170,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XIX JUPITER AND HIS NINE MOONS</strong></summary>
 <ul>
-<li><strong>Volume 19 of 31</strong> — Volume 19 of 31</li>
+<li><strong>Volume 19 of 32</strong> — Volume 19 of 32</li>
 </ul>
 </details>
 </li>
@@ -178,7 +178,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XX THE RINGS AND MOONS OF SATURN</strong></summary>
 <ul>
-<li><strong>Volume 20 of 31</strong> — Volume 20 of 31</li>
+<li><strong>Volume 20 of 32</strong> — Volume 20 of 32</li>
 </ul>
 </details>
 </li>
@@ -186,7 +186,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXI IS THE MOON A DEAD WORLD?</strong></summary>
 <ul>
-<li><strong>Volume 21 of 31</strong> — Volume 21 of 31</li>
+<li><strong>Volume 21 of 32</strong> — Volume 21 of 32</li>
 </ul>
 </details>
 </li>
@@ -194,7 +194,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXII COMETS</strong></summary>
 <ul>
-<li><strong>Volume 22 of 31</strong> — Volume 22 of 31</li>
+<li><strong>Volume 22 of 32</strong> — Volume 22 of 32</li>
 </ul>
 </details>
 </li>
@@ -202,7 +202,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXIII METEORITES</strong></summary>
 <ul>
-<li><strong>Volume 23 of 31</strong> — Volume 23 of 31</li>
+<li><strong>Volume 23 of 32</strong> — Volume 23 of 32</li>
 </ul>
 </details>
 </li>
@@ -210,7 +210,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXIV THE EARTH AS A MAGNET</strong></summary>
 <ul>
-<li><strong>Volume 24 of 31</strong> — Volume 24 of 31</li>
+<li><strong>Volume 24 of 32</strong> — Volume 24 of 32</li>
 </ul>
 </details>
 </li>
@@ -218,7 +218,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXV SOME EFFECTS OF THE EARTH'S ATMOSPHERE UPON SUNLIGHT</strong></summary>
 <ul>
-<li><strong>Volume 25 of 31</strong> — Volume 25 of 31</li>
+<li><strong>Part I</strong> — Volume 25 of 32</li>
+<li><strong>Part II</strong> — Volume 26 of 32</li>
 </ul>
 </details>
 </li>
@@ -226,7 +227,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXVI KEEPING TRACK OF THE MOON</strong></summary>
 <ul>
-<li><strong>Volume 26 of 31</strong> — Volume 26 of 31</li>
+<li><strong>Volume 27 of 32</strong> — Volume 27 of 32</li>
 </ul>
 </details>
 </li>
@@ -234,7 +235,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXVII THE MOTIONS OF THE HEAVENLY BODIES</strong></summary>
 <ul>
-<li><strong>Volume 27 of 31</strong> — Volume 27 of 31</li>
+<li><strong>Volume 28 of 32</strong> — Volume 28 of 32</li>
 </ul>
 </details>
 </li>
@@ -242,7 +243,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXVIII THE EVOLUTION OF THE STARS—FROM RED GIANTS TO RED DWARFS</strong></summary>
 <ul>
-<li><strong>Volume 28 of 31</strong> — Volume 28 of 31</li>
+<li><strong>Volume 29 of 32</strong> — Volume 29 of 32</li>
 </ul>
 </details>
 </li>
@@ -250,7 +251,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXIX DOUBLE AND MULTIPLE STARS</strong></summary>
 <ul>
-<li><strong>Volume 29 of 31</strong> — Volume 29 of 31</li>
+<li><strong>Volume 30 of 32</strong> — Volume 30 of 32</li>
 </ul>
 </details>
 </li>
@@ -258,7 +259,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXX ASTRONOMICAL DISTANCES</strong></summary>
 <ul>
-<li><strong>Volume 30 of 31</strong> — Volume 30 of 31</li>
+<li><strong>Volume 31 of 32</strong> — Volume 31 of 32</li>
 </ul>
 </details>
 </li>
@@ -266,7 +267,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>XXXI SOME ASTRONOMICAL FACTS WORTH REMEMBERING</strong></summary>
 <ul>
-<li><strong>Volume 31 of 31</strong> — Volume 31 of 31</li>
+<li><strong>Volume 32 of 32</strong> — Volume 32 of 32</li>
 </ul>
 </details>
 </li>
@@ -281,22 +282,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Chemistry</strong> — 2 works · 79 physical books</summary>
+<summary><strong>Chemistry</strong> — 2 works · 91 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Jane Marcet</strong> — 1 works · 63 physical books</summary>
+<summary><strong>Jane Marcet</strong> — 1 works · 72 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Conversations on Chemistry</strong> — 63 physical books</summary>
+<summary><strong>Conversations on Chemistry</strong> — 72 physical books</summary>
 <p>Jane Marcet; from <em>Historical science; obsolete claims remain in context</em>; Project Gutenberg #26908</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Conversations on Chemistry, V. 1-2</strong></summary>
 <ul>
-<li><strong>Volume 1 of 63</strong> — Volume 1 of 63</li>
+<li><strong>Volume 1 of 72</strong> — Volume 1 of 72</li>
 </ul>
 </details>
 </li>
@@ -304,8 +305,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Printed by A. Strahan, Printers-Street, London.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 2 of 63</li>
-<li><strong>Part II</strong> — Volume 3 of 63</li>
+<li><strong>Part I</strong> — Volume 2 of 72</li>
+<li><strong>Part II</strong> — Volume 3 of 72</li>
 </ul>
 </details>
 </li>
@@ -313,7 +314,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ADVERTISEMENT.</strong></summary>
 <ul>
-<li><strong>Volume 4 of 63</strong> — Volume 4 of 63</li>
+<li><strong>Volume 4 of 72</strong> — Volume 4 of 72</li>
 </ul>
 </details>
 </li>
@@ -321,7 +322,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ON SIMPLE BODIES.</strong></summary>
 <ul>
-<li><strong>Volume 5 of 63</strong> — Volume 5 of 63</li>
+<li><strong>Volume 5 of 72</strong> — Volume 5 of 72</li>
 </ul>
 </details>
 </li>
@@ -329,7 +330,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION I. ON THE GENERAL PRINCIPLES OF CHEMISTRY.</strong></summary>
 <ul>
-<li><strong>Volume 6 of 63</strong> — Volume 6 of 63</li>
+<li><strong>Volume 6 of 72</strong> — Volume 6 of 72</li>
 </ul>
 </details>
 </li>
@@ -337,7 +338,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLASS I.</strong></summary>
 <ul>
-<li><strong>Volume 7 of 63</strong> — Volume 7 of 63</li>
+<li><strong>Volume 7 of 72</strong> — Volume 7 of 72</li>
 </ul>
 </details>
 </li>
@@ -345,7 +346,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLASS II.</strong></summary>
 <ul>
-<li><strong>Volume 8 of 63</strong> — Volume 8 of 63</li>
+<li><strong>Volume 8 of 72</strong> — Volume 8 of 72</li>
 </ul>
 </details>
 </li>
@@ -353,7 +354,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CLASS III.</strong></summary>
 <ul>
-<li><strong>Volume 9 of 63</strong> — Volume 9 of 63</li>
+<li><strong>Volume 9 of 72</strong> — Volume 9 of 72</li>
 </ul>
 </details>
 </li>
@@ -361,7 +362,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>DIVISION 5.</strong></summary>
 <ul>
-<li><strong>Volume 10 of 63</strong> — Volume 10 of 63</li>
+<li><strong>Volume 10 of 72</strong> — Volume 10 of 72</li>
 </ul>
 </details>
 </li>
@@ -369,9 +370,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION II. ON LIGHT AND HEAT OR CALORIC.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 11 of 63</li>
-<li><strong>Part II</strong> — Volume 12 of 63</li>
-<li><strong>Part III</strong> — Volume 13 of 63</li>
+<li><strong>Part I</strong> — Volume 11 of 72</li>
+<li><strong>Part II</strong> — Volume 12 of 72</li>
+<li><strong>Part III</strong> — Volume 13 of 72</li>
 </ul>
 </details>
 </li>
@@ -379,9 +380,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION III. CONTINUATION OF THE SUBJECT.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 14 of 63</li>
-<li><strong>Part II</strong> — Volume 15 of 63</li>
-<li><strong>Part III</strong> — Volume 16 of 63</li>
+<li><strong>Part I</strong> — Volume 14 of 72</li>
+<li><strong>Part II</strong> — Volume 15 of 72</li>
+<li><strong>Part III</strong> — Volume 16 of 72</li>
+<li><strong>Part IV</strong> — Volume 17 of 72</li>
 </ul>
 </details>
 </li>
@@ -389,8 +391,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION IV. ON COMBINED CALORIC, COMPREHENDING SPECIFIC AND LATENT HEAT.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 17 of 63</li>
-<li><strong>Part II</strong> — Volume 18 of 63</li>
+<li><strong>Part I</strong> — Volume 18 of 72</li>
+<li><strong>Part II</strong> — Volume 19 of 72</li>
+<li><strong>Part III</strong> — Volume 20 of 72</li>
 </ul>
 </details>
 </li>
@@ -398,8 +401,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION V. ON THE CHEMICAL AGENCIES OF ELECTRICITY.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 19 of 63</li>
-<li><strong>Part II</strong> — Volume 20 of 63</li>
+<li><strong>Part I</strong> — Volume 21 of 72</li>
+<li><strong>Part II</strong> — Volume 22 of 72</li>
 </ul>
 </details>
 </li>
@@ -407,8 +410,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION VI. ON OXYGEN AND NITROGEN.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 21 of 63</li>
-<li><strong>Part II</strong> — Volume 22 of 63</li>
+<li><strong>Part I</strong> — Volume 23 of 72</li>
+<li><strong>Part II</strong> — Volume 24 of 72</li>
 </ul>
 </details>
 </li>
@@ -416,9 +419,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION VII. ON HYDROGEN.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 23 of 63</li>
-<li><strong>Part II</strong> — Volume 24 of 63</li>
-<li><strong>Part III</strong> — Volume 25 of 63</li>
+<li><strong>Part I</strong> — Volume 25 of 72</li>
+<li><strong>Part II</strong> — Volume 26 of 72</li>
+<li><strong>Part III</strong> — Volume 27 of 72</li>
 </ul>
 </details>
 </li>
@@ -426,7 +429,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION VIII. ON SULPHUR AND PHOSPHORUS.</strong></summary>
 <ul>
-<li><strong>Volume 26 of 63</strong> — Volume 26 of 63</li>
+<li><strong>Volume 28 of 72</strong> — Volume 28 of 72</li>
 </ul>
 </details>
 </li>
@@ -434,7 +437,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PHOSPHORUS.</strong></summary>
 <ul>
-<li><strong>Volume 27 of 63</strong> — Volume 27 of 63</li>
+<li><strong>Volume 29 of 72</strong> — Volume 29 of 72</li>
 </ul>
 </details>
 </li>
@@ -442,8 +445,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION IX. ON CARBON.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 28 of 63</li>
-<li><strong>Part II</strong> — Volume 29 of 63</li>
+<li><strong>Part I</strong> — Volume 30 of 72</li>
+<li><strong>Part II</strong> — Volume 31 of 72</li>
 </ul>
 </details>
 </li>
@@ -451,9 +454,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION X. ON METALS.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 30 of 63</li>
-<li><strong>Part II</strong> — Volume 31 of 63</li>
-<li><strong>Part III</strong> — Volume 32 of 63</li>
+<li><strong>Part I</strong> — Volume 32 of 72</li>
+<li><strong>Part II</strong> — Volume 33 of 72</li>
+<li><strong>Part III</strong> — Volume 34 of 72</li>
+<li><strong>Part IV</strong> — Volume 35 of 72</li>
 </ul>
 </details>
 </li>
@@ -461,7 +465,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ON COMPOUND BODIES.</strong></summary>
 <ul>
-<li><strong>Volume 33 of 63</strong> — Volume 33 of 63</li>
+<li><strong>Volume 36 of 72</strong> — Volume 36 of 72</li>
 </ul>
 </details>
 </li>
@@ -469,7 +473,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XIII. ON THE ATTRACTION OF COMPOSITION.</strong></summary>
 <ul>
-<li><strong>Volume 34 of 63</strong> — Volume 34 of 63</li>
+<li><strong>Part I</strong> — Volume 37 of 72</li>
+<li><strong>Part II</strong> — Volume 38 of 72</li>
 </ul>
 </details>
 </li>
@@ -477,8 +482,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XIV. ON ALKALIES.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 35 of 63</li>
-<li><strong>Part II</strong> — Volume 36 of 63</li>
+<li><strong>Part I</strong> — Volume 39 of 72</li>
+<li><strong>Part II</strong> — Volume 40 of 72</li>
 </ul>
 </details>
 </li>
@@ -486,8 +491,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XV. ON EARTHS.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 37 of 63</li>
-<li><strong>Part II</strong> — Volume 38 of 63</li>
+<li><strong>Part I</strong> — Volume 41 of 72</li>
+<li><strong>Part II</strong> — Volume 42 of 72</li>
 </ul>
 </details>
 </li>
@@ -495,7 +500,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XVI. ON ACIDS.</strong></summary>
 <ul>
-<li><strong>Volume 39 of 63</strong> — Volume 39 of 63</li>
+<li><strong>Volume 43 of 72</strong> — Volume 43 of 72</li>
 </ul>
 </details>
 </li>
@@ -503,7 +508,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XVII.</strong></summary>
 <ul>
-<li><strong>Volume 40 of 63</strong> — Volume 40 of 63</li>
+<li><strong>Part I</strong> — Volume 44 of 72</li>
+<li><strong>Part II</strong> — Volume 45 of 72</li>
 </ul>
 </details>
 </li>
@@ -511,8 +517,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XVIII.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 41 of 63</li>
-<li><strong>Part II</strong> — Volume 42 of 63</li>
+<li><strong>Part I</strong> — Volume 46 of 72</li>
+<li><strong>Part II</strong> — Volume 47 of 72</li>
 </ul>
 </details>
 </li>
@@ -520,8 +526,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ON THE BORACIC, FLUORIC, MURIATIC, AND OXYGENATED MURIATIC ACIDS; AND ON MURIATS.—ON IODINE AND IODIC ACID.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 43 of 63</li>
-<li><strong>Part II</strong> — Volume 44 of 63</li>
+<li><strong>Part I</strong> — Volume 48 of 72</li>
+<li><strong>Part II</strong> — Volume 49 of 72</li>
 </ul>
 </details>
 </li>
@@ -529,8 +535,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XX. ON THE NATURE AND COMPOSITION OF VEGETABLES.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 45 of 63</li>
-<li><strong>Part II</strong> — Volume 46 of 63</li>
+<li><strong>Part I</strong> — Volume 50 of 72</li>
+<li><strong>Part II</strong> — Volume 51 of 72</li>
+<li><strong>Part III</strong> — Volume 52 of 72</li>
 </ul>
 </details>
 </li>
@@ -538,9 +545,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXI. ON THE DECOMPOSITION OF VEGETABLES.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 47 of 63</li>
-<li><strong>Part II</strong> — Volume 48 of 63</li>
-<li><strong>Part III</strong> — Volume 49 of 63</li>
+<li><strong>Part I</strong> — Volume 53 of 72</li>
+<li><strong>Part II</strong> — Volume 54 of 72</li>
+<li><strong>Part III</strong> — Volume 55 of 72</li>
 </ul>
 </details>
 </li>
@@ -548,8 +555,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXII. HISTORY OF VEGETATION.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 50 of 63</li>
-<li><strong>Part II</strong> — Volume 51 of 63</li>
+<li><strong>Part I</strong> — Volume 56 of 72</li>
+<li><strong>Part II</strong> — Volume 57 of 72</li>
+<li><strong>Part III</strong> — Volume 58 of 72</li>
 </ul>
 </details>
 </li>
@@ -557,7 +565,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXIII. ON THE COMPOSITION OF ANIMALS.</strong></summary>
 <ul>
-<li><strong>Volume 52 of 63</strong> — Volume 52 of 63</li>
+<li><strong>Part I</strong> — Volume 59 of 72</li>
+<li><strong>Part II</strong> — Volume 60 of 72</li>
 </ul>
 </details>
 </li>
@@ -565,7 +574,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXIV. ON THE ANIMAL ECONOMY.</strong></summary>
 <ul>
-<li><strong>Volume 53 of 63</strong> — Volume 53 of 63</li>
+<li><strong>Part I</strong> — Volume 61 of 72</li>
+<li><strong>Part II</strong> — Volume 62 of 72</li>
 </ul>
 </details>
 </li>
@@ -573,8 +583,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXV. ON ANIMALISATION, NUTRITION, AND RESPIRATION.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 54 of 63</li>
-<li><strong>Part II</strong> — Volume 55 of 63</li>
+<li><strong>Part I</strong> — Volume 63 of 72</li>
+<li><strong>Part II</strong> — Volume 64 of 72</li>
 </ul>
 </details>
 </li>
@@ -582,8 +592,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CONVERSATION XXVI. ON ANIMAL HEAT; AND ON VARIOUS ANIMAL PRODUCTS.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 56 of 63</li>
-<li><strong>Part II</strong> — Volume 57 of 63</li>
+<li><strong>Part I</strong> — Volume 65 of 72</li>
+<li><strong>Part II</strong> — Volume 66 of 72</li>
 </ul>
 </details>
 </li>
@@ -591,7 +601,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Terminology</strong></summary>
 <ul>
-<li><strong>Volume 58 of 63</strong> — Volume 58 of 63</li>
+<li><strong>Volume 67 of 72</strong> — Volume 67 of 72</li>
 </ul>
 </details>
 </li>
@@ -599,7 +609,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Calculated Values:</strong></summary>
 <ul>
-<li><strong>Volume 59 of 63</strong> — Volume 59 of 63</li>
+<li><strong>Volume 68 of 72</strong> — Volume 68 of 72</li>
 </ul>
 </details>
 </li>
@@ -607,7 +617,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter Numbering</strong></summary>
 <ul>
-<li><strong>Volume 60 of 63</strong> — Volume 60 of 63</li>
+<li><strong>Volume 69 of 72</strong> — Volume 69 of 72</li>
 </ul>
 </details>
 </li>
@@ -615,7 +625,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Plates</strong></summary>
 <ul>
-<li><strong>Volume 61 of 63</strong> — Volume 61 of 63</li>
+<li><strong>Volume 70 of 72</strong> — Volume 70 of 72</li>
 </ul>
 </details>
 </li>
@@ -623,7 +633,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Inconsistencies and variant spellings</strong></summary>
 <ul>
-<li><strong>Volume 62 of 63</strong> — Volume 62 of 63</li>
+<li><strong>Volume 71 of 72</strong> — Volume 71 of 72</li>
 </ul>
 </details>
 </li>
@@ -631,7 +641,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 63 of 63</strong> — Volume 63 of 63</li>
+<li><strong>Volume 72 of 72</strong> — Volume 72 of 72</li>
 </ul>
 </details>
 </li>
@@ -643,18 +653,18 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Michael Faraday</strong> — 1 works · 16 physical books</summary>
+<summary><strong>Michael Faraday</strong> — 1 works · 19 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Chemical History of a Candle</strong> — 16 physical books</summary>
+<summary><strong>The Chemical History of a Candle</strong> — 19 physical books</summary>
 <p>Michael Faraday; Project Gutenberg #14474</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of The Chemical History of a Candle</strong></summary>
 <ul>
-<li><strong>Volume 1 of 16</strong> — Volume 1 of 16</li>
+<li><strong>Volume 1 of 19</strong> — Volume 1 of 19</li>
 </ul>
 </details>
 </li>
@@ -662,7 +672,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LONDON</strong></summary>
 <ul>
-<li><strong>Volume 2 of 16</strong> — Volume 2 of 16</li>
+<li><strong>Volume 2 of 19</strong> — Volume 2 of 19</li>
 </ul>
 </details>
 </li>
@@ -670,8 +680,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>A CANDLE: THE FLAME—ITS SOURCES—STRUCTURE—MOBILITY—BRIGHTNESS.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 16</li>
-<li><strong>Part II</strong> — Volume 4 of 16</li>
+<li><strong>Part I</strong> — Volume 3 of 19</li>
+<li><strong>Part II</strong> — Volume 4 of 19</li>
 </ul>
 </details>
 </li>
@@ -679,7 +689,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>A CANDLE: BRIGHTNESS OF THE FLAME—AIR NECESSARY FOR COMBUSTION—PRODUCTION OF WATER.</strong></summary>
 <ul>
-<li><strong>Volume 5 of 16</strong> — Volume 5 of 16</li>
+<li><strong>Part I</strong> — Volume 5 of 19</li>
+<li><strong>Part II</strong> — Volume 6 of 19</li>
 </ul>
 </details>
 </li>
@@ -687,8 +698,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>PRODUCTS: WATER FROM THE COMBUSTION—NATURE OF WATER—A COMPOUND—HYDROGEN.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 16</li>
-<li><strong>Part II</strong> — Volume 7 of 16</li>
+<li><strong>Part I</strong> — Volume 7 of 19</li>
+<li><strong>Part II</strong> — Volume 8 of 19</li>
 </ul>
 </details>
 </li>
@@ -696,8 +707,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>HYDROGEN IN THE CANDLE—BURNS INTO WATER—THE OTHER PART OF WATER—OXYGEN.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 8 of 16</li>
-<li><strong>Part II</strong> — Volume 9 of 16</li>
+<li><strong>Part I</strong> — Volume 9 of 19</li>
+<li><strong>Part II</strong> — Volume 10 of 19</li>
 </ul>
 </details>
 </li>
@@ -705,8 +716,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LECTURE V.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 16</li>
-<li><strong>Part II</strong> — Volume 11 of 16</li>
+<li><strong>Part I</strong> — Volume 11 of 19</li>
+<li><strong>Part II</strong> — Volume 12 of 19</li>
 </ul>
 </details>
 </li>
@@ -714,7 +725,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CARBON OR CHARCOAL—COAL-GAS—RESPIRATION AND ITS ANALOGY TO THE BURNING OF A CANDLE—CONCLUSION.</strong></summary>
 <ul>
-<li><strong>Volume 12 of 16</strong> — Volume 12 of 16</li>
+<li><strong>Part I</strong> — Volume 13 of 19</li>
+<li><strong>Part II</strong> — Volume 14 of 19</li>
 </ul>
 </details>
 </li>
@@ -722,7 +734,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SUGAR.</strong></summary>
 <ul>
-<li><strong>Volume 13 of 16</strong> — Volume 13 of 16</li>
+<li><strong>Volume 15 of 19</strong> — Volume 15 of 19</li>
 </ul>
 </details>
 </li>
@@ -730,8 +742,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LECTURE ON PLATINUM.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 14 of 16</li>
-<li><strong>Part II</strong> — Volume 15 of 16</li>
+<li><strong>Part I</strong> — Volume 16 of 19</li>
+<li><strong>Part II</strong> — Volume 17 of 19</li>
+<li><strong>Part III</strong> — Volume 18 of 19</li>
 </ul>
 </details>
 </li>
@@ -739,7 +752,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 16 of 16</strong> — Volume 16 of 16</li>
+<li><strong>Volume 19 of 19</strong> — Volume 19 of 19</li>
 </ul>
 </details>
 </li>
@@ -816,22 +829,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Computing &amp; Mathematics</strong> — 1 works · 15 physical books</summary>
+<summary><strong>Computing &amp; Mathematics</strong> — 1 works · 17 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Ada Lovelace</strong> — 1 works · 15 physical books</summary>
+<summary><strong>Ada Lovelace</strong> — 1 works · 17 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Sketch of the Analytical Engine</strong> — 15 physical books</summary>
+<summary><strong>Sketch of the Analytical Engine</strong> — 17 physical books</summary>
 <p>Luigi Federico Menabrea and Ada Lovelace; Translated and annotated by Ada Lovelace; Project Gutenberg #75107</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of Sketch of the Analytical Engine invented by Charles Babbage, Esq.</strong></summary>
 <ul>
-<li><strong>Volume 1 of 15</strong> — Volume 1 of 15</li>
+<li><strong>Volume 1 of 17</strong> — Volume 1 of 17</li>
 </ul>
 </details>
 </li>
@@ -839,7 +852,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>SKETCH OF THE ANALYTICAL ENGINE INVENTED BY CHARLES BABBAGE, ESQ.</strong></summary>
 <ul>
-<li><strong>Volume 2 of 15</strong> — Volume 2 of 15</li>
+<li><strong>Volume 2 of 17</strong> — Volume 2 of 17</li>
 </ul>
 </details>
 </li>
@@ -847,9 +860,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>ARTICLE XXIX.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 15</li>
-<li><strong>Part II</strong> — Volume 4 of 15</li>
-<li><strong>Part III</strong> — Volume 5 of 15</li>
+<li><strong>Part I</strong> — Volume 3 of 17</li>
+<li><strong>Part II</strong> — Volume 4 of 17</li>
+<li><strong>Part III</strong> — Volume 5 of 17</li>
+<li><strong>Part IV</strong> — Volume 6 of 17</li>
 </ul>
 </details>
 </li>
@@ -857,8 +871,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE A.— Page 9 .</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 15</li>
-<li><strong>Part II</strong> — Volume 7 of 15</li>
+<li><strong>Part I</strong> — Volume 7 of 17</li>
+<li><strong>Part II</strong> — Volume 8 of 17</li>
 </ul>
 </details>
 </li>
@@ -866,7 +880,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE B.— Page 11 .</strong></summary>
 <ul>
-<li><strong>Volume 8 of 15</strong> — Volume 8 of 15</li>
+<li><strong>Volume 9 of 17</strong> — Volume 9 of 17</li>
 </ul>
 </details>
 </li>
@@ -874,7 +888,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE C.— Page 12 .</strong></summary>
 <ul>
-<li><strong>Volume 9 of 15</strong> — Volume 9 of 15</li>
+<li><strong>Volume 10 of 17</strong> — Volume 10 of 17</li>
 </ul>
 </details>
 </li>
@@ -882,7 +896,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE D.— Page 15 .</strong></summary>
 <ul>
-<li><strong>Volume 10 of 15</strong> — Volume 10 of 15</li>
+<li><strong>Volume 11 of 17</strong> — Volume 11 of 17</li>
 </ul>
 </details>
 </li>
@@ -890,7 +904,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE E.— Page 19 .</strong></summary>
 <ul>
-<li><strong>Volume 11 of 15</strong> — Volume 11 of 15</li>
+<li><strong>Part I</strong> — Volume 12 of 17</li>
+<li><strong>Part II</strong> — Volume 13 of 17</li>
 </ul>
 </details>
 </li>
@@ -898,7 +913,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE F.— Page 23 .</strong></summary>
 <ul>
-<li><strong>Volume 12 of 15</strong> — Volume 12 of 15</li>
+<li><strong>Volume 14 of 17</strong> — Volume 14 of 17</li>
 </ul>
 </details>
 </li>
@@ -906,8 +921,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>NOTE G.— Page 24 .</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 13 of 15</li>
-<li><strong>Part II</strong> — Volume 14 of 15</li>
+<li><strong>Part I</strong> — Volume 15 of 17</li>
+<li><strong>Part II</strong> — Volume 16 of 17</li>
 </ul>
 </details>
 </li>
@@ -915,7 +930,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 15 of 15</strong> — Volume 15 of 15</li>
+<li><strong>Volume 17 of 17</strong> — Volume 17 of 17</li>
 </ul>
 </details>
 </li>
@@ -1089,22 +1104,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Natural History</strong> — 1 works · 58 physical books</summary>
+<summary><strong>Natural History</strong> — 1 works · 73 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Charles Darwin</strong> — 1 works · 58 physical books</summary>
+<summary><strong>Charles Darwin</strong> — 1 works · 73 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Voyage of the Beagle</strong> — 58 physical books</summary>
+<summary><strong>The Voyage of the Beagle</strong> — 73 physical books</summary>
 <p>Charles Darwin; Project Gutenberg #944</p>
 <ul>
 <li>
 <details>
 <summary><strong>CHAPTER I — ST. JAGO—CAPE DE VERD ISLANDS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 1 of 58</li>
+<li><strong>Part I</strong> — Volume 1 of 73</li>
 </ul>
 </details>
 </li>
@@ -1112,7 +1127,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter I</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 2 of 58</li>
+<li><strong>Part II</strong> — Volume 2 of 73</li>
 </ul>
 </details>
 </li>
@@ -1120,7 +1135,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER II — RIO DE JANEIRO</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 58</li>
+<li><strong>Part I</strong> — Volume 3 of 73</li>
 </ul>
 </details>
 </li>
@@ -1128,7 +1143,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter II</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 4 of 58</li>
+<li><strong>Part II</strong> — Volume 4 of 73</li>
+<li><strong>Part III</strong> — Volume 5 of 73</li>
 </ul>
 </details>
 </li>
@@ -1136,7 +1152,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER III — MALDONADO</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 5 of 58</li>
+<li><strong>Part I</strong> — Volume 6 of 73</li>
 </ul>
 </details>
 </li>
@@ -1144,8 +1160,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter III</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 6 of 58</li>
-<li><strong>Part III</strong> — Volume 7 of 58</li>
+<li><strong>Part II</strong> — Volume 7 of 73</li>
+<li><strong>Part III</strong> — Volume 8 of 73</li>
 </ul>
 </details>
 </li>
@@ -1153,7 +1169,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER IV — RIO NEGRO TO BAHIA BLANCA</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 8 of 58</li>
+<li><strong>Part I</strong> — Volume 9 of 73</li>
 </ul>
 </details>
 </li>
@@ -1161,7 +1177,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter IV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 9 of 58</li>
+<li><strong>Part II</strong> — Volume 10 of 73</li>
+<li><strong>Part III</strong> — Volume 11 of 73</li>
 </ul>
 </details>
 </li>
@@ -1169,7 +1186,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER V — BAHIA BLANCA</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 58</li>
+<li><strong>Part I</strong> — Volume 12 of 73</li>
 </ul>
 </details>
 </li>
@@ -1177,8 +1194,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter V</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 11 of 58</li>
-<li><strong>Part III</strong> — Volume 12 of 58</li>
+<li><strong>Part II</strong> — Volume 13 of 73</li>
+<li><strong>Part III</strong> — Volume 14 of 73</li>
 </ul>
 </details>
 </li>
@@ -1186,7 +1203,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER VI — BAHIA BLANCA TO BUENOS AYRES</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 13 of 58</li>
+<li><strong>Part I</strong> — Volume 15 of 73</li>
 </ul>
 </details>
 </li>
@@ -1194,7 +1211,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter VI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 14 of 58</li>
+<li><strong>Part II</strong> — Volume 16 of 73</li>
 </ul>
 </details>
 </li>
@@ -1202,7 +1219,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER VII — BUENOS AYRES AND ST. FE</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 15 of 58</li>
+<li><strong>Part I</strong> — Volume 17 of 73</li>
 </ul>
 </details>
 </li>
@@ -1210,7 +1227,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter VII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 16 of 58</li>
+<li><strong>Part II</strong> — Volume 18 of 73</li>
+<li><strong>Part III</strong> — Volume 19 of 73</li>
 </ul>
 </details>
 </li>
@@ -1218,7 +1236,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER VIII — BANDA ORIENTAL AND PATAGONIA</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 17 of 58</li>
+<li><strong>Part I</strong> — Volume 20 of 73</li>
 </ul>
 </details>
 </li>
@@ -1226,9 +1244,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter VIII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 18 of 58</li>
-<li><strong>Part III</strong> — Volume 19 of 58</li>
-<li><strong>Part IV</strong> — Volume 20 of 58</li>
+<li><strong>Part II</strong> — Volume 21 of 73</li>
+<li><strong>Part III</strong> — Volume 22 of 73</li>
+<li><strong>Part IV</strong> — Volume 23 of 73</li>
+<li><strong>Part V</strong> — Volume 24 of 73</li>
 </ul>
 </details>
 </li>
@@ -1236,7 +1255,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER IX — SANTA CRUZ, PATAGONIA, AND THE FALKLAND ISLANDS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 21 of 58</li>
+<li><strong>Part I</strong> — Volume 25 of 73</li>
 </ul>
 </details>
 </li>
@@ -1244,8 +1263,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter IX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 22 of 58</li>
-<li><strong>Part III</strong> — Volume 23 of 58</li>
+<li><strong>Part II</strong> — Volume 26 of 73</li>
+<li><strong>Part III</strong> — Volume 27 of 73</li>
+<li><strong>Part IV</strong> — Volume 28 of 73</li>
 </ul>
 </details>
 </li>
@@ -1253,7 +1273,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER X — TIERRA DEL FUEGO</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 24 of 58</li>
+<li><strong>Part I</strong> — Volume 29 of 73</li>
 </ul>
 </details>
 </li>
@@ -1261,8 +1281,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter X</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 25 of 58</li>
-<li><strong>Part III</strong> — Volume 26 of 58</li>
+<li><strong>Part II</strong> — Volume 30 of 73</li>
+<li><strong>Part III</strong> — Volume 31 of 73</li>
+<li><strong>Part IV</strong> — Volume 32 of 73</li>
 </ul>
 </details>
 </li>
@@ -1270,7 +1291,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XI — STRAIT OF MAGELLAN.—CLIMATE OF THE SOUTHERN COASTS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 27 of 58</li>
+<li><strong>Part I</strong> — Volume 33 of 73</li>
 </ul>
 </details>
 </li>
@@ -1278,7 +1299,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 28 of 58</li>
+<li><strong>Part II</strong> — Volume 34 of 73</li>
+<li><strong>Part III</strong> — Volume 35 of 73</li>
 </ul>
 </details>
 </li>
@@ -1286,7 +1308,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XII — CENTRAL CHILE</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 29 of 58</li>
+<li><strong>Part I</strong> — Volume 36 of 73</li>
 </ul>
 </details>
 </li>
@@ -1294,7 +1316,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 30 of 58</li>
+<li><strong>Part II</strong> — Volume 37 of 73</li>
+<li><strong>Part III</strong> — Volume 38 of 73</li>
 </ul>
 </details>
 </li>
@@ -1302,7 +1325,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XIII — CHILOE AND CHONOS ISLANDS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 31 of 58</li>
+<li><strong>Part I</strong> — Volume 39 of 73</li>
 </ul>
 </details>
 </li>
@@ -1310,7 +1333,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XIII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 32 of 58</li>
+<li><strong>Part II</strong> — Volume 40 of 73</li>
+<li><strong>Part III</strong> — Volume 41 of 73</li>
 </ul>
 </details>
 </li>
@@ -1318,7 +1342,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XIV — CHILOE AND CONCEPCION: GREAT EARTHQUAKE</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 33 of 58</li>
+<li><strong>Part I</strong> — Volume 42 of 73</li>
 </ul>
 </details>
 </li>
@@ -1326,8 +1350,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XIV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 34 of 58</li>
-<li><strong>Part III</strong> — Volume 35 of 58</li>
+<li><strong>Part II</strong> — Volume 43 of 73</li>
+<li><strong>Part III</strong> — Volume 44 of 73</li>
 </ul>
 </details>
 </li>
@@ -1335,7 +1359,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XV — PASSAGE OF THE CORDILLERA</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 36 of 58</li>
+<li><strong>Part I</strong> — Volume 45 of 73</li>
 </ul>
 </details>
 </li>
@@ -1343,8 +1367,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XV</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 37 of 58</li>
-<li><strong>Part III</strong> — Volume 38 of 58</li>
+<li><strong>Part II</strong> — Volume 46 of 73</li>
+<li><strong>Part III</strong> — Volume 47 of 73</li>
 </ul>
 </details>
 </li>
@@ -1352,7 +1376,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XVI — NORTHERN CHILE AND PERU</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 39 of 58</li>
+<li><strong>Part I</strong> — Volume 48 of 73</li>
 </ul>
 </details>
 </li>
@@ -1360,9 +1384,10 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XVI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 40 of 58</li>
-<li><strong>Part III</strong> — Volume 41 of 58</li>
-<li><strong>Part IV</strong> — Volume 42 of 58</li>
+<li><strong>Part II</strong> — Volume 49 of 73</li>
+<li><strong>Part III</strong> — Volume 50 of 73</li>
+<li><strong>Part IV</strong> — Volume 51 of 73</li>
+<li><strong>Part V</strong> — Volume 52 of 73</li>
 </ul>
 </details>
 </li>
@@ -1370,7 +1395,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XVII — GALAPAGOS ARCHIPELAGO</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 43 of 58</li>
+<li><strong>Part I</strong> — Volume 53 of 73</li>
 </ul>
 </details>
 </li>
@@ -1378,8 +1403,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XVII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 44 of 58</li>
-<li><strong>Part III</strong> — Volume 45 of 58</li>
+<li><strong>Part II</strong> — Volume 54 of 73</li>
+<li><strong>Part III</strong> — Volume 55 of 73</li>
+<li><strong>Part IV</strong> — Volume 56 of 73</li>
 </ul>
 </details>
 </li>
@@ -1387,7 +1413,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XVIII — TAHITI AND NEW ZEALAND</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 46 of 58</li>
+<li><strong>Part I</strong> — Volume 57 of 73</li>
 </ul>
 </details>
 </li>
@@ -1395,8 +1421,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XVIII</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 47 of 58</li>
-<li><strong>Part III</strong> — Volume 48 of 58</li>
+<li><strong>Part II</strong> — Volume 58 of 73</li>
+<li><strong>Part III</strong> — Volume 59 of 73</li>
+<li><strong>Part IV</strong> — Volume 60 of 73</li>
 </ul>
 </details>
 </li>
@@ -1404,7 +1431,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XIX — AUSTRALIA</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 49 of 58</li>
+<li><strong>Part I</strong> — Volume 61 of 73</li>
 </ul>
 </details>
 </li>
@@ -1412,7 +1439,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XIX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 50 of 58</li>
+<li><strong>Part II</strong> — Volume 62 of 73</li>
+<li><strong>Part III</strong> — Volume 63 of 73</li>
 </ul>
 </details>
 </li>
@@ -1420,7 +1448,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XX — KEELING ISLAND: CORAL FORMATIONS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 51 of 58</li>
+<li><strong>Part I</strong> — Volume 64 of 73</li>
 </ul>
 </details>
 </li>
@@ -1428,8 +1456,9 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XX</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 52 of 58</li>
-<li><strong>Part III</strong> — Volume 53 of 58</li>
+<li><strong>Part II</strong> — Volume 65 of 73</li>
+<li><strong>Part III</strong> — Volume 66 of 73</li>
+<li><strong>Part IV</strong> — Volume 67 of 73</li>
 </ul>
 </details>
 </li>
@@ -1437,7 +1466,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>CHAPTER XXI — MAURITIUS TO ENGLAND</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 54 of 58</li>
+<li><strong>Part I</strong> — Volume 68 of 73</li>
 </ul>
 </details>
 </li>
@@ -1445,10 +1474,11 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>Chapter XXI</strong></summary>
 <ul>
-<li><strong>Part II</strong> — Volume 55 of 58</li>
-<li><strong>Part III</strong> — Volume 56 of 58</li>
-<li><strong>Part IV</strong> — Volume 57 of 58</li>
-<li><strong>Part V</strong> — Volume 58 of 58</li>
+<li><strong>Part II</strong> — Volume 69 of 73</li>
+<li><strong>Part III</strong> — Volume 70 of 73</li>
+<li><strong>Part IV</strong> — Volume 71 of 73</li>
+<li><strong>Part V</strong> — Volume 72 of 73</li>
+<li><strong>Part VI</strong> — Volume 73 of 73</li>
 </ul>
 </details>
 </li>
@@ -1821,22 +1851,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Physics &amp; Astronomy</strong> — 1 works · 54 physical books</summary>
+<summary><strong>Physics &amp; Astronomy</strong> — 1 works · 72 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Mary Somerville</strong> — 1 works · 54 physical books</summary>
+<summary><strong>Mary Somerville</strong> — 1 works · 72 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>On the Connexion of the Physical Sciences</strong> — 54 physical books</summary>
+<summary><strong>On the Connexion of the Physical Sciences</strong> — 72 physical books</summary>
 <p>Mary Somerville; Project Gutenberg #52869</p>
 <ul>
 <li>
 <details>
 <summary><strong>Front Matter</strong></summary>
 <ul>
-<li><strong>Volume 1 of 54</strong> — Volume 1 of 54</li>
+<li><strong>Volume 1 of 72</strong> — Volume 1 of 72</li>
 </ul>
 </details>
 </li>
@@ -1844,7 +1874,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>INTRODUCTION</strong></summary>
 <ul>
-<li><strong>Volume 2 of 54</strong> — Volume 2 of 54</li>
+<li><strong>Volume 2 of 72</strong> — Volume 2 of 72</li>
 </ul>
 </details>
 </li>
@@ -1852,58 +1882,76 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>INTRODUCTION.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 3 of 54</li>
-<li><strong>Part II</strong> — Volume 4 of 54</li>
-<li><strong>Part III</strong> — Volume 5 of 54</li>
-<li><strong>Part IV</strong> — Volume 6 of 54</li>
-<li><strong>Part V</strong> — Volume 7 of 54</li>
-<li><strong>Part VI</strong> — Volume 8 of 54</li>
-<li><strong>Part VII</strong> — Volume 9 of 54</li>
-<li><strong>Part VIII</strong> — Volume 10 of 54</li>
-<li><strong>Part IX</strong> — Volume 11 of 54</li>
-<li><strong>Part X</strong> — Volume 12 of 54</li>
-<li><strong>Part XI</strong> — Volume 13 of 54</li>
-<li><strong>Part XII</strong> — Volume 14 of 54</li>
-<li><strong>Part XIII</strong> — Volume 15 of 54</li>
-<li><strong>Part XIV</strong> — Volume 16 of 54</li>
-<li><strong>Part XV</strong> — Volume 17 of 54</li>
-<li><strong>Part XVI</strong> — Volume 18 of 54</li>
-<li><strong>Part XVII</strong> — Volume 19 of 54</li>
-<li><strong>Part XVIII</strong> — Volume 20 of 54</li>
-<li><strong>Part XIX</strong> — Volume 21 of 54</li>
-<li><strong>Part XX</strong> — Volume 22 of 54</li>
-<li><strong>Part XXI</strong> — Volume 23 of 54</li>
-<li><strong>Part XXII</strong> — Volume 24 of 54</li>
-<li><strong>Part XXIII</strong> — Volume 25 of 54</li>
-<li><strong>Part XXIV</strong> — Volume 26 of 54</li>
-<li><strong>Part XXV</strong> — Volume 27 of 54</li>
-<li><strong>Part XXVI</strong> — Volume 28 of 54</li>
-<li><strong>Part XXVII</strong> — Volume 29 of 54</li>
-<li><strong>Part XXVIII</strong> — Volume 30 of 54</li>
-<li><strong>Part XXIX</strong> — Volume 31 of 54</li>
-<li><strong>Part XXX</strong> — Volume 32 of 54</li>
-<li><strong>Part XXXI</strong> — Volume 33 of 54</li>
-<li><strong>Part XXXII</strong> — Volume 34 of 54</li>
-<li><strong>Part XXXIII</strong> — Volume 35 of 54</li>
-<li><strong>Part XXXIV</strong> — Volume 36 of 54</li>
-<li><strong>Part XXXV</strong> — Volume 37 of 54</li>
-<li><strong>Part XXXVI</strong> — Volume 38 of 54</li>
-<li><strong>Part XXXVII</strong> — Volume 39 of 54</li>
-<li><strong>Part XXXVIII</strong> — Volume 40 of 54</li>
-<li><strong>Part XXXIX</strong> — Volume 41 of 54</li>
-<li><strong>Part XL</strong> — Volume 42 of 54</li>
-<li><strong>Part XLI</strong> — Volume 43 of 54</li>
-<li><strong>Part XLII</strong> — Volume 44 of 54</li>
-<li><strong>Part XLIII</strong> — Volume 45 of 54</li>
-<li><strong>Part XLIV</strong> — Volume 46 of 54</li>
-<li><strong>Part XLV</strong> — Volume 47 of 54</li>
-<li><strong>Part XLVI</strong> — Volume 48 of 54</li>
-<li><strong>Part XLVII</strong> — Volume 49 of 54</li>
-<li><strong>Part XLVIII</strong> — Volume 50 of 54</li>
-<li><strong>Part XLIX</strong> — Volume 51 of 54</li>
-<li><strong>Part L</strong> — Volume 52 of 54</li>
-<li><strong>Part LI</strong> — Volume 53 of 54</li>
-<li><strong>Part LII</strong> — Volume 54 of 54</li>
+<li><strong>Part I</strong> — Volume 3 of 72</li>
+<li><strong>Part II</strong> — Volume 4 of 72</li>
+<li><strong>Part III</strong> — Volume 5 of 72</li>
+<li><strong>Part IV</strong> — Volume 6 of 72</li>
+<li><strong>Part V</strong> — Volume 7 of 72</li>
+<li><strong>Part VI</strong> — Volume 8 of 72</li>
+<li><strong>Part VII</strong> — Volume 9 of 72</li>
+<li><strong>Part VIII</strong> — Volume 10 of 72</li>
+<li><strong>Part IX</strong> — Volume 11 of 72</li>
+<li><strong>Part X</strong> — Volume 12 of 72</li>
+<li><strong>Part XI</strong> — Volume 13 of 72</li>
+<li><strong>Part XII</strong> — Volume 14 of 72</li>
+<li><strong>Part XIII</strong> — Volume 15 of 72</li>
+<li><strong>Part XIV</strong> — Volume 16 of 72</li>
+<li><strong>Part XV</strong> — Volume 17 of 72</li>
+<li><strong>Part XVI</strong> — Volume 18 of 72</li>
+<li><strong>Part XVII</strong> — Volume 19 of 72</li>
+<li><strong>Part XVIII</strong> — Volume 20 of 72</li>
+<li><strong>Part XIX</strong> — Volume 21 of 72</li>
+<li><strong>Part XX</strong> — Volume 22 of 72</li>
+<li><strong>Part XXI</strong> — Volume 23 of 72</li>
+<li><strong>Part XXII</strong> — Volume 24 of 72</li>
+<li><strong>Part XXIII</strong> — Volume 25 of 72</li>
+<li><strong>Part XXIV</strong> — Volume 26 of 72</li>
+<li><strong>Part XXV</strong> — Volume 27 of 72</li>
+<li><strong>Part XXVI</strong> — Volume 28 of 72</li>
+<li><strong>Part XXVII</strong> — Volume 29 of 72</li>
+<li><strong>Part XXVIII</strong> — Volume 30 of 72</li>
+<li><strong>Part XXIX</strong> — Volume 31 of 72</li>
+<li><strong>Part XXX</strong> — Volume 32 of 72</li>
+<li><strong>Part XXXI</strong> — Volume 33 of 72</li>
+<li><strong>Part XXXII</strong> — Volume 34 of 72</li>
+<li><strong>Part XXXIII</strong> — Volume 35 of 72</li>
+<li><strong>Part XXXIV</strong> — Volume 36 of 72</li>
+<li><strong>Part XXXV</strong> — Volume 37 of 72</li>
+<li><strong>Part XXXVI</strong> — Volume 38 of 72</li>
+<li><strong>Part XXXVII</strong> — Volume 39 of 72</li>
+<li><strong>Part XXXVIII</strong> — Volume 40 of 72</li>
+<li><strong>Part XXXIX</strong> — Volume 41 of 72</li>
+<li><strong>Part XL</strong> — Volume 42 of 72</li>
+<li><strong>Part XLI</strong> — Volume 43 of 72</li>
+<li><strong>Part XLII</strong> — Volume 44 of 72</li>
+<li><strong>Part XLIII</strong> — Volume 45 of 72</li>
+<li><strong>Part XLIV</strong> — Volume 46 of 72</li>
+<li><strong>Part XLV</strong> — Volume 47 of 72</li>
+<li><strong>Part XLVI</strong> — Volume 48 of 72</li>
+<li><strong>Part XLVII</strong> — Volume 49 of 72</li>
+<li><strong>Part XLVIII</strong> — Volume 50 of 72</li>
+<li><strong>Part XLIX</strong> — Volume 51 of 72</li>
+<li><strong>Part L</strong> — Volume 52 of 72</li>
+<li><strong>Part LI</strong> — Volume 53 of 72</li>
+<li><strong>Part LII</strong> — Volume 54 of 72</li>
+<li><strong>Part LIII</strong> — Volume 55 of 72</li>
+<li><strong>Part LIV</strong> — Volume 56 of 72</li>
+<li><strong>Part LV</strong> — Volume 57 of 72</li>
+<li><strong>Part LVI</strong> — Volume 58 of 72</li>
+<li><strong>Part LVII</strong> — Volume 59 of 72</li>
+<li><strong>Part LVIII</strong> — Volume 60 of 72</li>
+<li><strong>Part LIX</strong> — Volume 61 of 72</li>
+<li><strong>Part LX</strong> — Volume 62 of 72</li>
+<li><strong>Part LXI</strong> — Volume 63 of 72</li>
+<li><strong>Part LXII</strong> — Volume 64 of 72</li>
+<li><strong>Part LXIII</strong> — Volume 65 of 72</li>
+<li><strong>Part LXIV</strong> — Volume 66 of 72</li>
+<li><strong>Part LXV</strong> — Volume 67 of 72</li>
+<li><strong>Part LXVI</strong> — Volume 68 of 72</li>
+<li><strong>Part LXVII</strong> — Volume 69 of 72</li>
+<li><strong>Part LXVIII</strong> — Volume 70 of 72</li>
+<li><strong>Part LXIX</strong> — Volume 71 of 72</li>
+<li><strong>Part LXX</strong> — Volume 72 of 72</li>
 </ul>
 </details>
 </li>
@@ -1918,22 +1966,22 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 </li>
 <li>
 <details>
-<summary><strong>Popular Science</strong> — 1 works · 18 physical books</summary>
+<summary><strong>Popular Science</strong> — 1 works · 21 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>Arabella B. Buckley</strong> — 1 works · 18 physical books</summary>
+<summary><strong>Arabella B. Buckley</strong> — 1 works · 21 physical books</summary>
 <ul>
 <li>
 <details>
-<summary><strong>The Fairy-Land of Science</strong> — 18 physical books</summary>
+<summary><strong>The Fairy-Land of Science</strong> — 21 physical books</summary>
 <p>Arabella B. Buckley; Project Gutenberg #5726</p>
 <ul>
 <li>
 <details>
 <summary><strong>The Project Gutenberg eBook of The Fairy-Land of Science</strong></summary>
 <ul>
-<li><strong>Volume 1 of 18</strong> — Volume 1 of 18</li>
+<li><strong>Volume 1 of 21</strong> — Volume 1 of 21</li>
 </ul>
 </details>
 </li>
@@ -1941,10 +1989,12 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>HOW TO ENTER IT; HOW TO USE IT; AND HOW TO ENJOY IT</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 2 of 18</li>
-<li><strong>Part II</strong> — Volume 3 of 18</li>
-<li><strong>Part III</strong> — Volume 4 of 18</li>
-<li><strong>Part IV</strong> — Volume 5 of 18</li>
+<li><strong>Part I</strong> — Volume 2 of 21</li>
+<li><strong>Part II</strong> — Volume 3 of 21</li>
+<li><strong>Part III</strong> — Volume 4 of 21</li>
+<li><strong>Part IV</strong> — Volume 5 of 21</li>
+<li><strong>Part V</strong> — Volume 6 of 21</li>
+<li><strong>Part VI</strong> — Volume 7 of 21</li>
 </ul>
 </details>
 </li>
@@ -1952,8 +2002,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LECTURE IV. A DROP OF WATER ON ITS TRAVELS</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 6 of 18</li>
-<li><strong>Part II</strong> — Volume 7 of 18</li>
+<li><strong>Part I</strong> — Volume 8 of 21</li>
+<li><strong>Part II</strong> — Volume 9 of 21</li>
 </ul>
 </details>
 </li>
@@ -1961,8 +2011,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LECTURE V. THE TWO GREAT SCULPTORS - WATER AND ICE.</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 8 of 18</li>
-<li><strong>Part II</strong> — Volume 9 of 18</li>
+<li><strong>Part I</strong> — Volume 10 of 21</li>
+<li><strong>Part II</strong> — Volume 11 of 21</li>
 </ul>
 </details>
 </li>
@@ -1970,8 +2020,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE VOICES OF NATURE AND HOW WE HEAR THEM</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 10 of 18</li>
-<li><strong>Part II</strong> — Volume 11 of 18</li>
+<li><strong>Part I</strong> — Volume 12 of 21</li>
+<li><strong>Part II</strong> — Volume 13 of 21</li>
 </ul>
 </details>
 </li>
@@ -1979,8 +2029,8 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>LECTURE VII THE LIFE OF A PRIMROSE</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 12 of 18</li>
-<li><strong>Part II</strong> — Volume 13 of 18</li>
+<li><strong>Part I</strong> — Volume 14 of 21</li>
+<li><strong>Part II</strong> — Volume 15 of 21</li>
 </ul>
 </details>
 </li>
@@ -1988,10 +2038,11 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE HISTORY OF A PIECE OF COAL</strong></summary>
 <ul>
-<li><strong>Part I</strong> — Volume 14 of 18</li>
-<li><strong>Part II</strong> — Volume 15 of 18</li>
-<li><strong>Part III</strong> — Volume 16 of 18</li>
-<li><strong>Part IV</strong> — Volume 17 of 18</li>
+<li><strong>Part I</strong> — Volume 16 of 21</li>
+<li><strong>Part II</strong> — Volume 17 of 21</li>
+<li><strong>Part III</strong> — Volume 18 of 21</li>
+<li><strong>Part IV</strong> — Volume 19 of 21</li>
+<li><strong>Part V</strong> — Volume 20 of 21</li>
 </ul>
 </details>
 </li>
@@ -1999,7 +2050,7 @@ This page is copied from the catalog embedded in Biblio 1.0.3. Source links were
 <details>
 <summary><strong>THE FULL PROJECT GUTENBERG™ LICENSE</strong></summary>
 <ul>
-<li><strong>Volume 18 of 18</strong> — Volume 18 of 18</li>
+<li><strong>Volume 21 of 21</strong> — Volume 21 of 21</li>
 </ul>
 </details>
 </li>
